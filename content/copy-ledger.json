@@ -611,6 +611,13 @@
         "headline": "Mobile Dog Groomer Wanted in Tri-Cities!",
         "topic": "Hiring groomers: Mobile Dog Groomer role in Tri-Cities, WA"
       }
+    },
+    {
+      "date": "2026-11-29",
+      "day": "2026-11-28",
+      "status": "requesting",
+      "model": "gpt-4.1-mini",
+      "revision": 1
     }
   ],
   "resolvedAuthAttempts": [
