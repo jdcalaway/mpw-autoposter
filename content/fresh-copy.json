@@ -739,5 +739,22 @@
     "revision": 1,
     "model": "gpt-4.1-mini",
     "createdAt": "2026-11-26T23:30:35.540Z"
+  },
+  {
+    "caption": "Does your dog prefer the porch breeze during grooming or the quick style in the living room? Some pups love the fresh air and familiar neighborhood sounds, while others settle best on the cozy living room rug. Wherever your fur baby feels most at ease, Mobile Pet Works brings their grooming salon right to that spot in Tri-Cities. Curious how your dog would take their next trim? Ask about appointments at mobilepetworks.com or call (509) 591-5913.",
+    "headline": "Porch Breeze or Living Room Lounge? Grooming Spots at Home",
+    "topic": "Choosing your dog’s preferred home grooming spot",
+    "scene": "Illustration of a smiling dog with a grooming van outside a porch with sun and a cozy living room inside a home, showing two distinct grooming ambiances at home.",
+    "postFormat": "two_sides",
+    "supportLines": [
+      "Porch breeze: fresh air and neighborhood sounds",
+      "Living room lounge: cozy, familiar, and calm",
+      "Where does your dog prefer grooming at home?"
+    ],
+    "date": "2026-11-29",
+    "pillar": "booking",
+    "revision": 1,
+    "model": "gpt-4.1-mini",
+    "createdAt": "2026-11-28T20:54:22.392Z"
   }
 ]
