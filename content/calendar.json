@@ -3122,8 +3122,8 @@
       "forceGraphic": true,
       "image": "images/generated/2026-11-29-booking.jpg",
       "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/generated/2026-11-29-booking.jpg",
-      "issueNumber": null,
-      "status": "planned",
+      "issueNumber": 98,
+      "status": "pending_approval",
       "mediaHashes": [
         "f6cd237240976ea7d4c8b09e68230d44468a49bfdee0b4bf9ef11f19f98cc189"
       ],
