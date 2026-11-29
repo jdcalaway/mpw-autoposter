@@ -622,9 +622,16 @@
     {
       "date": "2026-11-30",
       "day": "2026-11-29",
-      "status": "requesting",
+      "status": "rejected",
       "model": "gpt-4.1-mini",
-      "revision": 1
+      "revision": 1,
+      "httpStatus": null,
+      "reason": "Topic already used.",
+      "rejectedDraft": {
+        "caption": "Mobile Pet Works is hiring a Mobile Dog Groomer in the Tri-Cities, WA! This is a full-time role working Monday to Saturday, providing full grooms and baths, one dog at a time, right at the client’s home in our fully equipped grooming van. You'll earn 40% commission plus tips. Requirements include 2+ years of professional grooming experience, comfort with various breeds and coat types, and a valid Washington driver’s license. Bookings are managed by a dispatcher, so you focus on your craft. Ready to make a move? Apply online: https://docs.google.com/forms/d/e/1FAIpQLScMPLC9fDGcR0McxfOrfhEoPH3rwr82XPtQJoIue56WkpUZMA/viewform",
+        "headline": "Join Our Team as a Mobile Dog Groomer in Tri-Cities",
+        "topic": "Hiring groomers: Mobile Dog Groomer role in Tri-Cities, WA"
+      }
     }
   ],
   "resolvedAuthAttempts": [
