@@ -15,6 +15,7 @@ import {
 import { creativeHoldReason } from "./lib/creative-policy.mjs";
 import { resolveImage } from "./lib/images.mjs";
 import { createIssue } from "./lib/github.mjs";
+import { loadGroomers, groomerFor, withCredit, groomerIssueLines } from "./lib/groomers.mjs";
 
 const IMAGES_ONLY = process.argv.includes("--images-only");
 const ISSUES_ONLY = process.argv.includes("--issues-only");
@@ -26,12 +27,19 @@ function inHorizon(cfg, post) {
 
 async function resolveImages(cfg, cal) {
   let changed = false;
+  const groomers = await loadGroomers();
   for (const post of cal.posts) {
     if (post.status !== "planned" || post.image || !inHorizon(cfg, post)) continue;
     const hold = creativeHoldReason(post, cal.posts);
     if (hold) { log(`${post.date}: ${hold}`); continue; }
-    const { relPath, source, sourceName, videoRelPath, mediaSource } = await resolveImage({ cfg, post, posts: cal.posts });
+    const { relPath, source, sourceName, videoRelPath, mediaSource, repeatPet, mediaExhausted } = await resolveImage({ cfg, post, posts: cal.posts });
     post.mediaSource = mediaSource;
+    if (post.pillar === "transformation") {
+      post.groomer = mediaSource ? groomerFor(mediaSource, groomers) : null;
+      if (post.groomer) post.caption = withCredit(post.caption, post.groomer);
+      if (repeatPet) post.repeatPet = repeatPet; else delete post.repeatPet;
+      if (mediaExhausted) post.mediaExhausted = true; else delete post.mediaExhausted;
+    }
     post.videoRelPath = videoRelPath;
     post.image = relPath;
     post.imageUrl = rawUrl(relPath);
@@ -63,6 +71,7 @@ async function openIssues(cfg, cal) {
       `**Scheduled:** ${post.datetimeLocal.replace("T", " ")} (${cfg.timezone})`,
       post.illustration ? "**Creative:** AI illustration — not an actual client pet or employee photograph. Check the van branding, animal/groomer details, headline and contact information before approving." : "",
       post.review ? `**Review source:** ${post.review.sourceUrl}\n**Reviewer:** ${post.review.author} · ${post.review.rating}/5\nVerify the quote and attribution before approving.` : "",
+      ...groomerIssueLines(post),
       `**Pillar:** ${post.pillarLabel}${post.imageSource === "reel" ? " · 🎬 Reel (video)" : post.imageSource === "graphic" ? " · auto-generated graphic" : post.imageSource === "illustration" ? " · AI campaign artwork" : " · your photo"}`,
       "",
       `![preview](${post.imageUrl})`,

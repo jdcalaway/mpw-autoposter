@@ -1,0 +1,26 @@
+{
+  "about": "Who groomed the dog in each before/after photo and Reel, keyed by the file name without its extension (pet-YYYY-MM-DD). The name is shown exactly as written here: 'Groomed by <name>'. A photo or Reel with no entry posts with no credit, and its approval issue says so. Filled for Aug 27-28 from MoeGo's daily appointment summary emails for those days.",
+  "byMedia": {
+    "aummi-2026-08-28": "Kris",
+    "aurora-2026-08-28": "Sidney",
+    "bear-bear-2026-08-27": "Kris",
+    "daisy-2026-08-27": "Sidney",
+    "dozer-2026-08-27": "Sidney",
+    "ellie-2026-08-28": "Sidney",
+    "ernie-2026-08-28": "Sidney",
+    "griffey-2026-08-27": "Kayla",
+    "leilani-2026-08-28": "Sadie",
+    "lil-bit-2026-08-28": "Sidney",
+    "lucy-2026-08-27": "Kris",
+    "meemee-2026-08-27": "Kris",
+    "nilla-2026-08-27": "Sadie",
+    "rocky-2026-08-27": "Kayla",
+    "roxy-2026-08-27": "Sadie",
+    "soohie-2026-08-28": "Kris",
+    "stabler-2026-08-28": "Sadie",
+    "stitch-2026-08-27": "Kayla",
+    "tucker-2026-08-27": "Sidney",
+    "vino-2026-08-28": "Sidney",
+    "zuma-2026-08-27": "Kayla"
+  }
+}

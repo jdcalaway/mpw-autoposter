@@ -6,7 +6,7 @@
 
 ## What is implemented
 
-The weekly rotation is review / recruiting / transformation / tip / behind the scenes / booking / recruiting. Complete campaign concepts pair the headline, caption, and artwork. Concepts and reviews are not reused within 30 days; when the library is exhausted, the ordinary pillar fallback is used. This is a concept cooldown, not a claim of global semantic deduplication.
+The weekly rotation (Sunday to Saturday) is review / recruiting / transformation / booking / transformation / recruiting / transformation, so before/afters run every other day (Tue, Thu, Sat; changed Nov 30, 2026). Each before/after credits its groomer from `images/groomers.json` ("Groomed by <name>" as the caption's last line), and the approval issue shows the groomer, or warns when none is on file or when no unused photo or Reel is left. Complete campaign concepts pair the headline, caption, and artwork. Concepts and reviews are not reused within 30 days; when the library is exhausted, the ordinary pillar fallback is used. This is a concept cooldown, not a claim of global semantic deduplication.
 
 The two finished AI illustrations live in `images/creative/`. The booking image uses the user's historical white shuttle van as reference. These illustrations are advertising artwork, not records of real customer grooms or actual employees. The approval issue identifies them as AI artwork. The image resolver converts them to square JPEGs suitable for the existing publisher.
 
