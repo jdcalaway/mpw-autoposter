@@ -18,12 +18,17 @@ export function priorContent(post, posts) {
   return posts.filter(p => p.id !== post.id && (p.date < post.date || p.status === 'posted' || p.status === 'pending_approval') &&
     (p.status !== 'planned' || p.image || p.date < post.date));
 }
+// A job ad repeats the same facts on purpose (role, pay, schedule, apply link),
+// so it is not held for matching an earlier job ad. It is still checked against
+// every other kind of post, and a real photo or video can never repeat.
+export const isJobAd = p => p?.pillar === 'hiring' && p?.postFormat === 'job_ad';
 export function contentHoldReason(post, posts) {
   for (const p of priorContent(post, posts)) {
-    if (sameCopy(post.caption, p.caption)) return `Caption already used on ${p.date}.`;
+    const repeatAd = isJobAd(post) && isJobAd(p);
+    if (!repeatAd && sameCopy(post.caption, p.caption)) return `Caption already used on ${p.date}.`;
     if (post.review && (post.review.id === p.review?.id || sameCopy(post.review.text, p.review?.text))) return `Review already used on ${p.date}.`;
-    if (post.graphicText && sameCopy(post.graphicText, p.graphicText)) return `Graphic wording already used on ${p.date}.`;
-    if (post.mediaHashes?.some(h => p.mediaHashes?.includes(h))) return `Media already used on ${p.date}.`;
+    if (!repeatAd && post.graphicText && sameCopy(post.graphicText, p.graphicText)) return `Graphic wording already used on ${p.date}.`;
+    if (!repeatAd && post.mediaHashes?.some(h => p.mediaHashes?.includes(h))) return `Media already used on ${p.date}.`;
     if (post.mediaSource && post.mediaSource === p.mediaSource) return `Photo/video already used on ${p.date}.`;
   }
   return null;

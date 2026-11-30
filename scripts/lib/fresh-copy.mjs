@@ -1,5 +1,5 @@
 import { nextFormat } from './post-formats.mjs';
-import { contentHoldReason, sameCopy } from './content-policy.mjs';
+import { contentHoldReason, sameCopy, isJobAd } from './content-policy.mjs';
 export const MODEL = 'gpt-4.1-mini';
 export const LIMITS = { perDay: 4, perMonth: 100, perDate: 3, maxOutputTokens: 700 };
 // What each post type is for. The writer gets the brief for its pillar, and
@@ -42,9 +42,12 @@ export function validateCopy(draft, post, history, business = {}) {
   const words=draft.headline.split(/\s+/); let lines=1, width=0;
   for(const word of words) { if(word.length>30) throw new Error('Headline word too long.'); if(width && width+1+word.length>30){lines++;width=0;} width+=(width?1:0)+word.length; }
   if(lines>3) throw new Error('Headline too long for artwork.');
-  const hold=contentHoldReason({...post,caption:draft.caption,graphicText:draft.headline},history);
+  const candidate={...post,caption:draft.caption,graphicText:draft.headline,postFormat:draft.postFormat};
+  const hold=contentHoldReason(candidate,history);
   if (hold) throw new Error(hold);
-  if (history.some(p=>p.id!==post.id && (sameCopy(draft.topic,p.topic)||sameCopy(draft.caption,p.caption)))) throw new Error('Topic already used.');
+  // Job ads restate the same job every time; only other kinds of post must find a new topic.
+  const jobAd=isJobAd(candidate);
+  if (history.some(p=>p.id!==post.id && !(jobAd&&isJobAd(p)) && (sameCopy(draft.topic,p.topic)||sameCopy(draft.caption,p.caption)))) throw new Error('Topic already used.');
   const applyUrl = post.pillar === 'hiring' ? String(business.hiring?.applyUrl || '') : '';
   const linkCheck = applyUrl ? draft.caption.split(applyUrl).join(' ') : draft.caption;
   if (/https?:\/\/(?!mobilepetworks\.com)/i.test(linkCheck)) throw new Error('Unexpected external link.');
@@ -58,7 +61,7 @@ export function validateCopy(draft, post, history, business = {}) {
   if (post.pillar && post.pillar !== 'hiring' && /\b(hiring|join (our|the) team|groomer jobs?)\b/i.test([draft.caption,draft.headline,draft.topic].join(' '))) throw new Error('Hiring content outside the hiring pillar.');
   // The writer is told to avoid words seen twice; only a theme used 3+ times is a hard stop,
   // so one shared word doesn't burn a limited writing attempt.
-  const overused = overusedTopicWords(history, post.date, 3);
+  const overused = jobAd ? [] : overusedTopicWords(history, post.date, 3);
   const repeat = keywords(draft.topic).find(w => overused.includes(w));
   if (repeat) throw new Error(`Topic repeats a recent theme (${repeat}).`);
   return draft;

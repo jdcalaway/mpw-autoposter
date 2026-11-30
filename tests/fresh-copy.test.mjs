@@ -91,3 +91,32 @@ test('hiring facts reach the writer only for hiring posts',async()=>{
  await assert.rejects(writeFreshCopy({post:{...post,pillar:'hiring'},history:[],business:biz,apiKey:'fixture',fetchImpl}));
  assert.deepEqual(seen[1].hiringFacts,biz.hiring);
 });
+test('a job ad may repeat an earlier job ad, but nothing else may repeat it',()=>{
+ const hiring={pay:'40% commission plus tips',applyUrl:'https://docs.google.com/forms/d/e/TESTFORM/viewform'};
+ const biz={name:'Mobile Pet Works',website:'mobilepetworks.com',phone:'(509) 591-5913',hiring};
+ const caption=`Mobile Pet Works is hiring a full-time mobile dog groomer in the Tri-Cities, WA. You'll work Monday to Saturday, grooming one dog at a time in our fully equipped van at clients' homes. You'll earn 40% commission plus tips. Requirements: 2+ years of grooming experience and a valid Washington driver's license. Apply online: ${hiring.applyUrl}`;
+ const lastAd={id:'2026-11-23',date:'2026-11-23',pillar:'hiring',status:'posted',postFormat:'job_ad',caption,graphicText:'Join Our Team as a Mobile Dog Groomer in the Tri-Cities',topic:'Hiring groomers: Mobile Dog Groomer role in Tri-Cities, WA',mediaHashes:['card']};
+ const ad={postFormat:'job_ad',supportLines:['40% commission plus tips','Full-time, Monday to Saturday','Apply online: link in the post'],caption,headline:lastAd.graphicText,topic:lastAd.topic,scene:'A clean grooming van parked outside a Tri-Cities home'};
+ const hp={id:'2026-11-30',date:'2026-11-30',pillar:'hiring',status:'planned',awaitingCopy:true};
+ // Same caption, headline and topic as last week's job ad: allowed (the Nov 28 and Nov 30 holds).
+ assert.equal(validateCopy(ad,hp,[lastAd],biz),ad);
+ // A job ad still can't reuse wording from a non-hiring post.
+ const booking={id:'2026-11-27',date:'2026-11-27',pillar:'booking',status:'posted',postFormat:'punchline',caption:'Book at mobilepetworks.com',graphicText:lastAd.graphicText,topic:'Booking'};
+ assert.throws(()=>validateCopy(ad,hp,[booking],biz),/Graphic wording already used/);
+ // And a non-job-ad post can't copy the job ad.
+ const bp={id:'2026-12-01',date:'2026-12-01',pillar:'booking',status:'planned',awaitingCopy:true};
+ assert.throws(()=>validateCopy({...ad,postFormat:'punchline'},bp,[lastAd],biz));
+});
+test('every draft held for Nov 28 and Nov 30 passes now',async()=>{
+ const {posts}=JSON.parse(await readFile(join(ROOT,'content/calendar.json'),'utf8'));
+ const {attempts}=JSON.parse(await readFile(join(ROOT,'content/copy-ledger.json'),'utf8'));
+ const cfg=JSON.parse(await readFile(join(ROOT,'config.json'),'utf8'));
+ const held=attempts.filter(a=>['2026-11-28','2026-11-30'].includes(a.date)&&a.status==='rejected'&&a.rejectedDraft);
+ assert.ok(held.length>=6);
+ for(const a of held){
+  const post=posts.find(p=>p.date===a.date&&p.pillar==='hiring');
+  const draft={...a.rejectedDraft,postFormat:'job_ad',supportLines:['40% commission plus tips','Full-time, Monday to Saturday','Apply online: link in the post'],scene:'A clean grooming van parked outside a Tri-Cities home'};
+  const history=posts.filter(p=>p.date<a.date);
+  assert.doesNotThrow(()=>validateCopy(draft,post,history,cfg.business),`${a.date}: ${a.reason}`);
+ }
+});
