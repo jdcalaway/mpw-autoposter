@@ -120,9 +120,10 @@ function cardHtml({ photos, pet, note }) {
 }
 
 // ---------- GROOMER CREDIT ----------
-// Best effort: the report's staff field name hasn't been confirmed, so check the
-// likely spots and record the first name in images/groomers.json (never
-// overwriting an entry). Missing ones are listed at the end to fill in by hand.
+// MoeGo's grooming-report cards checked so far (Aug 2026) carry no staff field;
+// the groomer only shows in the calendar's staff column. This checks the likely
+// spots in case MoeGo adds one, records any first name in images/groomers.json
+// (never overwriting an entry), and lists the rest at the end to add by hand.
 const firstName = (s) => String(s || "").trim().split(/\s+/)[0] || "";
 function staffName(c) {
   const lists = [c.staffs, c.staffList, c.appointment && c.appointment.staffs, c.groomers].filter(Array.isArray);

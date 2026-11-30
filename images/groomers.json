@@ -1,5 +1,5 @@
 {
-  "about": "Who groomed the dog in each before/after photo and Reel, keyed by the file name without its extension (pet-YYYY-MM-DD). The name is shown exactly as written here: 'Groomed by <name>'. A photo or Reel with no entry posts with no credit, and its approval issue says so. Filled for Aug 27-28 from MoeGo's daily appointment summary emails for those days.",
+  "about": "Who groomed the pet in each before/after photo or Reel, keyed by file name without extension. Filled from the MoeGo grooming calendar (staff column of each finished appointment), checked against MoeGo's daily appointment summary emails. MoeGo's grooming-report API has no staff field, so new media needs an entry added here by hand; until then the approval issue flags the groomer as unknown and the caption has no credit.",
   "byMedia": {
     "aummi-2026-08-28": "Kris",
     "aurora-2026-08-28": "Sidney",
@@ -9,11 +9,13 @@
     "ellie-2026-08-28": "Sidney",
     "ernie-2026-08-28": "Sidney",
     "griffey-2026-08-27": "Kayla",
+    "joey-2026-08-29": "Sidney",
     "leilani-2026-08-28": "Sadie",
     "lil-bit-2026-08-28": "Sidney",
     "lucy-2026-08-27": "Kris",
     "meemee-2026-08-27": "Kris",
     "nilla-2026-08-27": "Sadie",
+    "pickles-2026-08-29": "Sidney",
     "rocky-2026-08-27": "Kayla",
     "roxy-2026-08-27": "Sadie",
     "soohie-2026-08-28": "Kris",
