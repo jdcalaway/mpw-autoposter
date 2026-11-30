@@ -3162,7 +3162,7 @@
       "datetimeLocal": "2026-12-01T12:00:00",
       "pillar": "transformation",
       "pillarLabel": "Transformation",
-      "caption": "Does your dog have that one grooming move that makes you smile every time? Maybe a victory tail wag, a proud pose, or a little zoom around the yard? We're all about celebrating these post-groom personalities that show up when your pup feels fresh and cared for. Share your dog's signature moment after a groom! Ready to see your dog's unique shine? Book a mobile groom at mobilepetworks.com or call (509) 591-5913 to chat!",
+      "caption": "Does your dog have that one grooming move that makes you smile every time? Maybe a victory tail wag, a proud pose, or a little zoom around the yard? We're all about celebrating these post-groom personalities that show up when your pup feels fresh and cared for. Share your dog's signature moment after a groom! Ready to see your dog's unique shine? Book a mobile groom at mobilepetworks.com or call (509) 591-5913 to chat!\n\nGroomed by Kris ✂️",
       "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #TransformationTuesday #BeforeAndAfter #GroomingTransformation #TriCities #TriCitiesDogs",
       "imageIdea": "A before/after side-by-side. TIP: photograph every dog before and after — this is your best-performing content.",
       "prefersPhoto": true,
@@ -3179,7 +3179,6 @@
       ],
       "image": "images/reels/soohie-2026-08-28.jpg",
       "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/reels/soohie-2026-08-28.jpg",
-      "issueNumber": 100,
       "status": "pending_approval",
       "mediaHashes": [
         "602f8fa4ae36a099765d95895b8974d9c04aa50e06c6a3d0a831abdae63e7d05",
@@ -3190,7 +3189,10 @@
       "imageSource": "reel",
       "mediaType": "reel",
       "videoUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/reels/soohie-2026-08-28.mp4",
-      "contentHold": null
+      "contentHold": null,
+      "groomer": "Kris",
+      "supersededIssue": 100,
+      "issueNumber": 103
     },
     {
       "copyRevision": 1,
