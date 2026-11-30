@@ -35,3 +35,13 @@ test('actual repeated booking and tip records are blocked', async () => {
   const {posts}=JSON.parse(await readFile(new URL('../content/calendar.json',import.meta.url)));
   for (const date of ['2026-10-16','2026-10-14']) assert.ok(contentHoldReason(posts.find(p=>p.date===date),posts));
 });
+test('job ads are not held for matching an earlier job ad', () => {
+  const ad = {id:'ad1',date:'2026-11-23',status:'posted',pillar:'hiring',postFormat:'job_ad',caption:'Hiring a mobile dog groomer. 40% commission plus tips. Monday to Saturday. Apply online.',graphicText:'Now hiring a mobile groomer',mediaHashes:['card']};
+  const next = {id:'ad2',date:'2026-11-30',status:'planned',pillar:'hiring',postFormat:'job_ad',caption:ad.caption,graphicText:ad.graphicText,mediaHashes:['card']};
+  assert.equal(contentHoldReason(next, [ad]), null);
+  // A real photo or video still never repeats, even between job ads.
+  assert.match(contentHoldReason({...next,mediaSource:'photos/van.jpg'}, [{...ad,mediaSource:'photos/van.jpg'}]), /Photo/);
+  // Other posts are still checked against the job ad, and the job ad against them.
+  assert.match(contentHoldReason({...next,pillar:'booking',postFormat:'punchline'}, [ad]), /Caption/);
+  assert.match(contentHoldReason(next, [{...ad,pillar:'booking',postFormat:'punchline'}]), /Caption/);
+});
