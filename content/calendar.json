@@ -3179,8 +3179,8 @@
       ],
       "image": "images/reels/soohie-2026-08-28.jpg",
       "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/reels/soohie-2026-08-28.jpg",
-      "issueNumber": null,
-      "status": "planned",
+      "issueNumber": 100,
+      "status": "pending_approval",
       "mediaHashes": [
         "602f8fa4ae36a099765d95895b8974d9c04aa50e06c6a3d0a831abdae63e7d05",
         "dd82456955b6d750f14625537b3cdcd9261e1b263df570328b3eff57ad5d8eba"
