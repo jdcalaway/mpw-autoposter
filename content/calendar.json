@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T22:01:59.570Z",
+  "generatedAt": "2026-11-30T23:41:40.682Z",
   "timezone": "America/Los_Angeles",
   "posts": [
     {
@@ -3162,18 +3162,35 @@
       "datetimeLocal": "2026-12-01T12:00:00",
       "pillar": "transformation",
       "pillarLabel": "Transformation",
-      "caption": "",
+      "caption": "Does your dog have that one grooming move that makes you smile every time? Maybe a victory tail wag, a proud pose, or a little zoom around the yard? We're all about celebrating these post-groom personalities that show up when your pup feels fresh and cared for. Share your dog's signature moment after a groom! Ready to see your dog's unique shine? Book a mobile groom at mobilepetworks.com or call (509) 591-5913 to chat!",
       "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #TransformationTuesday #BeforeAndAfter #GroomingTransformation #TriCities #TriCitiesDogs",
       "imageIdea": "A before/after side-by-side. TIP: photograph every dog before and after — this is your best-performing content.",
       "prefersPhoto": true,
-      "graphicText": "",
-      "freshCopy": false,
-      "awaitingCopy": true,
-      "image": null,
-      "imageUrl": null,
+      "graphicText": "Your Dog’s Post-Groom Signature Move?",
+      "freshCopy": true,
+      "awaitingCopy": false,
+      "topic": "Celebrating dogs’ unique ways they show off after grooming",
+      "freshScene": "Illustration of happy dogs in different poses after grooming: a dog happily wagging its tail, one striking a proud stance, and another joyfully running in a yard, with a subtle mobile grooming van in the background at home.",
+      "postFormat": "question",
+      "supportLines": [
+        "Victory tail wag or proud pose?",
+        "That joyful 'zoom' around the yard?",
+        "What’s your dog’s signature post-groom move?"
+      ],
+      "image": "images/reels/soohie-2026-08-28.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/reels/soohie-2026-08-28.jpg",
       "issueNumber": null,
       "status": "planned",
-      "mediaHashes": []
+      "mediaHashes": [
+        "602f8fa4ae36a099765d95895b8974d9c04aa50e06c6a3d0a831abdae63e7d05",
+        "dd82456955b6d750f14625537b3cdcd9261e1b263df570328b3eff57ad5d8eba"
+      ],
+      "mediaSource": "images/reels/soohie-2026-08-28.mp4",
+      "videoRelPath": "images/reels/soohie-2026-08-28.mp4",
+      "imageSource": "reel",
+      "mediaType": "reel",
+      "videoUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/reels/soohie-2026-08-28.mp4",
+      "contentHold": null
     },
     {
       "copyRevision": 1,
@@ -3784,6 +3801,27 @@
       "awaitingCreative": true,
       "creativeAsset": null,
       "illustration": true,
+      "image": null,
+      "imageUrl": null,
+      "issueNumber": null,
+      "status": "planned",
+      "mediaHashes": []
+    },
+    {
+      "copyRevision": 1,
+      "id": "2026-12-29",
+      "date": "2026-12-29",
+      "time": "12:00",
+      "datetimeLocal": "2026-12-29T12:00:00",
+      "pillar": "transformation",
+      "pillarLabel": "Transformation",
+      "caption": "",
+      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #TransformationTuesday #BeforeAndAfter #GroomingTransformation #TriCities #TriCitiesDogs",
+      "imageIdea": "A before/after side-by-side. TIP: photograph every dog before and after — this is your best-performing content.",
+      "prefersPhoto": true,
+      "graphicText": "",
+      "freshCopy": false,
+      "awaitingCopy": true,
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
