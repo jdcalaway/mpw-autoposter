@@ -756,5 +756,22 @@
     "revision": 1,
     "model": "gpt-4.1-mini",
     "createdAt": "2026-11-28T20:54:22.392Z"
+  },
+  {
+    "caption": "Does your dog have that one grooming move that makes you smile every time? Maybe a victory tail wag, a proud pose, or a little zoom around the yard? We're all about celebrating these post-groom personalities that show up when your pup feels fresh and cared for. Share your dog's signature moment after a groom! Ready to see your dog's unique shine? Book a mobile groom at mobilepetworks.com or call (509) 591-5913 to chat!",
+    "headline": "Your Dog’s Post-Groom Signature Move?",
+    "topic": "Celebrating dogs’ unique ways they show off after grooming",
+    "scene": "Illustration of happy dogs in different poses after grooming: a dog happily wagging its tail, one striking a proud stance, and another joyfully running in a yard, with a subtle mobile grooming van in the background at home.",
+    "postFormat": "question",
+    "supportLines": [
+      "Victory tail wag or proud pose?",
+      "That joyful 'zoom' around the yard?",
+      "What’s your dog’s signature post-groom move?"
+    ],
+    "date": "2026-12-01",
+    "pillar": "transformation",
+    "revision": 1,
+    "model": "gpt-4.1-mini",
+    "createdAt": "2026-11-30T23:41:38.996Z"
   }
 ]
