@@ -15,9 +15,11 @@ function arg(name, fallback) {
   return i !== -1 && process.argv[i + 1] ? process.argv[i + 1] : fallback;
 }
 
-function buildHashtags(pillars, key, area) {
+function buildHashtags(pillars, key, area, date) {
   const p = pillars.pillars[key];
-  let tags = pillars.baseTags.concat(p.tags);
+  // Before/afters now run Tue, Thu and Sat; #TransformationTuesday only fits Tuesday.
+  const tuesday = date && new Date(`${date}T12:00:00Z`).getUTCDay() === 2;
+  let tags = pillars.baseTags.concat(p.tags.filter(t => tuesday || t !== "#TransformationTuesday"));
   if (area) {
     const clean = area.replace(/[^a-zA-Z0-9]/g, "");
     if (clean) tags.push("#" + clean, "#" + clean + "Dogs");
@@ -72,7 +74,7 @@ async function main() {
       pillar: key,
       pillarLabel: p.label,
       caption,
-      hashtags: buildHashtags(pillars, key, area),
+      hashtags: buildHashtags(pillars, key, area, date),
       imageIdea: p.imageIdea,
       prefersPhoto: !!p.prefersPhoto,
       graphicText: draft?.headline || "",

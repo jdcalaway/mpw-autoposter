@@ -119,6 +119,38 @@ function cardHtml({ photos, pet, note }) {
 </div></body></html>`;
 }
 
+// ---------- GROOMER CREDIT ----------
+// Best effort: the report's staff field name hasn't been confirmed, so check the
+// likely spots and record the first name in images/groomers.json (never
+// overwriting an entry). Missing ones are listed at the end to fill in by hand.
+const firstName = (s) => String(s || "").trim().split(/\s+/)[0] || "";
+function staffName(c) {
+  const lists = [c.staffs, c.staffList, c.appointment && c.appointment.staffs, c.groomers].filter(Array.isArray);
+  const cands = [
+    c.staffName, c.groomerName, c.staff && (c.staff.firstName || c.staff.name),
+    c.appointment && (c.appointment.staffName || (c.appointment.staff && (c.appointment.staff.firstName || c.appointment.staff.name))),
+    ...lists.flat().map((s) => s && (s.firstName || s.staffName || s.name)),
+  ];
+  return firstName(cands.find((v) => typeof v === "string" && v.trim()));
+}
+async function recordGroomers(found, missing, sampleKeys) {
+  const path = join(ROOT, "images", "groomers.json");
+  const data = existsSync(path) ? JSON.parse(await readFile(path, "utf8")) : { byMedia: {} };
+  data.byMedia = data.byMedia || {};
+  let added = 0;
+  for (const [stem, name] of found) if (!data.byMedia[stem]) { data.byMedia[stem] = name; added++; }
+  if (added) {
+    data.byMedia = Object.fromEntries(Object.entries(data.byMedia).sort(([a], [b]) => a.localeCompare(b)));
+    await writeFile(path, JSON.stringify(data, null, 2) + "\n");
+    console.log(`✓ Groomer recorded for ${added} new photo(s) in images/groomers.json.`);
+  }
+  const stillMissing = missing.filter((stem) => !data.byMedia[stem]);
+  if (stillMissing.length) {
+    console.log(`! No groomer found for: ${stillMissing.join(", ")}. Add them to images/groomers.json.`);
+    if (sampleKeys) console.log(`  (report fields seen: ${sampleKeys})`);
+  }
+}
+
 // ---------- PULL ----------
 async function pull() {
   const days = parseInt(argVal("--days", "7"), 10);
@@ -149,6 +181,8 @@ async function pull() {
   const page = await browser.newPage({ viewport: { width: 1080, height: 1350 }, deviceScaleFactor: 2 });
   const reelPage = await browser.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
   const manifest = [];
+  const groomersFound = [], groomersMissing = [];
+  let sampleKeys = "";
 
   for (const c of cards) {
     const sc = c.sendRecord && c.sendRecord[0] && c.sendRecord[0].sendContent;
@@ -189,9 +223,14 @@ async function pull() {
         }
       }
     }
-    manifest.push({ pet, date: c.serviceDate, photos: photos.length, note: noteText, frequency: (sc.recommendation && sc.recommendation.frequencyText) || "" });
+    const stem = `${slug}-${c.serviceDate}`;
+    const groomer = staffName(c);
+    if (groomer) groomersFound.push([stem, groomer]);
+    else { groomersMissing.push(stem); sampleKeys ||= Object.keys(c).join(", "); }
+    manifest.push({ pet, date: c.serviceDate, groomer: groomer || null, photos: photos.length, note: noteText, frequency: (sc.recommendation && sc.recommendation.frequencyText) || "" });
   }
   await browser.close();
+  await recordGroomers(groomersFound, groomersMissing, sampleKeys);
   await writeFile(join(HERE, "pulled.json"), JSON.stringify(manifest, null, 2));
   console.log(`\nDone: ${manifest.length} before/after images in images/photos/transformation/.`);
 }

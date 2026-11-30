@@ -1,5 +1,6 @@
 import {brandedPhoto} from './branding.mjs';
-import { unusedMedia } from "./content-policy.mjs";
+import { unusedMedia, fileHash, priorContent } from "./content-policy.mjs";
+import { petOf } from "./groomers.mjs";
 // Hybrid image resolution. For a given post: if you've dropped real photos into
 // images/photos/<pillar>/, use one (rotated deterministically by date). Otherwise
 // generate an on-brand graphic. Returns a repo-relative path.
@@ -57,23 +58,39 @@ export async function resolveImage({ cfg, post, posts = [] }) {
   }
 
   // Transformation posts alternate between Reels (video) and static before/after
-  // images — on "reel" dates, use a Reel if one is available (with its thumbnail
-  // for the approval-issue preview).
-  if (post.pillar === "transformation" && hash(post.date) % 2 === 0) {
-    const reels = (await unusedMedia((await listReels()).map(f => `images/reels/${f}`), post, posts)).map(f => f.split("/").pop());
-    if (reels.length) {
-      const mp4 = pick(reels, post.date);
-      const thumbRel = join("images", "reels", mp4.replace(/\.mp4$/, ".jpg")).replace(/\\/g, "/");
-      if (existsSync(join(ROOT, thumbRel))) {
-        return {
-          relPath: thumbRel,
-          videoRelPath: join("images", "reels", mp4).replace(/\\/g, "/"),
-          source: "reel",
-          sourceName: mp4,
-          mediaSource: `images/reels/${mp4}`,
-        };
+  // images. Media is never reused, and a dog already shown publicly is used again
+  // (in its other format) only when no other dog is left. When nothing is left the
+  // post falls back to a generic graphic and is flagged in the approval issue.
+  if (post.pillar === "transformation") {
+    const photos = (await listPhotos("transformation")).map(f => `images/photos/transformation/${f}`);
+    const reels = (await listReels()).map(f => `images/reels/${f}`)
+      .filter(f => existsSync(join(ROOT, f.replace(/\.mp4$/, ".jpg"))));
+    const unusedPhotos = await unusedMedia(photos, post, posts);
+    const unusedReels = await unusedMedia(reels, post, posts);
+    const shown = await shownPets([...photos, ...reels], post, posts);
+    const reelDay = hash(post.date) % 2 === 0;
+    const fresh = list => list.filter(f => !shown.has(petOf(f)));
+    const repeat = list => list.filter(f => shown.has(petOf(f)));
+    const tiers = reelDay
+      ? [fresh(unusedReels), fresh(unusedPhotos), repeat(unusedReels), repeat(unusedPhotos)]
+      : [fresh(unusedPhotos), fresh(unusedReels), repeat(unusedPhotos), repeat(unusedReels)];
+    const tier = tiers.find(t => t.length);
+    if (tier) {
+      const chosen = pick(tier, post.date);
+      const repeatPet = shown.has(petOf(chosen)) ? petName(chosen) : undefined;
+      if (chosen.endsWith(".mp4")) {
+        return { relPath: chosen.replace(/\.mp4$/, ".jpg"), videoRelPath: chosen, source: "reel",
+          sourceName: chosen.split("/").pop(), mediaSource: chosen, repeatPet };
       }
+      const name = chosen.split("/").pop();
+      const ext = name.match(PHOTO_EXT)[0].toLowerCase();
+      const rel = `images/generated/${post.date}-${post.pillar}${ext}`;
+      const sharp = (await import("sharp")).default;
+      await (await brandedPhoto(sharp, join(ROOT, chosen))).toFile(join(ROOT, rel));
+      return { relPath: rel, source: "photo", sourceName: name, mediaSource: chosen, repeatPet };
     }
+    const fallback = await renderFallback({ cfg, post, pillar });
+    return { ...fallback, mediaExhausted: true };
   }
 
   const photos = (await unusedMedia((await listPhotos(post.pillar)).map(f => `images/photos/${post.pillar}/${f}`), post, posts)).map(f => f.split("/").pop());
@@ -86,6 +103,10 @@ export async function resolveImage({ cfg, post, posts = [] }) {
     return { relPath: rel.replace(/\\/g, "/"), source: "photo", sourceName: chosen, mediaSource: `images/photos/${post.pillar}/${chosen}` };
   }
 
+  return renderFallback({ cfg, post, pillar });
+}
+
+async function renderFallback({ cfg, post, pillar }) {
   const lines = pillar.graphicLines && pillar.graphicLines.length ? pillar.graphicLines : [post.caption];
   const bodyText = post.graphicText || pick(lines, post.date);
   const rel = join("images", "generated", `${post.date}-${post.pillar}.jpg`);
@@ -98,4 +119,20 @@ export async function resolveImage({ cfg, post, posts = [] }) {
     outPath: join(ROOT, rel),
   });
   return { relPath: rel.replace(/\\/g, "/"), source: "graphic" };
+}
+
+const petName = (path) => petOf(path).split("-").map(w => w[0].toUpperCase() + w.slice(1)).join(" ");
+
+/** Dogs already shown (posted, approved or waiting for approval) in an earlier post,
+ *  matched by file fingerprint so older posts without a recorded file still count. */
+export async function shownPets(paths, post, posts) {
+  const petByHash = new Map();
+  for (const path of paths) petByHash.set(await fileHash(path), petOf(path));
+  const shown = new Set();
+  for (const p of priorContent(post, posts)) {
+    if (p.status === "skipped" || (p.status === "planned" && !p.image)) continue;
+    if (p.mediaSource) shown.add(petOf(p.mediaSource));
+    for (const h of p.mediaHashes || []) if (petByHash.has(h)) shown.add(petByHash.get(h));
+  }
+  return shown;
 }
