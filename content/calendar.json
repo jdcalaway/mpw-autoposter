@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T23:41:40.682Z",
+  "generatedAt": "2026-12-01T05:33:27.765Z",
   "timezone": "America/Los_Angeles",
   "posts": [
     {
@@ -3151,8 +3151,7 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
@@ -3198,50 +3197,8 @@
       "copyRevision": 1,
       "id": "2026-12-02",
       "date": "2026-12-02",
-      "time": "08:00",
-      "datetimeLocal": "2026-12-02T08:00:00",
-      "pillar": "tip",
-      "pillarLabel": "Pet care tip",
-      "caption": "",
-      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #DogCare #PetTips #DogGroomingTips #TriCities #TriCitiesDogs",
-      "imageIdea": "A grooming-in-action photo, or a clean text graphic with the tip on-brand.",
-      "prefersPhoto": false,
-      "graphicText": "",
-      "freshCopy": false,
-      "awaitingCopy": true,
-      "image": null,
-      "imageUrl": null,
-      "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
-    },
-    {
-      "copyRevision": 1,
-      "id": "2026-12-03",
-      "date": "2026-12-03",
-      "time": "18:00",
-      "datetimeLocal": "2026-12-03T18:00:00",
-      "pillar": "bts",
-      "pillarLabel": "Behind the scenes",
-      "caption": "",
-      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #BehindTheScenes #MobileGrooming #SmallBusiness #TriCities #TriCitiesDogs",
-      "imageIdea": "A photo or short video inside/of the van, or the groomer at work with a dog.",
-      "prefersPhoto": true,
-      "graphicText": "",
-      "freshCopy": false,
-      "awaitingCopy": true,
-      "image": null,
-      "imageUrl": null,
-      "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
-    },
-    {
-      "copyRevision": 1,
-      "id": "2026-12-04",
-      "date": "2026-12-04",
       "time": "10:00",
-      "datetimeLocal": "2026-12-04T10:00:00",
+      "datetimeLocal": "2026-12-02T10:00:00",
       "pillar": "booking",
       "pillarLabel": "Booking CTA",
       "caption": "",
@@ -3257,15 +3214,34 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
-      "id": "2026-12-05",
-      "date": "2026-12-05",
+      "id": "2026-12-03",
+      "date": "2026-12-03",
+      "time": "12:00",
+      "datetimeLocal": "2026-12-03T12:00:00",
+      "pillar": "transformation",
+      "pillarLabel": "Transformation",
+      "caption": "",
+      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #BeforeAndAfter #GroomingTransformation #TriCities #TriCitiesDogs",
+      "imageIdea": "A before/after side-by-side. TIP: photograph every dog before and after — this is your best-performing content.",
+      "prefersPhoto": true,
+      "graphicText": "",
+      "freshCopy": false,
+      "awaitingCopy": true,
+      "image": null,
+      "imageUrl": null,
+      "issueNumber": null,
+      "status": "planned"
+    },
+    {
+      "copyRevision": 1,
+      "id": "2026-12-04",
+      "date": "2026-12-04",
       "time": "18:00",
-      "datetimeLocal": "2026-12-05T18:00:00",
+      "datetimeLocal": "2026-12-04T18:00:00",
       "pillar": "hiring",
       "pillarLabel": "Groomer careers",
       "caption": "",
@@ -3281,8 +3257,27 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
+    },
+    {
+      "copyRevision": 1,
+      "id": "2026-12-05",
+      "date": "2026-12-05",
+      "time": "12:00",
+      "datetimeLocal": "2026-12-05T12:00:00",
+      "pillar": "transformation",
+      "pillarLabel": "Transformation",
+      "caption": "",
+      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #BeforeAndAfter #GroomingTransformation #TriCities #TriCitiesDogs",
+      "imageIdea": "A before/after side-by-side. TIP: photograph every dog before and after — this is your best-performing content.",
+      "prefersPhoto": true,
+      "graphicText": "",
+      "freshCopy": false,
+      "awaitingCopy": true,
+      "image": null,
+      "imageUrl": null,
+      "issueNumber": null,
+      "status": "planned"
     },
     {
       "copyRevision": 1,
@@ -3305,8 +3300,7 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
@@ -3329,8 +3323,7 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
@@ -3350,57 +3343,14 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
       "id": "2026-12-09",
       "date": "2026-12-09",
-      "time": "08:00",
-      "datetimeLocal": "2026-12-09T08:00:00",
-      "pillar": "tip",
-      "pillarLabel": "Pet care tip",
-      "caption": "",
-      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #DogCare #PetTips #DogGroomingTips #TriCities #TriCitiesDogs",
-      "imageIdea": "A grooming-in-action photo, or a clean text graphic with the tip on-brand.",
-      "prefersPhoto": false,
-      "graphicText": "",
-      "freshCopy": false,
-      "awaitingCopy": true,
-      "image": null,
-      "imageUrl": null,
-      "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
-    },
-    {
-      "copyRevision": 1,
-      "id": "2026-12-10",
-      "date": "2026-12-10",
-      "time": "18:00",
-      "datetimeLocal": "2026-12-10T18:00:00",
-      "pillar": "bts",
-      "pillarLabel": "Behind the scenes",
-      "caption": "",
-      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #BehindTheScenes #MobileGrooming #SmallBusiness #TriCities #TriCitiesDogs",
-      "imageIdea": "A photo or short video inside/of the van, or the groomer at work with a dog.",
-      "prefersPhoto": true,
-      "graphicText": "",
-      "freshCopy": false,
-      "awaitingCopy": true,
-      "image": null,
-      "imageUrl": null,
-      "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
-    },
-    {
-      "copyRevision": 1,
-      "id": "2026-12-11",
-      "date": "2026-12-11",
       "time": "10:00",
-      "datetimeLocal": "2026-12-11T10:00:00",
+      "datetimeLocal": "2026-12-09T10:00:00",
       "pillar": "booking",
       "pillarLabel": "Booking CTA",
       "caption": "",
@@ -3416,15 +3366,34 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
-      "id": "2026-12-12",
-      "date": "2026-12-12",
+      "id": "2026-12-10",
+      "date": "2026-12-10",
+      "time": "12:00",
+      "datetimeLocal": "2026-12-10T12:00:00",
+      "pillar": "transformation",
+      "pillarLabel": "Transformation",
+      "caption": "",
+      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #BeforeAndAfter #GroomingTransformation #TriCities #TriCitiesDogs",
+      "imageIdea": "A before/after side-by-side. TIP: photograph every dog before and after — this is your best-performing content.",
+      "prefersPhoto": true,
+      "graphicText": "",
+      "freshCopy": false,
+      "awaitingCopy": true,
+      "image": null,
+      "imageUrl": null,
+      "issueNumber": null,
+      "status": "planned"
+    },
+    {
+      "copyRevision": 1,
+      "id": "2026-12-11",
+      "date": "2026-12-11",
       "time": "18:00",
-      "datetimeLocal": "2026-12-12T18:00:00",
+      "datetimeLocal": "2026-12-11T18:00:00",
       "pillar": "hiring",
       "pillarLabel": "Groomer careers",
       "caption": "",
@@ -3440,8 +3409,27 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
+    },
+    {
+      "copyRevision": 1,
+      "id": "2026-12-12",
+      "date": "2026-12-12",
+      "time": "12:00",
+      "datetimeLocal": "2026-12-12T12:00:00",
+      "pillar": "transformation",
+      "pillarLabel": "Transformation",
+      "caption": "",
+      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #BeforeAndAfter #GroomingTransformation #TriCities #TriCitiesDogs",
+      "imageIdea": "A before/after side-by-side. TIP: photograph every dog before and after — this is your best-performing content.",
+      "prefersPhoto": true,
+      "graphicText": "",
+      "freshCopy": false,
+      "awaitingCopy": true,
+      "image": null,
+      "imageUrl": null,
+      "issueNumber": null,
+      "status": "planned"
     },
     {
       "copyRevision": 1,
@@ -3464,8 +3452,7 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
@@ -3488,8 +3475,7 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
@@ -3509,57 +3495,14 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
       "id": "2026-12-16",
       "date": "2026-12-16",
-      "time": "08:00",
-      "datetimeLocal": "2026-12-16T08:00:00",
-      "pillar": "tip",
-      "pillarLabel": "Pet care tip",
-      "caption": "",
-      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #DogCare #PetTips #DogGroomingTips #TriCities #TriCitiesDogs",
-      "imageIdea": "A grooming-in-action photo, or a clean text graphic with the tip on-brand.",
-      "prefersPhoto": false,
-      "graphicText": "",
-      "freshCopy": false,
-      "awaitingCopy": true,
-      "image": null,
-      "imageUrl": null,
-      "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
-    },
-    {
-      "copyRevision": 1,
-      "id": "2026-12-17",
-      "date": "2026-12-17",
-      "time": "18:00",
-      "datetimeLocal": "2026-12-17T18:00:00",
-      "pillar": "bts",
-      "pillarLabel": "Behind the scenes",
-      "caption": "",
-      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #BehindTheScenes #MobileGrooming #SmallBusiness #TriCities #TriCitiesDogs",
-      "imageIdea": "A photo or short video inside/of the van, or the groomer at work with a dog.",
-      "prefersPhoto": true,
-      "graphicText": "",
-      "freshCopy": false,
-      "awaitingCopy": true,
-      "image": null,
-      "imageUrl": null,
-      "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
-    },
-    {
-      "copyRevision": 1,
-      "id": "2026-12-18",
-      "date": "2026-12-18",
       "time": "10:00",
-      "datetimeLocal": "2026-12-18T10:00:00",
+      "datetimeLocal": "2026-12-16T10:00:00",
       "pillar": "booking",
       "pillarLabel": "Booking CTA",
       "caption": "",
@@ -3575,15 +3518,34 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
-      "id": "2026-12-19",
-      "date": "2026-12-19",
+      "id": "2026-12-17",
+      "date": "2026-12-17",
+      "time": "12:00",
+      "datetimeLocal": "2026-12-17T12:00:00",
+      "pillar": "transformation",
+      "pillarLabel": "Transformation",
+      "caption": "",
+      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #BeforeAndAfter #GroomingTransformation #TriCities #TriCitiesDogs",
+      "imageIdea": "A before/after side-by-side. TIP: photograph every dog before and after — this is your best-performing content.",
+      "prefersPhoto": true,
+      "graphicText": "",
+      "freshCopy": false,
+      "awaitingCopy": true,
+      "image": null,
+      "imageUrl": null,
+      "issueNumber": null,
+      "status": "planned"
+    },
+    {
+      "copyRevision": 1,
+      "id": "2026-12-18",
+      "date": "2026-12-18",
       "time": "18:00",
-      "datetimeLocal": "2026-12-19T18:00:00",
+      "datetimeLocal": "2026-12-18T18:00:00",
       "pillar": "hiring",
       "pillarLabel": "Groomer careers",
       "caption": "",
@@ -3599,8 +3561,27 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
+    },
+    {
+      "copyRevision": 1,
+      "id": "2026-12-19",
+      "date": "2026-12-19",
+      "time": "12:00",
+      "datetimeLocal": "2026-12-19T12:00:00",
+      "pillar": "transformation",
+      "pillarLabel": "Transformation",
+      "caption": "",
+      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #BeforeAndAfter #GroomingTransformation #TriCities #TriCitiesDogs",
+      "imageIdea": "A before/after side-by-side. TIP: photograph every dog before and after — this is your best-performing content.",
+      "prefersPhoto": true,
+      "graphicText": "",
+      "freshCopy": false,
+      "awaitingCopy": true,
+      "image": null,
+      "imageUrl": null,
+      "issueNumber": null,
+      "status": "planned"
     },
     {
       "copyRevision": 1,
@@ -3623,8 +3604,7 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
@@ -3647,8 +3627,7 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
@@ -3668,57 +3647,14 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
       "id": "2026-12-23",
       "date": "2026-12-23",
-      "time": "08:00",
-      "datetimeLocal": "2026-12-23T08:00:00",
-      "pillar": "tip",
-      "pillarLabel": "Pet care tip",
-      "caption": "",
-      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #DogCare #PetTips #DogGroomingTips #TriCities #TriCitiesDogs",
-      "imageIdea": "A grooming-in-action photo, or a clean text graphic with the tip on-brand.",
-      "prefersPhoto": false,
-      "graphicText": "",
-      "freshCopy": false,
-      "awaitingCopy": true,
-      "image": null,
-      "imageUrl": null,
-      "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
-    },
-    {
-      "copyRevision": 1,
-      "id": "2026-12-24",
-      "date": "2026-12-24",
-      "time": "18:00",
-      "datetimeLocal": "2026-12-24T18:00:00",
-      "pillar": "bts",
-      "pillarLabel": "Behind the scenes",
-      "caption": "",
-      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #BehindTheScenes #MobileGrooming #SmallBusiness #TriCities #TriCitiesDogs",
-      "imageIdea": "A photo or short video inside/of the van, or the groomer at work with a dog.",
-      "prefersPhoto": true,
-      "graphicText": "",
-      "freshCopy": false,
-      "awaitingCopy": true,
-      "image": null,
-      "imageUrl": null,
-      "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
-    },
-    {
-      "copyRevision": 1,
-      "id": "2026-12-25",
-      "date": "2026-12-25",
       "time": "10:00",
-      "datetimeLocal": "2026-12-25T10:00:00",
+      "datetimeLocal": "2026-12-23T10:00:00",
       "pillar": "booking",
       "pillarLabel": "Booking CTA",
       "caption": "",
@@ -3734,15 +3670,34 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
-      "id": "2026-12-26",
-      "date": "2026-12-26",
+      "id": "2026-12-24",
+      "date": "2026-12-24",
+      "time": "12:00",
+      "datetimeLocal": "2026-12-24T12:00:00",
+      "pillar": "transformation",
+      "pillarLabel": "Transformation",
+      "caption": "",
+      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #BeforeAndAfter #GroomingTransformation #TriCities #TriCitiesDogs",
+      "imageIdea": "A before/after side-by-side. TIP: photograph every dog before and after — this is your best-performing content.",
+      "prefersPhoto": true,
+      "graphicText": "",
+      "freshCopy": false,
+      "awaitingCopy": true,
+      "image": null,
+      "imageUrl": null,
+      "issueNumber": null,
+      "status": "planned"
+    },
+    {
+      "copyRevision": 1,
+      "id": "2026-12-25",
+      "date": "2026-12-25",
       "time": "18:00",
-      "datetimeLocal": "2026-12-26T18:00:00",
+      "datetimeLocal": "2026-12-25T18:00:00",
       "pillar": "hiring",
       "pillarLabel": "Groomer careers",
       "caption": "",
@@ -3758,8 +3713,27 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
+    },
+    {
+      "copyRevision": 1,
+      "id": "2026-12-26",
+      "date": "2026-12-26",
+      "time": "12:00",
+      "datetimeLocal": "2026-12-26T12:00:00",
+      "pillar": "transformation",
+      "pillarLabel": "Transformation",
+      "caption": "",
+      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #BeforeAndAfter #GroomingTransformation #TriCities #TriCitiesDogs",
+      "imageIdea": "A before/after side-by-side. TIP: photograph every dog before and after — this is your best-performing content.",
+      "prefersPhoto": true,
+      "graphicText": "",
+      "freshCopy": false,
+      "awaitingCopy": true,
+      "image": null,
+      "imageUrl": null,
+      "issueNumber": null,
+      "status": "planned"
     },
     {
       "copyRevision": 1,
@@ -3782,8 +3756,7 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
@@ -3806,8 +3779,7 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
@@ -3827,8 +3799,7 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     }
   ]
 }
