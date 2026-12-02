@@ -3230,7 +3230,7 @@
       "image": "images/generated/2026-12-02-creative.jpg",
       "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/generated/2026-12-02-creative.jpg",
       "issueNumber": 104,
-      "status": "pending_approval",
+      "status": "skipped",
       "mediaHashes": [
         "b82e004a50c5169e45e6286d17a622acc746347377e32ff2e836829054196016",
         "2fc09ad149c2a39618aac026b5f87d7e8c41cc06c5bae5c57274ab34eb34f008"
