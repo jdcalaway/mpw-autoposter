@@ -671,9 +671,16 @@
     {
       "date": "2026-12-02",
       "day": "2026-12-02",
-      "status": "requesting",
+      "status": "rejected",
       "model": "gpt-4.1-mini",
-      "revision": 1
+      "revision": 1,
+      "httpStatus": null,
+      "reason": "Graphic wording already used on 2026-10-25.",
+      "rejectedDraft": {
+        "caption": "The doorbell rings, and your pup trots out to the porch. No chaos, no car rides—just familiar sights and a gentle greeting. A calm moment unfolds as the groomer works their magic right outside your door. Your dog gets their fresh new look, and when it's done, they settle back into their favorite sunny spot at home, tail wagging and relaxed.\n\nThis is more than grooming; it's a personal experience tailored to your dog's comfort in their own space. Curious if this gentle, at-home touch is right for your pup? Ask about appointments at mobilepetworks.com or call (509) 591-5913—we’d love to help you explore mobile grooming in the Tri-Cities.",
+        "headline": "Home Sweet Groom: Calm Care Just Outside Your Door",
+        "topic": "The comfort advantage of mobile grooming at home"
+      }
     }
   ],
   "resolvedAuthAttempts": [
