@@ -790,5 +790,22 @@
     "revision": 1,
     "model": "gpt-4.1-mini",
     "createdAt": "2026-12-02T11:46:51.637Z"
+  },
+  {
+    "caption": "Some dogs wear their fresh groom like a badge of honor, gaining a little extra spring in their step or that slow, satisfied stretch right by their favorite window. Here’s what professional grooming brings beyond the look:\n\n• Helps keep their coat healthy and mat-free, which means less tugging and discomfort\n• Removes dirt and allergens that could irritate their skin\n• Gives your dog a calm, one-on-one experience focused entirely on them\n\nMobile Pet Works brings this transformation right to your doorstep in the Tri-Cities. Ready to see what a groom can do? Visit mobilepetworks.com or call (509) 591-5913 to ask about your pup’s next appointment today!",
+    "headline": "Why a Groom is More Than a Fresh Look for Your Dog",
+    "topic": "The real benefits of professional grooming for dogs",
+    "scene": "Illustrate a content dog stretching in its cozy home spot, sunlight streaming through a window, while a gentle groomer brushes the dog with a warm smile nearby, set in a calm, inviting living room space.",
+    "postFormat": "checklist",
+    "supportLines": [
+      "Keeps coat mat-free and healthy",
+      "Removes dirt and skin irritants",
+      "Offers calm, focused care at home"
+    ],
+    "date": "2026-12-03",
+    "pillar": "transformation",
+    "revision": 1,
+    "model": "gpt-4.1-mini",
+    "createdAt": "2026-12-02T11:46:59.087Z"
   }
 ]
