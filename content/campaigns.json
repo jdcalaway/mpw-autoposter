@@ -400,5 +400,21 @@
     "availableFrom": "2026-11-13",
     "expiresOn": "2027-01-12",
     "batchId": "post-2026-11-14"
+  },
+  {
+    "id": "ai-2026-12-02-booking",
+    "freshCopy": true,
+    "targetDate": "2026-12-02",
+    "pillar": "booking",
+    "objective": "booking",
+    "headline": "Grooming Visits That Feel Like Part of the Neighborhood",
+    "caption": "The van eases onto the quiet street, and through the window, a furry friend spots the familiar sight. No strange sounds, no rides—just a peaceful grooming session unfolding in the front yard's shade. An hour later, a freshly styled pup trots back inside, tail held high and spirits calm.\n\nMobile Pet Works brings the grooming salon right to your home in the Tri-Cities, blending comfort and care without the hassle of travel. Interested in this neighborhood-level pampering for your dog? Give us a call at (509) 591-5913 or visit mobilepetworks.com to ask about booking a session.",
+    "asset": "images/creative/cloud/ai-2026-12-02-booking.jpg",
+    "generator": "github-openai",
+    "sourceTemplateId": "fresh-copy-2026-12-02",
+    "createdAt": "2026-12-02",
+    "availableFrom": "2026-12-02",
+    "expiresOn": "2027-01-31",
+    "batchId": "post-2026-12-02"
   }
 ]
