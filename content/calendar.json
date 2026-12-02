@@ -3229,8 +3229,8 @@
       ],
       "image": "images/generated/2026-12-02-creative.jpg",
       "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/generated/2026-12-02-creative.jpg",
-      "issueNumber": null,
-      "status": "planned",
+      "issueNumber": 104,
+      "status": "pending_approval",
       "mediaHashes": [
         "b82e004a50c5169e45e6286d17a622acc746347377e32ff2e836829054196016",
         "2fc09ad149c2a39618aac026b5f87d7e8c41cc06c5bae5c57274ab34eb34f008"
@@ -3263,8 +3263,8 @@
       ],
       "image": "images/reels/leilani-2026-08-28.jpg",
       "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/reels/leilani-2026-08-28.jpg",
-      "issueNumber": null,
-      "status": "planned",
+      "issueNumber": 105,
+      "status": "pending_approval",
       "mediaHashes": [
         "ae6193c797f60b1385c357e0f2d3236d782676882825cdb9acdd645331c6944c",
         "717a37896d86749528a4f0bc95b218f2e1d10bf202d907ace7eebc9625210143"
