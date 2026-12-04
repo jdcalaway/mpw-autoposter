@@ -720,7 +720,7 @@
     {
       "date": "2026-12-05",
       "day": "2026-12-04",
-      "status": "requesting",
+      "status": "complete",
       "model": "gpt-4.1-mini",
       "revision": 1
     }

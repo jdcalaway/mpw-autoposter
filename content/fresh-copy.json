@@ -824,5 +824,22 @@
     "revision": 1,
     "model": "gpt-4.1-mini",
     "createdAt": "2026-12-03T15:51:26.195Z"
+  },
+  {
+    "caption": "When your dog emerges from grooming, what’s their signature move? Is it a proud tail wag, a quick zoom around the yard, or a regal flop onto the favorite couch spot? Professional grooming isn’t just about looking good — it’s about feeling fresh and confident at home. Mobile Pet Works brings the salon to your doorstep in Tri-Cities so every pup can show off their unique style. Curious when your dog might need their next glow-up? Visit mobilepetworks.com or call (509) 591-5913 to chat!",
+    "headline": "Celebrate Your Dog’s Unique Post-Groom Personality",
+    "topic": "Celebrating what professional grooming means for a dog",
+    "scene": "A warm illustration featuring a happy dog striking a playful pose in a sunlit living room, with a grooming van parked outside the window, symbolizing the comfort of home grooming.",
+    "postFormat": "punchline",
+    "supportLines": [
+      "Tail wags say \"I’m fresh!\"",
+      "Zooms or stretches? Every dog’s style.",
+      "Grooming care brings comfort and confidence."
+    ],
+    "date": "2026-12-05",
+    "pillar": "transformation",
+    "revision": 1,
+    "model": "gpt-4.1-mini",
+    "createdAt": "2026-12-04T21:28:32.561Z"
   }
 ]
