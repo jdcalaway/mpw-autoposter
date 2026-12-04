@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T17:02:36.736Z",
+  "generatedAt": "2026-12-04T22:20:56.816Z",
   "timezone": "America/Los_Angeles",
   "posts": [
     {
@@ -3328,18 +3328,36 @@
       "datetimeLocal": "2026-12-05T12:00:00",
       "pillar": "transformation",
       "pillarLabel": "Transformation",
-      "caption": "",
+      "caption": "When your dog emerges from grooming, what’s their signature move? Is it a proud tail wag, a quick zoom around the yard, or a regal flop onto the favorite couch spot? Professional grooming isn’t just about looking good — it’s about feeling fresh and confident at home. Mobile Pet Works brings the salon to your doorstep in Tri-Cities so every pup can show off their unique style. Curious when your dog might need their next glow-up? Visit mobilepetworks.com or call (509) 591-5913 to chat!\n\nGroomed by Kris ✂️",
       "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #BeforeAndAfter #GroomingTransformation #TriCities #TriCitiesDogs",
       "imageIdea": "A before/after side-by-side. TIP: photograph every dog before and after — this is your best-performing content.",
       "prefersPhoto": true,
-      "graphicText": "",
-      "freshCopy": false,
-      "awaitingCopy": true,
-      "image": null,
-      "imageUrl": null,
+      "graphicText": "Celebrate Your Dog’s Unique Post-Groom Personality",
+      "freshCopy": true,
+      "awaitingCopy": false,
+      "topic": "Celebrating what professional grooming means for a dog",
+      "freshScene": "A warm illustration featuring a happy dog striking a playful pose in a sunlit living room, with a grooming van parked outside the window, symbolizing the comfort of home grooming.",
+      "postFormat": "punchline",
+      "supportLines": [
+        "Tail wags say \"I’m fresh!\"",
+        "Zooms or stretches? Every dog’s style.",
+        "Grooming care brings comfort and confidence."
+      ],
+      "image": "images/reels/aummi-2026-08-28.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/reels/aummi-2026-08-28.jpg",
       "issueNumber": null,
       "status": "planned",
-      "mediaHashes": []
+      "mediaHashes": [
+        "530eb3596b8fb6cf7c436fc568ea79c3dd50414669eebcb4e70c6139e0f8799b",
+        "8197c9e7f70404ede544d2fd0150bb936f1cbeaafbd5143e71f4abbedb1abdf4"
+      ],
+      "mediaSource": "images/reels/aummi-2026-08-28.mp4",
+      "groomer": "Kris",
+      "videoRelPath": "images/reels/aummi-2026-08-28.mp4",
+      "imageSource": "reel",
+      "mediaType": "reel",
+      "videoUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/reels/aummi-2026-08-28.mp4",
+      "contentHold": null
     },
     {
       "copyRevision": 1,
@@ -3950,6 +3968,27 @@
       "awaitingCreative": true,
       "creativeAsset": null,
       "illustration": true,
+      "image": null,
+      "imageUrl": null,
+      "issueNumber": null,
+      "status": "planned",
+      "mediaHashes": []
+    },
+    {
+      "copyRevision": 1,
+      "id": "2027-01-02",
+      "date": "2027-01-02",
+      "time": "12:00",
+      "datetimeLocal": "2027-01-02T12:00:00",
+      "pillar": "transformation",
+      "pillarLabel": "Transformation",
+      "caption": "",
+      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #BeforeAndAfter #GroomingTransformation #TriCities #TriCitiesDogs",
+      "imageIdea": "A before/after side-by-side. TIP: photograph every dog before and after — this is your best-performing content.",
+      "prefersPhoto": true,
+      "graphicText": "",
+      "freshCopy": false,
+      "awaitingCopy": true,
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
