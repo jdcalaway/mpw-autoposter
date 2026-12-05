@@ -3351,7 +3351,7 @@
       "image": "images/reels/aummi-2026-08-28.jpg",
       "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/reels/aummi-2026-08-28.jpg",
       "issueNumber": 107,
-      "status": "pending_approval",
+      "status": "posted",
       "mediaHashes": [
         "530eb3596b8fb6cf7c436fc568ea79c3dd50414669eebcb4e70c6139e0f8799b",
         "8197c9e7f70404ede544d2fd0150bb936f1cbeaafbd5143e71f4abbedb1abdf4"
@@ -3362,7 +3362,12 @@
       "imageSource": "reel",
       "mediaType": "reel",
       "videoUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/reels/aummi-2026-08-28.mp4",
-      "contentHold": null
+      "contentHold": null,
+      "postedAt": "2026-12-05T13:09:11",
+      "results": {
+        "facebook": "1827150151837534",
+        "instagram": "18357540379268726"
+      }
     },
     {
       "copyRevision": 1,
