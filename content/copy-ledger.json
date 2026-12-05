@@ -737,6 +737,13 @@
         "headline": "Porch Breeze or Living Room Lounge? Grooming Spots at Home",
         "topic": "Choosing your dog’s preferred home grooming spot"
       }
+    },
+    {
+      "date": "2026-12-06",
+      "day": "2026-12-05",
+      "status": "requesting",
+      "model": "gpt-4.1-mini",
+      "revision": 1
     }
   ],
   "resolvedAuthAttempts": [
