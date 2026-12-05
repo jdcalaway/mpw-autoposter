@@ -3313,12 +3313,17 @@
       "image": "images/generated/2026-12-04-hiring.jpg",
       "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/generated/2026-12-04-hiring.jpg",
       "issueNumber": 106,
-      "status": "pending_approval",
+      "status": "posted",
       "mediaHashes": [
         "62edde7a454cf5ce71dd6e70aca692c934192ca10add71cecc37137a3516bb27"
       ],
       "imageSource": "graphic",
-      "contentHold": null
+      "contentHold": null,
+      "postedAt": "2026-12-04T19:22:02",
+      "results": {
+        "facebook": "1585957798283717_1833992912062692",
+        "instagram": "18033745250880991"
+      }
     },
     {
       "copyRevision": 1,
