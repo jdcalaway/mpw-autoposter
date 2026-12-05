@@ -841,5 +841,22 @@
     "revision": 1,
     "model": "gpt-4.1-mini",
     "createdAt": "2026-12-04T21:28:32.561Z"
+  },
+  {
+    "caption": "Does your dog react differently to grooming depending on where you start: the favorite sunny spot by the window or the busy kitchen tile? Some dogs get energized by the change in scenery, while others crave the calm of their familiar nook. Which side do you think your dog falls on? Does a known quiet corner soothe them during grooming, or does a new vantage point keep them curious and engaged? Reach out at mobilepetworks.com or call (509) 591-5913 to discuss the perfect grooming setup for your pup in Tri-Cities.",
+    "headline": "Sunny Spot or Kitchen Tile? Your Dog’s Grooming Preference",
+    "topic": "How home environment impacts a dog’s grooming comfort",
+    "scene": "Illustration of a split home interior: one half shows a sunlit cozy living room corner with a dog calmly sitting, the other half shows a tiled kitchen floor with a playful dog looking curious. Each side highlights a different grooming setting at home.",
+    "postFormat": "two_sides",
+    "supportLines": [
+      "Cozy corners soothe some dogs during grooming",
+      "Change of scenery keeps others engaged",
+      "Which grooming spot suits your dog best?"
+    ],
+    "date": "2026-12-06",
+    "pillar": "booking",
+    "revision": 1,
+    "model": "gpt-4.1-mini",
+    "createdAt": "2026-12-05T21:16:34.725Z"
   }
 ]
