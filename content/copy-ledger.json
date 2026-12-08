@@ -989,6 +989,17 @@
           "What’s your dog’s signature trim?"
         ]
       }
+    },
+    {
+      "date": "2026-12-07",
+      "slotId": "2026-12-07",
+      "pillar": "hiring",
+      "revision": 1,
+      "day": "2026-12-08",
+      "model": "gpt-4.1-mini",
+      "status": "requesting",
+      "creativeHash": "dac427fdd2672e65711f23092c9c19c59f40d0e9e11c2e77fa8d368133aae417",
+      "historyHash": "00bb586512b0d60a44c19982455dd2c7577fc8a8c45b2778a9835899667d2fdd"
     }
   ],
   "adjudications": [
