@@ -821,9 +821,23 @@
       "revision": 1,
       "day": "2026-12-07",
       "model": "gpt-4.1-mini",
-      "status": "requesting",
+      "status": "rejected",
       "creativeHash": "3aae9c577f67ee09d735f2a40685d8338ef93f54730a0dea00eccf90c10aac82",
-      "historyHash": "5ce8d19a14c6b09ef218369553c99d81e51e7ce4daaca130e84bcadd6ffc4fec"
+      "historyHash": "5ce8d19a14c6b09ef218369553c99d81e51e7ce4daaca130e84bcadd6ffc4fec",
+      "verdict": "duplicate",
+      "matchedId": "2026-11-10|transformation|1||65d2df22d50533389bbd1d3fbe35eaf64c52231554f9ed29531d31358455265f",
+      "reason": "Concept already used: The candidate caption and headline ask about dogs' unique signature post-groom moves and celebrate the unique ways dogs show off after grooming, which is substantially the same premise as the historical content dated 2026-11-10 with headline 'What’s Your Dog’s Signature Post-Groom Move?' The specific question about the dog's signature move after a groom and the tone of celebrating each dog's unique expression post-groom matches closely despite different wording.",
+      "rejectedDraft": {
+        "caption": "When your dog’s groom is done, what's their go-to post-care move? Do they strut with pride, bounce for a quick play, or find a cozy spot to unwind? Every pup expresses their fresh feeling differently — and that's what makes grooming special! What’s your dog's signature post-groom ritual? Share your stories below! If you’d like to see your dog’s unique shine, book at mobilepetworks.com or call (509) 591-5913. We look forward to meeting your furry friend!",
+        "headline": "What’s Your Dog’s Unique Move After a Groom?",
+        "topic": "Celebrating the unique ways dogs show off after grooming",
+        "postFormat": "question",
+        "supportLines": [
+          "Strut proud or zoom playfully?",
+          "Or lounge in a sunny spot?",
+          "Tell us your dog’s signature move!"
+        ]
+      }
     }
   ]
 }
