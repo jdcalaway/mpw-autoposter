@@ -4,9 +4,9 @@ import {readFile,writeFile} from 'node:fs/promises';
 import {join} from 'node:path';
 import {pathToFileURL} from 'node:url';
 import {ROOT,nowLocalString} from './lib/util.mjs';
-import {slotId,revision,combinedHistory,creativeDigest,receiptHoldReason} from './lib/concept-policy.mjs';
-import {copyBlock} from './lib/fresh-copy.mjs';
-import {reviewBlock} from './lib/novelty-review.mjs';
+import {slotId,revision,combinedHistory,creativeDigest,historyDigest,historyFor,makeReceipt,receiptHoldReason} from './lib/concept-policy.mjs';
+import {copyBlock,validateCopy} from './lib/fresh-copy.mjs';
+import {reviewBlock,correctKnownFalsePositive} from './lib/novelty-review.mjs';
 
 const read=async(root,name,fallback)=>{try{return JSON.parse(await readFile(join(root,'content',name+'.json'),'utf8'));}catch(e){if(e.code==='ENOENT'&&fallback!==undefined)return fallback;throw e;}};
 const save=async(root,cal)=>writeFile(join(root,'content/calendar.json'),JSON.stringify(cal,null,2)+'\n');
@@ -43,6 +43,53 @@ export async function createTestSlot({root=ROOT,now,ownerRequest=false}={}) {
   await save(root,cal);
   return slot;
 }
+// Recover only the exact, previously validated test draft and original AI
+// decision on the exact same archive. Retain the paid rejection in the ledger;
+// record the separate deterministic correction. No new API requests or budgets.
+export async function recoverTestDraft({root=ROOT,today}={}) {
+  const cfg=await config(root);today ||= nowLocalString(cfg.timezone).slice(0,10);
+  const req=await read(root,'manual-test-request');
+  if(req.date!==today||req.slotId!=='test-'+today||req.ownerLogin!==cfg.approverLogin||!req.recovery)
+    throw Error('Exact dated owner recovery request required.');
+  const cal=await read(root,'calendar');
+  const post=cal.posts.find(p=>p.isTest&&p.id===req.slotId);
+  const ledger=await read(root,'copy-ledger');
+  const drafts=await read(root,'fresh-copy',[]);
+  const saved=drafts.find(d=>slotId(d)===req.slotId&&revision(d)===revision(post||{}));
+  if(saved) {
+    if(saved.noveltyReview?.creativeHash!==req.recovery.creativeHash||
+       receiptHoldReason({...post,...saved,graphicText:saved.headline},combinedHistory(cal.posts,drafts,ledger.attempts,ledger.reviews),saved.noveltyReview))
+      throw Error('Existing test draft differs or has stale review.');
+    return saved;
+  }
+  if(!post||post.status!=='planned'||post.issueNumber||post.image||post.caption)
+    throw Error('Recovery requires an untouched planned test slot.');
+  const old=ledger.reviews.find(a=>slotId(a)===req.slotId&&a.status==='rejected'&&a.verdict==='duplicate'&&
+    a.creativeHash===req.recovery.creativeHash&&a.historyHash===req.recovery.historyHash&&
+    a.matchedId===req.recovery.matchedId&&revision(a)===revision(post));
+  if(!old?.rejectedDraft)throw Error('Original rejected review not found.');
+  // Scene is not used by this real-media transformation and was not retained in
+  // old rejectedDraft fields. The caption/headline/topic/supportLines stay exact.
+  const draft={...old.rejectedDraft,scene:'Real-media transformation; no generated illustration requested.'};
+  const candidate={...post,...draft,graphicText:draft.headline};
+  const archive=combinedHistory(cal.posts,drafts,ledger.attempts,ledger.reviews);
+  if(creativeDigest(candidate)!==old.creativeHash||historyDigest(candidate,archive)!==old.historyHash)
+    throw Error('Creative or reviewed history changed; a new review is required.');
+  const result=correctKnownFalsePositive(candidate,archive,old);
+  if(result.verdict!=='original'||!result.correction)throw Error('Rejection is not a proven known false positive.');
+  validateCopy(draft,post,historyFor(candidate,archive),cfg.business);
+  const receipt={...makeReceipt(candidate,archive),method:'corrected-ai-review',correction:result.correction};
+  const savedDraft={...draft,noveltyReview:receipt,date:today,slotId:post.id,isTest:true,
+    pillar:post.pillar,revision:revision(post),model:old.model,createdAt:new Date().toISOString()};
+  ledger.adjudications ||= [];
+  ledger.adjudications.push({date:today,slotId:post.id,revision:revision(post),creativeHash:receipt.creativeHash,
+    historyHash:receipt.historyHash,method:receipt.method,correction:result.correction,
+    reason:result.reason,ownerRequest:true,reviewedAt:receipt.reviewedAt});
+  drafts.push(savedDraft);
+  await writeFile(join(root,'content/copy-ledger.json'),JSON.stringify(ledger,null,2)+'\n');
+  await writeFile(join(root,'content/fresh-copy.json'),JSON.stringify(drafts,null,2)+'\n');
+  return savedDraft;
+}
 export async function applyTestDraft({root=ROOT,today}={}) {
   const cfg=await config(root);today ||= nowLocalString(cfg.timezone).slice(0,10);
   const cal=await read(root,'calendar');
@@ -78,9 +125,9 @@ export async function verifyTestPost({root=ROOT,today}={}) {
   return post;
 }
 if(import.meta.url===pathToFileURL(process.argv[1]||'').href){
-  const actions={'--create':createTestSlot,'--apply':applyTestDraft,'--verify':verifyTestPost};
+  const actions={'--create':createTestSlot,'--recover':recoverTestDraft,'--apply':applyTestDraft,'--verify':verifyTestPost};
   const action=actions[process.argv[2]];
-  if(!action)throw Error('Use --create, --apply or --verify.');
+  if(!action)throw Error('Use --create, --recover, --apply or --verify.');
   if(process.env.GITHUB_ACTIONS!=='true'||process.env.GITHUB_REPOSITORY!=='jdcalaway/mpw-autoposter'||process.env.GITHUB_REF!=='refs/heads/main')throw Error('Run the owner-triggered test workflow on main.');
   action({ownerRequest:process.argv.includes('--owner-request')}).then(post=>console.log(post.id+': '+post.status+(post.issueNumber?' (approval #'+post.issueNumber+')':'')+'. Owner approval required.')).catch(e=>{console.error(e.message);process.exitCode=1;});
 }

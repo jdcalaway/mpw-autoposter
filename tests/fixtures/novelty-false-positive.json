@@ -1,0 +1,91 @@
+{
+  "post": {
+    "id": "test-2026-12-07",
+    "slotId": "test-2026-12-07",
+    "date": "2026-12-07",
+    "isTest": true,
+    "copyRevision": 1,
+    "time": "17:52",
+    "datetimeLocal": "2026-12-07T17:52:55",
+    "pillar": "transformation",
+    "pillarLabel": "Transformation",
+    "caption": "",
+    "graphicText": "",
+    "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #BeforeAndAfter #GroomingTransformation #TriCities #TriCitiesDogs",
+    "prefersPhoto": true,
+    "freshCopy": false,
+    "awaitingCopy": true,
+    "image": null,
+    "imageUrl": null,
+    "issueNumber": null,
+    "status": "planned",
+    "ownerExtraReview": true,
+    "creativeBrief": "Find a fresh transformation premise around the vocabulary of a dog haircut: the same phrase such as 'a little off' can describe very different lengths, or a nickname like 'puppy cut' is not a single measurement. Explore how a haircut's shape and length choices make the transformation individual, using a short specific observation, not a how-to list, client story or claim about the media. This angle has no matching phrase in the recorded archive. If you find an actual conceptual match, invent a different concrete premise instead. Do not repeat confidence, comfort, post-groom reactions, a day in the life, or mobile convenience as the hook."
+  },
+  "matched": {
+    "copyRevision": 1,
+    "id": "2026-11-10",
+    "date": "2026-11-10",
+    "time": "12:00",
+    "datetimeLocal": "2026-11-10T12:00:00",
+    "pillar": "transformation",
+    "pillarLabel": "Transformation",
+    "caption": "Every dog has their own style of \"strutting their stuff\" post-groom. Does your pup do a victory lap around the yard, strike a regal pose, or dive straight into their favorite cozy corner? Share your dog's signature \"freshly groomed\" move with us! 🐕✨\n\nHere’s what makes a mobile groom unique:\n\n• Your dog feels at ease in their own space, no car rides required.\n• One-on-one attention without the noise of a busy salon.\n• Each visit tailored to your dog’s individual style and pace.\n\nWe love hearing how pups shine in their own way—drop your stories below! And if you’re curious about booking a mobile groom that meets your dog’s personality, reach out at mobilepetworks.com or (509) 591-5913. No promises on availability, but always happy to chat.",
+    "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #TransformationTuesday #BeforeAndAfter #GroomingTransformation #TriCities #TriCitiesDogs",
+    "imageIdea": "A before/after side-by-side. TIP: photograph every dog before and after — this is your best-performing content.",
+    "prefersPhoto": true,
+    "graphicText": "What’s Your Dog’s Signature Post-Groom Move?",
+    "freshCopy": true,
+    "awaitingCopy": false,
+    "topic": "Celebrating dogs’ unique personalities after grooming",
+    "freshScene": "Illustration of a variety of dogs showing off different post-groom behaviors—some prancing proudly in a yard, others lounging contentedly on a couch, and one giving a playful paw high-five, all set in cozy home and front-yard scenes within a neighborhood.",
+    "postFormat": "checklist",
+    "supportLines": [
+      "Feel at ease without car rides.",
+      "One-on-one attention, no noisy salon.",
+      "Tailored visits for every dog’s style."
+    ],
+    "image": "images/generated/2026-11-10-transformation.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/generated/2026-11-10-transformation.jpg",
+    "issueNumber": 77,
+    "status": "posted",
+    "mediaHashes": [
+      "d2a21d1ab8555d4c4aadd34cd2def79cd187f6c0f60adae11ebdd9167053cddf",
+      "9cad2089e0ccbd542fa87d5a291a89df021c69be519bc88927e0b8bb8bd2dea9"
+    ],
+    "mediaSource": "images/photos/transformation/daisy-2026-08-27.jpg",
+    "imageSource": "photo",
+    "contentHold": null,
+    "postedAt": "2026-11-10T14:53:58",
+    "results": {
+      "facebook": "1585957798283717_1802430021885648",
+      "instagram": "17875957872639155"
+    }
+  },
+  "review": {
+    "date": "2026-12-07",
+    "slotId": "test-2026-12-07",
+    "pillar": "transformation",
+    "revision": 1,
+    "day": "2026-12-07",
+    "model": "gpt-4.1-mini",
+    "status": "rejected",
+    "creativeHash": "89e3cde623dafa2b6877801a8309ca7de2fe966345ef2a19c301ab6f19c6c01f",
+    "historyHash": "789d5d38bc9bcca59f97483423f794a90541c65287f65d042fcd28f25658c263",
+    "ownerExtra": true,
+    "verdict": "duplicate",
+    "matchedId": "2026-11-10|transformation|1||65d2df22d50533389bbd1d3fbe35eaf64c52231554f9ed29531d31358455265f",
+    "reason": "Concept already used: The candidate caption and headline focus on the varied meanings and personalized styles of a \"puppy cut\" in dog grooming, inviting owners to share their dog's unique trim style. This specific premise of exploring the individuality and variability in grooming styles under the same name is substantially similar to the historical creative about dogs' unique post-groom moves and personalized grooming experiences, particularly the post discussing dogs' unique post-groom moves and the perspective on tailored grooming experiences. Although the wording differs, the core hook and intended takeaway are essentially the same.",
+    "rejectedDraft": {
+      "caption": "The phrase \"puppy cut\" can mean different things depending on the dog's coat and the groomer's style—it’s not just one set length or shape. Have you noticed how the same haircut name might look uniquely different on your dog or your friends'? What’s your take on personalized grooming? Share your dog's go-to trim style and what makes it special! Ready for a custom groom? Visit mobilepetworks.com or call (509) 591-5913 to chat.",
+      "headline": "How Do You Picture a \"Puppy Cut\" on Your Dog?",
+      "topic": "Grooming term “puppy cut” varies by coat and style",
+      "postFormat": "question",
+      "supportLines": [
+        "Short and fluffy or trimmed close?",
+        "Classic puppy cut or unique style?",
+        "What’s your dog’s signature trim?"
+      ]
+    }
+  }
+}

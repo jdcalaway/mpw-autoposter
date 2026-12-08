@@ -72,6 +72,11 @@ export function combinedHistory(posts, drafts = [], attempts = [], reviews = [])
 // rejected attempts and superseded revisions are valid negative examples.
 export function historyFor(post, history) {
   return deduplicateHistory(history.filter(p => {
+    // A re-review compares a candidate to other ideas, never to its own
+    // exact rejected copy. Different rejected drafts remain negative examples;
+    // the writer still receives rejected history when selecting a new idea.
+    if (p.status === 'rejected' && identity(p) === identity(post) &&
+        creativeDigest(p) === creativeDigest(post)) return false;
     if (p.status === 'rejected' && p.date === post.date) return true;
     if (identity(p) === identity(post)) return false;
     return p.date < post.date || p.status === 'posted' ||
@@ -98,8 +103,13 @@ export function knownHook(post) {
     /\b(proud pose|strut\w*|show off)\b/
   ];
   const count = motifs.filter(p => p.test(text)).length;
-  return grooming && (count >= 2 || (signature && count >= 1))
-    ? 'post-groom-behavior' : null;
+  if (grooming && (count >= 2 || (signature && count >= 1))) return 'post-groom-behavior';
+  // The meaning of a named haircut is distinct from how a dog behaves after it.
+  // Require an explicit haircut term AND a claim about its meaning/length/shape.
+  if (/\b(?:puppy cut|teddy bear cut|haircut (?:name|term|terminology))\b/.test(text) &&
+      /\b(?:mean\w*|different|length\w*|shape\w*|measurement\w*|var(?:y|ies|iation))\b/.test(text))
+    return 'haircut-terminology';
+  return null;
 }
 export function conceptHoldReason(post, history) {
   const hook = knownHook(post);

@@ -211,3 +211,12 @@ ledger, and it expires on that date. Monthly and per-slot review limits and all
 writing limits remain unchanged. The regular preparation workflow cannot use it.
 An owner-authored approval comment with the exact test preview digest can trigger
 publishing that test only; ordinary posts still require the existing reaction.
+
+The semantic reviewer must compare the specific premise, not broad words such as
+"personalized" or "unique." The known haircut-terminology versus post-groom
+behavior false match is corrected only when the full reviewed archive has no
+matching terminology hook or lexical duplicate. The original AI verdict and
+matched record remain in the audit trail. A dated owner request can recover that
+exact rejected test draft only if its original creative hash and reviewed history
+hash still match; no extra paid request, receipt fabrication, or media/approval
+bypass is needed. Other rejected/uncertain reviews remain held.
