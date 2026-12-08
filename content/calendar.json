@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T01:52:29.617Z",
+  "generatedAt": "2026-12-08T01:58:37.259Z",
   "timezone": "America/Los_Angeles",
   "posts": [
     {
@@ -3408,6 +3408,29 @@
       "contentHold": null
     },
     {
+      "id": "test-2026-12-07",
+      "slotId": "test-2026-12-07",
+      "date": "2026-12-07",
+      "isTest": true,
+      "copyRevision": 1,
+      "time": "17:52",
+      "datetimeLocal": "2026-12-07T17:52:55",
+      "pillar": "transformation",
+      "pillarLabel": "Transformation",
+      "caption": "",
+      "graphicText": "",
+      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #BeforeAndAfter #GroomingTransformation #TriCities #TriCitiesDogs",
+      "prefersPhoto": true,
+      "freshCopy": false,
+      "awaitingCopy": true,
+      "image": null,
+      "imageUrl": null,
+      "issueNumber": null,
+      "status": "planned",
+      "ownerExtraReview": true,
+      "creativeBrief": "Find a fresh transformation premise around the vocabulary of a dog haircut: the same phrase such as 'a little off' can describe very different lengths, or a nickname like 'puppy cut' is not a single measurement. Explore how a haircut's shape and length choices make the transformation individual, using a short specific observation, not a how-to list, client story or claim about the media. This angle has no matching phrase in the recorded archive. If you find an actual conceptual match, invent a different concrete premise instead. Do not repeat confidence, comfort, post-groom reactions, a day in the life, or mobile convenience as the hook."
+    },
+    {
       "copyRevision": 1,
       "id": "2026-12-07",
       "date": "2026-12-07",
@@ -4072,29 +4095,6 @@
       "imageUrl": null,
       "issueNumber": null,
       "status": "planned"
-    },
-    {
-      "id": "test-2026-12-07",
-      "slotId": "test-2026-12-07",
-      "date": "2026-12-07",
-      "isTest": true,
-      "copyRevision": 1,
-      "time": "17:52",
-      "datetimeLocal": "2026-12-07T17:52:55",
-      "pillar": "transformation",
-      "pillarLabel": "Transformation",
-      "caption": "",
-      "graphicText": "",
-      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #BeforeAndAfter #GroomingTransformation #TriCities #TriCitiesDogs",
-      "prefersPhoto": true,
-      "freshCopy": false,
-      "awaitingCopy": true,
-      "image": null,
-      "imageUrl": null,
-      "issueNumber": null,
-      "status": "planned",
-      "ownerExtraReview": true,
-      "creativeBrief": "Find a fresh transformation premise around the vocabulary of a dog haircut: the same phrase such as 'a little off' can describe very different lengths, or a nickname like 'puppy cut' is not a single measurement. Explore how a haircut's shape and length choices make the transformation individual, using a short specific observation, not a how-to list, client story or claim about the media. This angle has no matching phrase in the recorded archive. If you find an actual conceptual match, invent a different concrete premise instead. Do not repeat confidence, comfort, post-groom reactions, a day in the life, or mobile convenience as the hook."
     }
   ]
 }
