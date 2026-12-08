@@ -191,5 +191,23 @@ The verified groomer footer is ignored for the creative hash but remains on the 
 Existing saved drafts can be reviewed without rewriting an issued caption. If they
 conflict with history or lack a matching saved draft, the slot holds until explicitly
 revised; prior published posts are not changed. Verified reviews retain their existing
-quote/ID policy. The legacy manual test-post path lacks a fresh-copy receipt and will
-hold rather than bypass the gate. No monthly recycling or history truncation.
+quote/ID policy. The owner-triggered Prepare test post workflow now creates a separate transformation
+slot, uses the same durable writing/review budgets, resolves unused media, and opens
+an approval only after checking its originality receipt. Tests use separate slot IDs
+and media filenames. No separate allowance or automatic publication is provided. No monthly recycling or history truncation.
+
+Legacy recruiting advertisements that predate format metadata are recognized only when
+their hiring-pillar caption explicitly recruits groomers and includes a contact/apply
+invitation. Other hiring stories and cross-pillar creative remain subject to originality.
+Policy version 2 binds receipts to a specific slot and revision. Same-day manual and
+regular posts check one another; adding creative history may require re-review of a
+saved pending approval without changing its wording. The manual test respects the same
+four daily and 100 monthly calls per writing/review budget, with three attempts per slot.
+
+An explicitly owner-requested one-off test can reserve one additional originality
+review on the exact local date when the daily review allowance is exhausted. The
+request is recorded in content/manual-test-request.json, the reservation in the
+ledger, and it expires on that date. Monthly and per-slot review limits and all
+writing limits remain unchanged. The regular preparation workflow cannot use it.
+An owner-authored approval comment with the exact test preview digest can trigger
+publishing that test only; ordinary posts still require the existing reaction.

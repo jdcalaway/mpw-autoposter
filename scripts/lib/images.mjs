@@ -32,6 +32,16 @@ async function listReels() {
   return (await readdir(dir)).filter((f) => f.endsWith(".mp4")).sort();
 }
 
+// A manual test never overwrites the regular slot's generated file.
+export function mediaStem(post) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(post.date)) throw new Error('Invalid media date.');
+  if (post.isTest) {
+    if (post.id !== 'test-' + post.date) throw new Error('Invalid test media identity.');
+    return post.id;
+  }
+  return post.date;
+}
+
 /** Resolves the image for a post, materializing it under images/generated when needed.
  *  Returns { relPath, source: "photo" | "graphic" }. */
 export async function resolveImage({ cfg, post, posts = [] }) {
@@ -45,15 +55,15 @@ export async function resolveImage({ cfg, post, posts = [] }) {
     const relAsset = relative(resolve(ROOT, "images", "creative"), asset);
     if (relAsset.startsWith("..") || isAbsolute(relAsset) || !PHOTO_EXT.test(asset)) throw new Error("Invalid creative asset path.");
     const sharp = (await import("sharp")).default;
-    const relPath = `images/generated/${post.date}-creative.jpg`;
+    const relPath = `images/generated/${mediaStem(post)}-creative.jpg`;
     await sharp(asset).resize(1080, 1080, { fit: "contain", background: "#fff8eb" }).jpeg({ quality: 92 }).toFile(join(ROOT, relPath));
     return { relPath, source: "illustration" };
   }
   if (post.forceGraphic || post.review || post.pillar === "testimonial" || post.pillar === "hiring") {
-    const relPath = `images/generated/${post.date}-${post.pillar}.jpg`;
+    const relPath = `images/generated/${mediaStem(post)}-${post.pillar}.jpg`;
     await renderGraphic({ cfg, pillar, pillarKey: post.pillar,
       bodyText: post.graphicText || "Grooming that comes to you", review: post.review, postFormat:post.postFormat, supportLines:post.supportLines,
-      variantSeed: post.date, outPath: join(ROOT, relPath) });
+      variantSeed: mediaStem(post), outPath: join(ROOT, relPath) });
     return { relPath, source: "graphic" };
   }
 
@@ -68,7 +78,7 @@ export async function resolveImage({ cfg, post, posts = [] }) {
     const unusedPhotos = await unusedMedia(photos, post, posts);
     const unusedReels = await unusedMedia(reels, post, posts);
     const shown = await shownPets([...photos, ...reels], post, posts);
-    const reelDay = hash(post.date) % 2 === 0;
+    const reelDay = hash(mediaStem(post)) % 2 === 0;
     const fresh = list => list.filter(f => !shown.has(petOf(f)));
     const repeat = list => list.filter(f => shown.has(petOf(f)));
     const tiers = reelDay
@@ -76,7 +86,7 @@ export async function resolveImage({ cfg, post, posts = [] }) {
       : [fresh(unusedPhotos), fresh(unusedReels), repeat(unusedPhotos), repeat(unusedReels)];
     const tier = tiers.find(t => t.length);
     if (tier) {
-      const chosen = pick(tier, post.date);
+      const chosen = pick(tier, mediaStem(post));
       const repeatPet = shown.has(petOf(chosen)) ? petName(chosen) : undefined;
       if (chosen.endsWith(".mp4")) {
         return { relPath: chosen.replace(/\.mp4$/, ".jpg"), videoRelPath: chosen, source: "reel",
@@ -84,7 +94,7 @@ export async function resolveImage({ cfg, post, posts = [] }) {
       }
       const name = chosen.split("/").pop();
       const ext = name.match(PHOTO_EXT)[0].toLowerCase();
-      const rel = `images/generated/${post.date}-${post.pillar}${ext}`;
+      const rel = `images/generated/${mediaStem(post)}-${post.pillar}${ext}`;
       const sharp = (await import("sharp")).default;
       await (await brandedPhoto(sharp, join(ROOT, chosen))).toFile(join(ROOT, rel));
       return { relPath: rel, source: "photo", sourceName: name, mediaSource: chosen, repeatPet };
@@ -95,9 +105,9 @@ export async function resolveImage({ cfg, post, posts = [] }) {
 
   const photos = (await unusedMedia((await listPhotos(post.pillar)).map(f => `images/photos/${post.pillar}/${f}`), post, posts)).map(f => f.split("/").pop());
   if (photos.length) {
-    const chosen = pick(photos, post.date);
+    const chosen = pick(photos, mediaStem(post));
     const ext = chosen.match(PHOTO_EXT)[0].toLowerCase();
-    const rel = join("images", "generated", `${post.date}-${post.pillar}${ext}`);
+    const rel = join("images", "generated", `${mediaStem(post)}-${post.pillar}${ext}`);
     const sharp = (await import("sharp")).default;
     await (await brandedPhoto(sharp,join(ROOT,"images","photos",post.pillar,chosen))).toFile(join(ROOT,rel));
     return { relPath: rel.replace(/\\/g, "/"), source: "photo", sourceName: chosen, mediaSource: `images/photos/${post.pillar}/${chosen}` };
@@ -108,14 +118,14 @@ export async function resolveImage({ cfg, post, posts = [] }) {
 
 async function renderFallback({ cfg, post, pillar }) {
   const lines = pillar.graphicLines && pillar.graphicLines.length ? pillar.graphicLines : [post.caption];
-  const bodyText = post.graphicText || pick(lines, post.date);
-  const rel = join("images", "generated", `${post.date}-${post.pillar}.jpg`);
+  const bodyText = post.graphicText || pick(lines, mediaStem(post));
+  const rel = join("images", "generated", `${mediaStem(post)}-${post.pillar}.jpg`);
   await renderGraphic({
     cfg,
     pillar,
     pillarKey: post.pillar,
     bodyText, postFormat:post.postFormat, supportLines:post.supportLines,
-    variantSeed: post.date,
+    variantSeed: mediaStem(post),
     outPath: join(ROOT, rel),
   });
   return { relPath: rel.replace(/\\/g, "/"), source: "graphic" };

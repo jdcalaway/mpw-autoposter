@@ -4,6 +4,8 @@ name: Publish due posts
 # The scripts respect each post's scheduled time, so hourly granularity is fine.
 on:
   workflow_dispatch:
+  issue_comment:
+    types: [created]
   schedule:
     - cron: "5 * * * *"
 
@@ -17,9 +19,12 @@ concurrency:
 
 jobs:
   publish:
+    if: github.event_name != 'issue_comment' || (github.event.sender.login == 'jdcalaway' && !github.event.issue.pull_request && startsWith(github.event.comment.body, 'Approve test post '))
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
@@ -30,7 +35,13 @@ jobs:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
           META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
           META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
-        run: node scripts/publish.mjs
+          TEST_ISSUE: ${{ github.event.issue.number }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = issue_comment ]; then
+            node scripts/publish.mjs --test-issue "$TEST_ISSUE"
+          else
+            node scripts/publish.mjs
+          fi
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"

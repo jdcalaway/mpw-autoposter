@@ -1,5 +1,5 @@
 import { contentHoldReason, fingerprint } from "./lib/content-policy.mjs";
-import { receiptHoldReason } from "./lib/concept-policy.mjs";
+import { receiptHoldReason, testApprovalToken } from "./lib/concept-policy.mjs";
 import { loadNoveltyHistory } from "./lib/novelty-history.mjs";
 // Runs daily (morning PT), in two phases so the approval issue never references
 // an image that isn't public yet:
@@ -21,10 +21,11 @@ import { loadGroomers, groomerFor, withCredit, groomerIssueLines } from "./lib/g
 
 const IMAGES_ONLY = process.argv.includes("--images-only");
 const ISSUES_ONLY = process.argv.includes("--issues-only");
+const TEST_ONLY = process.argv.includes("--test-only");
 
 function inHorizon(cfg, post) {
   const today = todayLocal(cfg.timezone);
-  return post.date === today || post.date === addDays(today, 1);
+  return TEST_ONLY ? !!post.isTest && post.date === today : !post.isTest && (post.date === today || post.date === addDays(today, 1));
 }
 
 async function resolveImages(cfg, cal, history) {
@@ -68,7 +69,7 @@ async function openIssues(cfg, cal, history) {
 
     const hold = receiptHoldReason(post, history) || creativeHoldReason(post, cal.posts) || contentHoldReason(post, cal.posts);
     if (hold) { log(`${post.date}: ${hold}`); continue; }
-    const title = `📅 Approve ${post.date} — ${post.pillarLabel} (${post.time})`;
+    const title = `📅 Approve ${post.date} — ${post.isTest ? 'Test post: ' : ''}${post.pillarLabel} (${post.time})`;
     const body = [
       `**Scheduled:** ${post.datetimeLocal.replace("T", " ")} (${cfg.timezone})`,
       post.illustration ? "**Creative:** AI illustration — not an actual client pet or employee photograph. Check the van branding, animal/groomer details, headline and contact information before approving." : "",
@@ -88,6 +89,7 @@ async function openIssues(cfg, cal, history) {
       "---",
       "👍 **React with a thumbs-up on this issue to approve** — it posts to Facebook **and** Instagram at the scheduled time.",
       "👎 React with thumbs-down to skip it.",
+      post.isTest ? "Alternatively the owner may explicitly approve this exact test preview by commenting: `Approve test post " + testApprovalToken(post) + "`." : "",
       "_No reaction by post time = it holds and won't publish._",
     ].join("\n");
 
