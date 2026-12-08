@@ -866,9 +866,23 @@
       "revision": 1,
       "day": "2026-12-07",
       "model": "gpt-4.1-mini",
-      "status": "requesting",
+      "status": "rejected",
       "creativeHash": "e5cffd6f40b83b4f8d5f44fce04c87806afb2d156d32d6bbd584382703c5a76c",
-      "historyHash": "f3bb04c0e0d644e9391a0a97a43c49af49de80de0ff471402e960f0c16be7ad8"
+      "historyHash": "f3bb04c0e0d644e9391a0a97a43c49af49de80de0ff471402e960f0c16be7ad8",
+      "verdict": "duplicate",
+      "matchedId": "2026-10-19|hiring|1||d5b4e9b7646577b82dd1a9c0931e9447214b1c09ad87c0549be7a86675fd7bb7",
+      "reason": "Concept already used: The candidate caption and headline describe the daily experience and rhythm of mobile groomers working on the road, focusing on the balance of driving, grooming, community interaction, and working in a mobile salon van. This is substantially the same central premise, story, and hook as the historical post dated 2026-10-19 under pillar 'hiring', which also emphasizes the mobile grooming day involving multiple home visits, the van as a grooming salon, and the blend of craft with the rhythm of the road.",
+      "rejectedDraft": {
+        "caption": "Lunch break on the job? For a mobile groomer, it might mean a quick snack in the van between neighborhoods, or a peaceful moment sipping coffee while a freshly groomed pup naps nearby. It’s a dynamic blend of hands-on care and the quiet rhythm of the road.\n\nImagine the day: pulling up in a familiar driveway, setting up the salon-on-wheels, transforming a scruffy coat, and then rolling on to the next spot. Each pup gets one-on-one attention without the buzz of a busy salon.\n\nCurious about the blend of craft and community that defines life on four wheels? Book your dog’s fresh groom at mobilepetworks.com or call (509) 591-5913 to experience the difference mobile makes in your neighborhood.",
+        "headline": "A Day in the Life of a Mobile Groomer: Care Meets the Road",
+        "topic": "Celebrating what professional grooming means on the move",
+        "postFormat": "mini_story",
+        "supportLines": [
+          "One-on-one care right in your driveway",
+          "A mobile salon blends craft and community",
+          "Groomers enjoy the city sights and quiet moments"
+        ]
+      }
     }
   ]
 }
