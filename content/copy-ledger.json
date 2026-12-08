@@ -911,9 +911,23 @@
       "revision": 1,
       "day": "2026-12-07",
       "model": "gpt-4.1-mini",
-      "status": "requesting",
+      "status": "rejected",
       "creativeHash": "14e1203d5c2e61c3d53afc898b926931a99bce00c477a3bcef054679df2f5631",
-      "historyHash": "e49997ce7a560b9e8246cc4b4daae3694c0d7e1f708e5d343e8a2155114009ef"
+      "historyHash": "e49997ce7a560b9e8246cc4b4daae3694c0d7e1f708e5d343e8a2155114009ef",
+      "verdict": "duplicate",
+      "matchedId": "2026-12-03|transformation|1||ebf684fb896c0cc899a68fd482bd4e49637aa4cb7a1b92c566dd24c6cef23bfe",
+      "reason": "Concept already used: The candidate caption and headline focus on the deeper transformation that grooming brings to a dog beyond appearance, emphasizing calm, one-on-one care at home, which is substantially similar in premise and takeaway to the historical post dated 2026-12-03 under transformation. Both highlight grooming as a transformation that involves more than looks, including attention to the dog's comfort, removal of allergens, and the calm experience at home. The checklist format and detailed explanation of grooming benefits also overlap specifically with the candidate's bullet points.",
+      "rejectedDraft": {
+        "caption": "There’s something quietly magical about the moment after grooming wraps up—a dog who sprawls out in their favorite nook, a confident step outside, or a gentle sit soaking it all in. It’s a transformation that’s about more than looks; it’s a fresh feeling they carry with ease at home. \n\nHere’s what a professional groom brings:\n• Tailored care that honors each dog’s comfort and pace\n• Attention to detail that goes beyond the surface\n• A calm, one-on-one experience that lets your dog shine\n\nCurious to see your dog’s transformation? Book a visit at mobilepetworks.com or call (509) 591-5913. No promises on openings, but always happy to chat!",
+        "headline": "More Than a Look: The Fresh Feeling After Grooming",
+        "topic": "The deeper transformation grooming brings to dogs at home",
+        "postFormat": "checklist",
+        "supportLines": [
+          "Tailored care keeps dogs comfy and calm",
+          "Attention to detail brings out their best look",
+          "One-on-one time lets dogs truly shine"
+        ]
+      }
     }
   ]
 }
