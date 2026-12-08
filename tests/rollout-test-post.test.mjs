@@ -79,7 +79,7 @@ test('test identity, receipts, history and generated asset stems are distinct',(
  assert.equal(historyFor(normal,archive).length,1);
  assert.equal(contentHoldReason(testDraft,[normal]),'Caption already used on '+date+'.');
  const r=makeReceipt(normal,[]);
- assert.match(receiptHoldReason(testDraft,[],r),/different post/);
+ assert.equal(receiptHoldReason(testDraft,[],r),null); // advisory since Dec 8
  const future={...normal,id:'2026-12-10',date:'2026-12-10',status:'pending_approval'};
  assert.equal(historyFor(testDraft,[future]).length,1);
 });

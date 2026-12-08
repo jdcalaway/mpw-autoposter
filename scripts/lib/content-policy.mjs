@@ -2,7 +2,7 @@ import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { ROOT } from './util.mjs';
-import { conceptHoldReason, isJobAd, slotId } from './concept-policy.mjs';
+import { isJobAd, slotId } from './concept-policy.mjs';
 export { isJobAd };
 
 export const normalize = value => String(value || '').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
@@ -37,7 +37,8 @@ export function contentHoldReason(post, posts) {
     if (post.mediaSource && post.mediaSource === p.mediaSource) return `Photo/video already used on ${p.date}.`;
     if (!(generatedJobCard(post) && generatedJobCard(p)) && post.mediaHashes?.some(h => p.mediaHashes?.includes(h))) return `Media already used on ${p.date}.`;
   }
-  return conceptHoldReason(post, posts);
+  // A repeated idea (not wording or media) is flagged on the approval issue, not held.
+  return null;
 }
 export async function fileHash(path) {
   return createHash('sha256').update(await readFile(join(ROOT, path))).digest('hex');

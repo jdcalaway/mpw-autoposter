@@ -123,19 +123,28 @@ export function makeReceipt(post, history) {
     creativeHash: creativeDigest(post), historyHash: historyDigest(post, history),
     reviewedAt: new Date().toISOString() };
 }
-export function receiptHoldReason(post, history, receipt = post.noveltyReview) {
-  // Verified customer quotations have independent immutable quote/ID checks.
-  if (post.review?.verified === true) return null;
-  const localHold = conceptHoldReason(post, history);
-  if (localHold) return localHold;
-  if (!receipt || receipt.version !== POLICY_VERSION || receipt.verdict !== 'original')
-    return 'Waiting for originality review.';
-  if (receipt.slotId !== slotId(post) || receipt.revision !== revision(post) || receipt.date !== post.date)
-    return 'Originality review belongs to a different post or revision.';
-  if (receipt.creativeHash !== creativeDigest(post)) return 'Creative wording changed after originality review.';
-  if (receipt.historyHash !== historyDigest(post, history)) return 'Originality review is stale; history changed.';
+// Since Dec 8 the originality check is advisory (Jacob's decision): a suspected
+// repeat is flagged on the approval issue for him to judge, and never holds a
+// post. Exact caption, graphic and media repeats are still held by
+// contentHoldReason. This stays exported so older callers keep working.
+export function receiptHoldReason() {
   return null;
 }
+const matchedDate = id => String(id || '').split('|')[0];
+// One line for the approval issue, or null when there is nothing to flag.
+export function originalityWarning(post, history, receipt = post.noveltyReview) {
+  if (post.review?.verified === true) return null;
+  const local = conceptHoldReason(post, history);
+  if (local) return local.replace(/^Concept already used on/, 'A similar idea ran on');
+  if (!receipt) return 'The originality check did not run for this post.';
+  if (receipt.verdict === 'flagged') return receipt.warning || 'The originality check flagged this post.';
+  return null;
+}
+export function flaggedReceipt(post, history, warning) {
+  return { ...makeReceipt(post, history), verdict: 'flagged', warning: String(warning).slice(0, 400) };
+}
+export const reviewWarning = (matchedId, reason) =>
+  (matchedDate(matchedId) ? `May repeat the ${matchedDate(matchedId)} post. ` : '') + String(reason || '').trim();
 
 // The owner's exact test approval command is bound to the reviewed caption,
 // hashtags, media files and receipt. It cannot be carried over to another draft.
