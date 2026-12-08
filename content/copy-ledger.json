@@ -950,6 +950,18 @@
           "One-on-one time lets dogs truly shine"
         ]
       }
+    },
+    {
+      "date": "2026-12-07",
+      "slotId": "test-2026-12-07",
+      "pillar": "transformation",
+      "revision": 1,
+      "day": "2026-12-07",
+      "model": "gpt-4.1-mini",
+      "status": "requesting",
+      "creativeHash": "89e3cde623dafa2b6877801a8309ca7de2fe966345ef2a19c301ab6f19c6c01f",
+      "historyHash": "789d5d38bc9bcca59f97483423f794a90541c65287f65d042fcd28f25658c263",
+      "ownerExtra": true
     }
   ]
 }
