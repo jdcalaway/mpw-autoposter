@@ -1070,6 +1070,17 @@
           "How does your dog unwind after grooming?"
         ]
       }
+    },
+    {
+      "date": "2026-12-08",
+      "slotId": "2026-12-08",
+      "pillar": "transformation",
+      "revision": 2,
+      "day": "2026-12-08",
+      "model": "gpt-4.1-mini",
+      "status": "requesting",
+      "creativeHash": "358d0a7cb7df46d64580ecfb5b6ebdb4d02cc3afa9a61c0119be97b52b14b186",
+      "historyHash": "e00a1901d022a0881f79bd3214823231deea6491d260e1d8ec66ebaf649e27b2"
     }
   ],
   "adjudications": [
