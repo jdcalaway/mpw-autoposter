@@ -864,9 +864,22 @@
       "slotId": "2026-12-08",
       "pillar": "transformation",
       "day": "2026-12-08",
-      "status": "requesting",
+      "status": "rejected",
       "model": "gpt-4.1-mini",
-      "revision": 2
+      "revision": 2,
+      "httpStatus": null,
+      "reason": "Concept already used: Both the candidate and the historical post describe dogs showing a unique post-groom signature move as a reflection of their individual style, highlighting that the dog feels at ease at home without car rides, with one-on-one attention in a calm setting. The candidate's caption emphasizes the quiet reset and subtle shifts like a head tilt or stretch after grooming, and the historical post asks about \"Your Dog’s Signature Post-Groom Move?\" naming tail wags, poses, zoomies, and spots, focusing on the dog's unique way to express feeling fresh after grooming. This is the same specific central hook and premise about dogs' unique, subtle post-groom behaviors and signature moves.",
+      "rejectedDraft": {
+        "caption": "Under all that fresh fluff lies a story of transformation unique to each dog. Sometimes it’s in the way they tilt their head cautiously, processing the new sensation of clean, trimmed fur. Other times, it’s the small stretch that unfolds after a thorough groom, a gesture of rediscovered comfort and ease. Grooming isn’t just a look—it’s a quiet reset for your dog’s everyday world. Want to see how your dog’s story unfolds? Let’s schedule a mobile appointment at mobilepetworks.com or call (509) 591-5913.",
+        "headline": "The Quiet Reset: Small Moments After a Groom",
+        "topic": "Noticing the subtle physical and emotional shifts after a dog’s grooming",
+        "postFormat": "mini_story",
+        "supportLines": [
+          "Tilts head to process fresh grooming feel",
+          "A gentle stretch signals newfound comfort",
+          "Grooming brings a quiet, fresh reset"
+        ]
+      }
     }
   ],
   "resolvedAuthAttempts": [
