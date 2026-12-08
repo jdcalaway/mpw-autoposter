@@ -31,7 +31,7 @@ export async function generateCopy({root=ROOT,apiKey,today,checkpoint,writer=wri
  async function check(post,candidate,archive) {
    const local=conceptHoldReason(candidate,archive);
    if(local)throw rejected(local,candidate);
-   const blocked=reviewBlock(ledger.reviews,post.date,today,slotId(post),testOnly&&post.ownerExtraReview===true);
+   const blocked=reviewBlock(ledger.reviews,post.date,today,slotId(post),testOnly&&post.ownerExtraReview===true,revision(post));
    if(blocked)throw new Error(blocked);
    const hash=creativeDigest(candidate), h=historyDigest(candidate,archive);
    const previous=ledger.reviews.find(a=>a.day===today&&slotId(a)===slotId(post)&&a.creativeHash===hash&&a.historyHash===h);
@@ -81,7 +81,7 @@ export async function generateCopy({root=ROOT,apiKey,today,checkpoint,writer=wri
   }
   // At most two passes this run; permanent write and review caps still apply.
   for(let pass=0;pass<2;pass++){
-   const blocked=copyBlock(ledger.attempts,post.date,today,revision(post),slotId(post))||reviewBlock(ledger.reviews,post.date,today,slotId(post),testOnly&&post.ownerExtraReview===true);
+   const blocked=copyBlock(ledger.attempts,post.date,today,revision(post),slotId(post))||reviewBlock(ledger.reviews,post.date,today,slotId(post),testOnly&&post.ownerExtraReview===true,revision(post));
    if(blocked){reason=blocked;break;}
    const feedback=[...ledger.attempts,...ledger.reviews].filter(a=>slotId(a)===slotId(post)&&a.reason&&a.status!=='complete').map(a=>({reason:a.reason,draft:a.rejectedDraft}));
    const attempt={date:post.date,slotId:slotId(post),pillar:post.pillar,day:today,status:'requesting',model:MODEL,revision:revision(post)};

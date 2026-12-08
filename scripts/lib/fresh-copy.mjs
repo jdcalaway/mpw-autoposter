@@ -29,7 +29,9 @@ const digits = s => String(s||'').replace(/\D/g,'');
 export function copyBlock(attempts, date, today, revision = 1, slot = date) {
   if (attempts.filter(a=>a.day===today).length >= LIMITS.perDay) return 'Daily writing limit reached.';
   if (attempts.filter(a=>a.day.slice(0,7)===today.slice(0,7)).length >= LIMITS.perMonth) return 'Monthly writing limit reached.';
-  if (attempts.filter(a=>slotId(a)===slot).length >= LIMITS.perDate) return 'Writing attempts exhausted for this post.';
+  // The per-post cap counts tries for this copy revision only. A new revision is
+  // an explicit owner decision (content/copy-revisions.json), never automatic.
+  if (attempts.filter(a=>slotId(a)===slot&&(a.revision||1)===revision).length >= LIMITS.perDate) return 'Writing attempts exhausted for this post.';
   if (attempts.some(a=>slotId(a)===slot && a.day===today && !['auth_error','rejected'].includes(a.status) && (a.revision||1)===revision)) return 'Already attempted this post today.';
   return null;
 }
