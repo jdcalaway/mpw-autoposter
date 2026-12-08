@@ -820,9 +820,22 @@
       "slotId": "test-2026-12-07",
       "pillar": "transformation",
       "day": "2026-12-07",
-      "status": "requesting",
+      "status": "rejected",
       "model": "gpt-4.1-mini",
-      "revision": 1
+      "revision": 1,
+      "httpStatus": null,
+      "reason": "Concept already used: The candidate caption and headline focus on the varied meanings and personalized styles of a \"puppy cut\" in dog grooming, inviting owners to share their dog's unique trim style. This specific premise of exploring the individuality and variability in grooming styles under the same name is substantially similar to the historical creative about dogs' unique post-groom moves and personalized grooming experiences, particularly the post discussing dogs' unique post-groom moves and the perspective on tailored grooming experiences. Although the wording differs, the core hook and intended takeaway are essentially the same.",
+      "rejectedDraft": {
+        "caption": "The phrase \"puppy cut\" can mean different things depending on the dog's coat and the groomer's style—it’s not just one set length or shape. Have you noticed how the same haircut name might look uniquely different on your dog or your friends'? What’s your take on personalized grooming? Share your dog's go-to trim style and what makes it special! Ready for a custom groom? Visit mobilepetworks.com or call (509) 591-5913 to chat.",
+        "headline": "How Do You Picture a \"Puppy Cut\" on Your Dog?",
+        "topic": "Grooming term “puppy cut” varies by coat and style",
+        "postFormat": "question",
+        "supportLines": [
+          "Short and fluffy or trimmed close?",
+          "Classic puppy cut or unique style?",
+          "What’s your dog’s signature trim?"
+        ]
+      }
     }
   ],
   "resolvedAuthAttempts": [
