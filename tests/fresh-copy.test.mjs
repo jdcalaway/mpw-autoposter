@@ -7,6 +7,7 @@ import {execFileSync} from 'node:child_process';
 import {ROOT} from '../scripts/lib/util.mjs';
 import {writeFreshCopy,validateCopy,copyBlock} from '../scripts/lib/fresh-copy.mjs';
 import {generateCopy} from '../scripts/generate-copy.mjs';
+const reviewer=async()=>({verdict:'original',matchedId:'',reason:'Distinct idea.'});
 const post={id:'2026-10-20',date:'2026-10-20',pillar:'tip',status:'planned',awaitingCopy:true};
 const draft={postFormat:'question',supportLines:['A little more brushing?','A new appointment routine?','What would you like to ask?'],caption:'Bring your grooming questions to your next appointment. We can talk through a routine that fits your dog.',headline:'A routine for your dog',topic:'Planning a personal grooming routine',scene:'A thoughtful dog beside a calendar in a warm illustration'};
 async function fixture(fn){const root=await mkdtemp(join(tmpdir(),'mpw-copy-'));try{await mkdir(join(root,'content'));await writeFile(join(root,'config.json'),JSON.stringify({business:{name:'Mobile Pet Works'},timezone:'America/Los_Angeles'}));await writeFile(join(root,'content/calendar.json'),JSON.stringify({posts:[post]}));await fn(root);}finally{await rm(root,{recursive:true,force:true});}}
@@ -19,7 +20,7 @@ test('writer uses structured output and history, rejects duplicates and incomple
 });
 test('successful writing checkpoints before request and reruns reuse the saved draft',async()=>fixture(async root=>{
  let requests=0,checkpoints=0;
- const args={root,today:post.date,apiKey:'fixture',checkpoint:async()=>{checkpoints++;},writer:async()=>{assert.ok(checkpoints);requests++;return draft;}};
+ const args={root,today:post.date,apiKey:'fixture',reviewer,checkpoint:async()=>{checkpoints++;},writer:async()=>{assert.ok(checkpoints);requests++;return draft;}};
  await generateCopy(args);await generateCopy(args);assert.equal(requests,1);
  assert.equal(JSON.parse(await readFile(join(root,'content/fresh-copy.json')))[0].date,post.date);
 }));
@@ -56,7 +57,7 @@ test('booking posts must ask to book, stay on pillar and avoid recent themes',()
  const bts={id:'2026-11-19',date:'2026-11-19',pillar:'bts'};
  assert.throws(()=>validateCopy({...ask,postFormat:'question',topic:'Hiring groomers: a close look at mobile life'},bts,[],business),/Hiring content/);
  const fur=[{date:'2026-11-11',topic:'Unexpected places dog fur ends up around the house'},{date:'2026-11-12',topic:'Unexpected dog fur hideouts around your home'},{date:'2026-11-17',topic:'The invisible places dog fur loves to hide'}];
- assert.throws(()=>validateCopy({...ask,topic:'Everyday tricks to manage dog fur between grooming'},booking,fur,business),/recent theme \(fur\)/);
+ assert.equal(validateCopy({...ask,topic:'Everyday tricks to manage dog fur between grooming'},booking,fur,business).caption,ask.caption); // keywords are advisory
  const unique=[{date:'2026-11-08',topic:'Unique coats need unique care'},{date:'2026-11-09',topic:'What makes each pup unique'},{date:'2026-11-10',topic:'Unique personalities on the table'}];
  assert.equal(validateCopy({...ask,topic:'The unique joys of a driveway groom'},booking,unique,business).caption,ask.caption);
  assert.equal(validateCopy({...ask,topic:'Fur on the couch again'},booking,fur.slice(0,2),business).caption,ask.caption);

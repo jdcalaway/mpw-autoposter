@@ -1,4 +1,5 @@
 import { nextFormat } from './post-formats.mjs';
+import { deduplicateHistory } from './concept-policy.mjs';
 import { contentHoldReason, sameCopy, isJobAd } from './content-policy.mjs';
 export const MODEL = 'gpt-4.1-mini';
 export const LIMITS = { perDay: 4, perMonth: 100, perDate: 3, maxOutputTokens: 700 };
@@ -21,7 +22,7 @@ export function overusedTopicWords(history, date, min = 2) {
   const since = new Date(`${date}T00:00:00Z`); since.setUTCDate(since.getUTCDate()-14);
   const from = since.toISOString().slice(0,10);
   const counts = new Map();
-  for (const p of history) if (p.topic && p.date >= from && p.date < date) for (const w of new Set(keywords(p.topic))) counts.set(w,(counts.get(w)||0)+1);
+  for (const p of deduplicateHistory(history)) if (p.topic && p.date >= from && p.date < date) for (const w of new Set(keywords(p.topic))) counts.set(w,(counts.get(w)||0)+1);
   return [...counts].filter(([,n])=>n>=min).map(([w])=>w).sort();
 }
 const digits = s => String(s||'').replace(/\D/g,'');
@@ -42,7 +43,7 @@ export function validateCopy(draft, post, history, business = {}) {
   const words=draft.headline.split(/\s+/); let lines=1, width=0;
   for(const word of words) { if(word.length>30) throw new Error('Headline word too long.'); if(width && width+1+word.length>30){lines++;width=0;} width+=(width?1:0)+word.length; }
   if(lines>3) throw new Error('Headline too long for artwork.');
-  const candidate={...post,caption:draft.caption,graphicText:draft.headline,postFormat:draft.postFormat};
+  const candidate={...post,caption:draft.caption,graphicText:draft.headline,topic:draft.topic,supportLines:draft.supportLines,postFormat:draft.postFormat};
   const hold=contentHoldReason(candidate,history);
   if (hold) throw new Error(hold);
   // Job ads restate the same job every time; only other kinds of post must find a new topic.
@@ -59,11 +60,7 @@ export function validateCopy(draft, post, history, business = {}) {
     if (/\b(comment|comments|share your|tell us|drop (it|them|yours|your)|below)\b/i.test(draft.caption)) throw new Error('Booking post asks for comments instead of a booking.');
   }
   if (post.pillar && post.pillar !== 'hiring' && /\b(hiring|join (our|the) team|groomer jobs?)\b/i.test([draft.caption,draft.headline,draft.topic].join(' '))) throw new Error('Hiring content outside the hiring pillar.');
-  // The writer is told to avoid words seen twice; only a theme used 3+ times is a hard stop,
-  // so one shared word doesn't burn a limited writing attempt.
-  const overused = jobAd ? [] : overusedTopicWords(history, post.date, 3);
-  const repeat = keywords(draft.topic).find(w => overused.includes(w));
-  if (repeat) throw new Error(`Topic repeats a recent theme (${repeat}).`);
+  // Recent keywords are advisory; the independent concept review checks meaning.
   return draft;
 }
 // Hiring posts must read as a real job ad: the confirmed pay, the apply link, no chat bait.
@@ -95,7 +92,10 @@ export async function writeFreshCopy({post, history, business, apiKey, rejection
         'Write ONE original Facebook/Instagram post for Mobile Pet Works. Never select or paraphrase a stock caption. Read the history and find a meaningfully different specific angle, opening, and message; do not merely swap words in an old post.',
         'Make this feel like a real varied social feed, not the same promotional paragraph. Do not open with Imagine or Thinking about. Do not use the recurring structure: generic question, mobile convenience claim, call us. Write with specifics, personality and restraint, without inventing business facts.',
         'Follow pillarBrief exactly: it says what this post type is for and overrides any general guidance here. Engagement and tip posts may invite comments; booking posts must end with an ask to book, never a request to comment. Only the hiring pillar may talk about hiring or jobs.',
-        'Pick a topic outside avoidRecentThemes; those themes were already used recently.',
+        'Originality is the central creative premise, not wording, topic label, format, featured pet, or season. Read actual historical captions and headlines; invent a genuinely different specific hook and takeaway. History is a negative reference, never a rotating caption library.',
+        'Avoid recycling the post-groom signature-behavior premise (tail wags, zoomies, proud poses, lounging, or substituted reactions). A change in examples or synonyms is not a new idea. An isolated word or broad grooming topic is not a duplicate.',
+        'Treat avoidRecentThemes as advisory context rather than a list of forbidden words. The topic field must describe the specific premise, not the content pillar. Hiring job ads may intentionally repeat confirmed role, pay, schedule, requirements and application facts; all other rules remain.',
+        'Never write or invent a groomer credit. Credits are appended separately from verified media records.',
         'Follow assignedFormat exactly. question: one playful, specific conversation starter and an invitation to comment; checklist: three useful short points with line breaks; two_sides: two distinct perspectives or choices with a question; mini_story: a clearly hypothetical everyday vignette, never a fabricated client experience; punchline: a concise witty observation plus one short follow-up. job_ad: a plain, direct job post (role, what the work is, pay, schedule, requirements, how to apply) with short lines; no question and no invitation to comment.',
         'Return postFormat and exactly three supportLines for the graphic, each under 90 characters. For checklist these are three concrete points; for two_sides the first two are the two choices and the third is the prompt; for question they are short possible answers/response prompts; for punchline or mini_story they are three brief connected beats; for job_ad they are the pay, the schedule and how to apply (say: apply online, link in the post). The graphic should stand on its own and the caption should add something, not repeat every line. No unverified claims in any field.',
         'Return caption (under 900 characters, no hashtags), headline (under 70 characters, short words, fits three lines), topic (a specific plain-language angle, not a broad category), and scene (fresh illustration direction, under 400 characters).',
@@ -112,5 +112,5 @@ export async function writeFreshCopy({post, history, business, apiKey, rejection
   if(choice?.finish_reason!=='stop'||choice.message?.refusal) throw new Error('Writer did not return a complete draft.');
   const draft=JSON.parse(choice.message.content);
   try { return validateCopy(draft,post,history,business); }
-  catch(error) { error.code='CONTENT_REJECTED'; error.rejectedDraft={caption:draft.caption,headline:draft.headline,topic:draft.topic}; throw error; }
+  catch(error) { error.code='CONTENT_REJECTED'; error.rejectedDraft={caption:draft.caption,headline:draft.headline,topic:draft.topic,postFormat:draft.postFormat,supportLines:draft.supportLines}; throw error; }
 }

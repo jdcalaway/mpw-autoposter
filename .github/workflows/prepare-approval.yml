@@ -11,6 +11,9 @@ on:
       - 'scripts/lib/content-policy.mjs'
       - 'scripts/generate-copy.mjs'
       - 'scripts/lib/fresh-copy.mjs'
+      - 'scripts/lib/concept-policy.mjs'
+      - 'scripts/lib/novelty-review.mjs'
+      - 'scripts/lib/novelty-history.mjs'
   workflow_dispatch:
   schedule:
     - cron: "0 15 * * *"
@@ -38,6 +41,8 @@ jobs:
         with:
           node-version: "20"
       - run: npm install --no-audit --no-fund
+      - name: Verify regression tests
+        run: npm test
       - name: Import Google reviews when connected
         if: vars.GOOGLE_REVIEWS_ENABLED == 'true'
         env:

@@ -1,4 +1,6 @@
 import { contentHoldReason, fingerprint } from "./lib/content-policy.mjs";
+import { receiptHoldReason } from "./lib/concept-policy.mjs";
+import { loadNoveltyHistory } from "./lib/novelty-history.mjs";
 // Runs daily (morning PT), in two phases so the approval issue never references
 // an image that isn't public yet:
 //
@@ -25,12 +27,12 @@ function inHorizon(cfg, post) {
   return post.date === today || post.date === addDays(today, 1);
 }
 
-async function resolveImages(cfg, cal) {
+async function resolveImages(cfg, cal, history) {
   let changed = false;
   const groomers = await loadGroomers();
   for (const post of cal.posts) {
     if (post.status !== "planned" || post.image || !inHorizon(cfg, post)) continue;
-    const hold = creativeHoldReason(post, cal.posts);
+    const hold = receiptHoldReason(post, history) || creativeHoldReason(post, cal.posts);
     if (hold) { log(`${post.date}: ${hold}`); continue; }
     const { relPath, source, sourceName, videoRelPath, mediaSource, repeatPet, mediaExhausted } = await resolveImage({ cfg, post, posts: cal.posts });
     post.mediaSource = mediaSource;
@@ -59,12 +61,12 @@ async function resolveImages(cfg, cal) {
   return changed;
 }
 
-async function openIssues(cfg, cal) {
+async function openIssues(cfg, cal, history) {
   let changed = false;
   for (const post of cal.posts) {
     if (post.status !== "planned" || !post.image || post.issueNumber || !inHorizon(cfg, post)) continue;
 
-    const hold = creativeHoldReason(post, cal.posts) || contentHoldReason(post, cal.posts);
+    const hold = receiptHoldReason(post, history) || creativeHoldReason(post, cal.posts) || contentHoldReason(post, cal.posts);
     if (hold) { log(`${post.date}: ${hold}`); continue; }
     const title = `📅 Approve ${post.date} — ${post.pillarLabel} (${post.time})`;
     const body = [
@@ -103,9 +105,10 @@ async function main() {
   const cal = await loadCalendar();
   for (const post of cal.posts) await fingerprint(post);
 
+  const history = await loadNoveltyHistory(cal.posts);
   let changed = false;
-  if (IMAGES_ONLY || !ISSUES_ONLY) changed = (await resolveImages(cfg, cal)) || changed;
-  if (ISSUES_ONLY || !IMAGES_ONLY) changed = (await openIssues(cfg, cal)) || changed;
+  if (IMAGES_ONLY || !ISSUES_ONLY) changed = (await resolveImages(cfg, cal, history)) || changed;
+  if (ISSUES_ONLY || !IMAGES_ONLY) changed = (await openIssues(cfg, cal, await loadNoveltyHistory(cal.posts))) || changed;
 
   if (changed) {
     await saveCalendar(cal);

@@ -1,4 +1,5 @@
 import { graphicMode } from './lib/post-formats.mjs';
+import { creativeDigest } from './lib/concept-policy.mjs';
 // Builds a rolling content calendar from the pillar engine and writes
 // content/calendar.json. Preserves any status/image/issue data for dates that
 // already exist, so re-running never clobbers posts already in flight.
@@ -58,7 +59,11 @@ async function main() {
     const prior = byDate.get(date);
     if (prior && ((prior.status && prior.status !== "planned") || (prior.freshCopy && prior.image))) {
       // A post already in flight (approved/posted/skipped/pending) — leave it be.
-      posts.push(prior);
+      // A refreshed receipt can be attached without changing approved wording.
+      const candidate = draft && {...prior,...draft,graphicText:draft.headline};
+      const receipt = draft?.noveltyReview;
+      posts.push(receipt && candidate && receipt.creativeHash === creativeDigest(prior) &&
+        receipt.creativeHash === creativeDigest(candidate) ? {...prior,noveltyReview:receipt} : prior);
       continue;
     }
 
@@ -81,6 +86,7 @@ async function main() {
       freshCopy: !!draft,
       awaitingCopy: !draft && !concept?.review,
       topic: draft?.topic,
+      noveltyReview: draft?.noveltyReview,
       freshScene: draft?.scene,
       ...(concept || {}),
       ...(draft ? {postFormat:draft.postFormat, supportLines:draft.supportLines,
