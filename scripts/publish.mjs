@@ -1,4 +1,6 @@
 import { contentHoldReason, fingerprint } from "./lib/content-policy.mjs";
+import { receiptHoldReason } from "./lib/concept-policy.mjs";
+import { loadNoveltyHistory } from "./lib/novelty-history.mjs";
 // Runs hourly. For every post that is due (scheduled time has passed) and still
 // awaiting a decision, it reads the approval issue and acts:
 //   👍 approver reaction -> publish to Facebook + Instagram, close the issue
@@ -29,8 +31,6 @@ async function main() {
     if (post.status !== "pending_approval") continue;
     if (now < post.datetimeLocal) continue; // not due yet
 
-    const hold = creativeHoldReason(post, cal.posts) || contentHoldReason(post, cal.posts);
-    if (hold) { log(`${post.date}: ${hold}`); continue; }
     const decision = await approvalDecision(post.issueNumber, cfg.approverLogin);
 
     if (decision === "pending") {
@@ -52,6 +52,11 @@ async function main() {
       log(`Skipped ${post.date} (thumbs-down).`);
       continue;
     }
+
+    // Check after skip/expiry handling so a held approval can still be declined.
+    const history = await loadNoveltyHistory(cal.posts);
+    const hold = receiptHoldReason(post, history) || creativeHoldReason(post, cal.posts) || contentHoldReason(post, cal.posts);
+    if (hold) { log(post.date + ': ' + hold); continue; }
 
     // Approved — publish (as a Reel/video, or an image).
     const message = `${post.caption}\n\n${post.hashtags}`;

@@ -2,6 +2,8 @@ import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { ROOT } from './util.mjs';
+import { conceptHoldReason, isJobAd } from './concept-policy.mjs';
+export { isJobAd };
 
 export const normalize = value => String(value || '').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 export function sameCopy(a, b) {
@@ -21,17 +23,19 @@ export function priorContent(post, posts) {
 // A job ad repeats the same facts on purpose (role, pay, schedule, apply link),
 // so it is not held for matching an earlier job ad. It is still checked against
 // every other kind of post, and a real photo or video can never repeat.
-export const isJobAd = p => p?.pillar === 'hiring' && p?.postFormat === 'job_ad';
+const generatedJobCard = p => isJobAd(p) && p.imageSource === 'graphic' &&
+  !p.mediaSource && !p.videoRelPath && !p.videoUrl && p.mediaType !== 'reel' &&
+  !p.creativeAsset && !p.illustration;
 export function contentHoldReason(post, posts) {
   for (const p of priorContent(post, posts)) {
     const repeatAd = isJobAd(post) && isJobAd(p);
     if (!repeatAd && sameCopy(post.caption, p.caption)) return `Caption already used on ${p.date}.`;
     if (post.review && (post.review.id === p.review?.id || sameCopy(post.review.text, p.review?.text))) return `Review already used on ${p.date}.`;
     if (!repeatAd && post.graphicText && sameCopy(post.graphicText, p.graphicText)) return `Graphic wording already used on ${p.date}.`;
-    if (!repeatAd && post.mediaHashes?.some(h => p.mediaHashes?.includes(h))) return `Media already used on ${p.date}.`;
     if (post.mediaSource && post.mediaSource === p.mediaSource) return `Photo/video already used on ${p.date}.`;
+    if (!(generatedJobCard(post) && generatedJobCard(p)) && post.mediaHashes?.some(h => p.mediaHashes?.includes(h))) return `Media already used on ${p.date}.`;
   }
-  return null;
+  return conceptHoldReason(post, posts);
 }
 export async function fileHash(path) {
   return createHash('sha256').update(await readFile(join(ROOT, path))).digest('hex');

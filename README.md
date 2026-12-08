@@ -169,3 +169,27 @@ Each new draft is assigned the least-recently-used format: conversation starter,
 ### Official logo
 
 `assets/brand/mobile-pet-works-logo.png` is rendered from the owner-supplied logo PDF. Text cards, review graphics, AI campaign composites and static photos include the exact blue paw on a light badge. Static photos use a dedicated footer to avoid covering the dog. Existing approvals and original video files are preserved; video branding requires a separately rendered video export. Never ask the image model to redraw the logo.
+
+
+### Conceptual originality (proposed)
+
+The 88% lexical comparison remains. A targeted permanent hook guard catches the
+post-groom signature-behavior premise, and a separate structured AI review compares
+actual creative text across the recorded history, including rejected and superseded
+drafts. Identical calendar/draft copies are consolidated. Recent keyword hints are
+advisory, not a hard word ban. Hiring job ads may repeat confirmed job facts; only
+verified generated hiring cards receive the media-hash exception.
+
+Originality reviews are capped at four/day, 100/month and three/date, separately
+from the existing writing budget. Each request is checkpointed in the copy ledger
+before the API call. Uncertain, malformed or failed reviews hold the slot; duplicate
+concepts receive rejection feedback and may retry within the existing limits. The
+review receipt binds the creative fields and historical snapshot to the policy version.
+Paid per-post artwork, preparation and publication validate the receipt locally; the publisher never calls AI.
+The verified groomer footer is ignored for the creative hash but remains on the caption.
+
+Existing saved drafts can be reviewed without rewriting an issued caption. If they
+conflict with history or lack a matching saved draft, the slot holds until explicitly
+revised; prior published posts are not changed. Verified reviews retain their existing
+quote/ID policy. The legacy manual test-post path lacks a fresh-copy receipt and will
+hold rather than bypass the gate. No monthly recycling or history truncation.
