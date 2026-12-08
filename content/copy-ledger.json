@@ -859,6 +859,16 @@
           "Tell us your dog’s signature move!"
         ]
       }
+    },
+    {
+      "date": "2026-12-08",
+      "pillar": "transformation",
+      "revision": 1,
+      "day": "2026-12-07",
+      "model": "gpt-4.1-mini",
+      "status": "requesting",
+      "creativeHash": "e5cffd6f40b83b4f8d5f44fce04c87806afb2d156d32d6bbd584382703c5a76c",
+      "historyHash": "f3bb04c0e0d644e9391a0a97a43c49af49de80de0ff471402e960f0c16be7ad8"
     }
   ]
 }
