@@ -32,8 +32,8 @@ export function contentHoldReason(post, posts) {
     if (!repeatAd && sameCopy(post.caption, p.caption)) return `Caption already used on ${p.date}.`;
     if (post.review && (post.review.id === p.review?.id || sameCopy(post.review.text, p.review?.text))) return `Review already used on ${p.date}.`;
     if (!repeatAd && post.graphicText && sameCopy(post.graphicText, p.graphicText)) return `Graphic wording already used on ${p.date}.`;
-    if (!(generatedJobCard(post) && generatedJobCard(p)) && post.mediaHashes?.some(h => p.mediaHashes?.includes(h))) return `Media already used on ${p.date}.`;
     if (post.mediaSource && post.mediaSource === p.mediaSource) return `Photo/video already used on ${p.date}.`;
+    if (!(generatedJobCard(post) && generatedJobCard(p)) && post.mediaHashes?.some(h => p.mediaHashes?.includes(h))) return `Media already used on ${p.date}.`;
   }
   return conceptHoldReason(post, posts);
 }

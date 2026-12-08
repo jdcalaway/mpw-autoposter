@@ -185,7 +185,7 @@ from the existing writing budget. Each request is checkpointed in the copy ledge
 before the API call. Uncertain, malformed or failed reviews hold the slot; duplicate
 concepts receive rejection feedback and may retry within the existing limits. The
 review receipt binds the creative fields and historical snapshot to the policy version.
-Preparation and publication validate the receipt locally; the publisher never calls AI.
+Paid per-post artwork, preparation and publication validate the receipt locally; the publisher never calls AI.
 The verified groomer footer is ignored for the creative hash but remains on the caption.
 
 Existing saved drafts can be reviewed without rewriting an issued caption. If they

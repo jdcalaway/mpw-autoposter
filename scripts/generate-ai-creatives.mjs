@@ -1,4 +1,5 @@
 import { contentHoldReason } from "./lib/content-policy.mjs";
+import { combinedHistory, receiptHoldReason } from "./lib/concept-policy.mjs";
 import { readFile, writeFile, mkdir, rename, appendFile } from "node:fs/promises";
 import { join, dirname, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
@@ -9,6 +10,7 @@ import { PROVIDER, SETTINGS_PATH, LEDGER_PATH, planBatch, requestBlock, generate
 
 const CAMPAIGNS_PATH = "content/campaigns.json";
 const json = async path => JSON.parse(await readFile(path, "utf8"));
+const optionalJson = async (path, fallback) => { try { return await json(path); } catch(e) { if (e.code === "ENOENT") return fallback; throw e; } };
 async function atomicWrite(path, data) {
   await mkdir(dirname(path), { recursive: true });
   await writeFile(`${path}.tmp`, data);
@@ -42,10 +44,17 @@ export async function runGeneration({ root = ROOT, today, apiKey, preview = true
   ]);
   today ||= todayLocal(cfg.timezone);
   const posts = settings.generationMode === "per-post" ? (await json(join(root, "content/calendar.json"))).posts : undefined;
+  let noveltyHistory;
+  if (posts && !preview) {
+    const drafts = await optionalJson(join(root,"content/fresh-copy.json"),[]);
+    const copyLedger = await optionalJson(join(root,"content/copy-ledger.json"),{attempts:[]});
+    noveltyHistory = combinedHistory(posts,drafts,copyLedger.attempts,copyLedger.reviews);
+  }
+  const noveltyHold = p => noveltyHistory ? receiptHoldReason(p,noveltyHistory) : null;
   // Refresh the typography on an unpublished image when its old stock copy is replaced.
   // Keep the paid illustration source; do not buy the same date's image twice.
   for (const post of posts || []) {
-    if (post.status !== "planned" || !post.freshCopy || post.date < today || post.date > new Date(Date.parse(today)+86400000).toISOString().slice(0,10)) continue;
+    if (post.status !== "planned" || !post.freshCopy || post.date < today || post.date > new Date(Date.parse(today)+86400000).toISOString().slice(0,10) || noveltyHold(post)) continue;
     for (const batch of ledger.batches) for (const item of batch.items || []) {
       if (item.targetDate !== post.date || item.freshCopy || item.status !== "complete") continue;
       item.caption = post.caption; item.headline = post.graphicText;
@@ -55,7 +64,8 @@ export async function runGeneration({ root = ROOT, today, apiKey, preview = true
       if (index !== -1) campaigns.splice(index,1);
     }
   }
-  const plan = planBatch({ ledger, campaigns, settings, today, posts });
+  const eligiblePosts = noveltyHistory ? posts.map(p => noveltyHold(p) ? {...p,awaitingCopy:true} : p) : posts;
+  const plan = planBatch({ ledger, campaigns, settings, today, posts:eligiblePosts });
   if (!plan.batch) return { status: "not-due", nextDate: plan.nextDate };
   const batch = plan.batch;
   if (preview) return { status: "preview", isNew: plan.isNew, batch };
@@ -78,7 +88,14 @@ export async function runGeneration({ root = ROOT, today, apiKey, preview = true
   let runRequests = 0;
   for (const item of batch.items) {
     if (item.status === "complete") continue;
-    const duplicate = contentHoldReason({id:item.targetDate || today, date:item.targetDate || today, caption:item.caption, graphicText:item.headline}, posts || []);
+    const target = posts?.find(p=>p.date===item.targetDate && p.pillar===item.pillar && !p.isTest);
+    if (noveltyHistory) {
+      if (!target) throw new Error(item.id + ': Artwork has no corresponding current reviewed post.');
+      const hold = noveltyHold(target);
+      if (hold || target.caption !== item.caption || target.graphicText !== item.headline)
+        throw new Error(item.id + ': ' + (hold || 'Artwork copy differs from the reviewed post.') + ' No new image request made.');
+    }
+    const duplicate = contentHoldReason({id:item.targetDate || today, date:item.targetDate || today, pillar:target?.pillar, postFormat:target?.postFormat, caption:item.caption, graphicText:item.headline}, posts || []);
     if (duplicate) throw new Error(`${item.id}: ${duplicate} Add fresh campaign copy before generating.`);
     if (item.status !== "received") {
       const blocked = requestBlock({ ledger, item, settings, today, runRequests });

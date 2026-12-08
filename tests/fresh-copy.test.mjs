@@ -15,6 +15,7 @@ test('writer uses structured output and history, rejects duplicates and incomple
  let body;
  const good=await writeFreshCopy({post,history:[],business:{name:'Mobile Pet Works'},apiKey:'fixture',fetchImpl:async(url,options)=>{body=JSON.parse(options.body);return Response.json({choices:[{finish_reason:'stop',message:{content:JSON.stringify(draft)}}]});}});
  assert.equal(good.caption,draft.caption);assert.equal(body.store,false);assert.equal(body.response_format.json_schema.strict,true);
+ assert.throws(()=>validateCopy({...draft,caption:draft.caption+'\n\nGroomed by Kris ✂️'},post,[]),/verified media record/);
  assert.throws(()=>validateCopy(draft,post,[{id:'old',date:'2026-01-01',status:'posted',caption:draft.caption}]),/already used/);
  await assert.rejects(writeFreshCopy({post,history:[],business:{},apiKey:'fixture',fetchImpl:async()=>Response.json({choices:[{finish_reason:'length'}]})}),/complete draft/);
 });

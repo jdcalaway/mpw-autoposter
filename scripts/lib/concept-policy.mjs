@@ -50,7 +50,12 @@ export function combinedHistory(posts, drafts = [], attempts = [], reviews = [])
     status: 'rejected', graphicText: a.rejectedDraft.headline ?? a.rejectedDraft.graphicText
   }));
   // Old rejection records lack a pillar; recover it from the matching slot.
-  for (const p of rejected) p.pillar ||= posts.find(q => q.date === p.date && !q.isTest)?.pillar || '';
+  for (const p of rejected) {
+    p.pillar ||= posts.find(q => q.date === p.date && !q.isTest)?.pillar || '';
+    // Legacy hiring attempts predate the persisted postFormat field; hiring has
+    // always been assigned job_ad since the intentional exception was added.
+    if (p.pillar === 'hiring' && !p.postFormat) p.postFormat = 'job_ad';
+  }
   return deduplicateHistory([...posts, ...saved, ...rejected]);
 }
 

@@ -36,7 +36,7 @@ test('three different premises and incidental tail wag pass targeted local guard
 });
 test('calendar/draft duplicate counts once; revisions and rejected drafts remain',()=>{
  const d={...dec1,caption:dec1.caption.split('\n\nGroomed by ')[0],groomer:undefined,headline:dec1.graphicText,revision:1};
- const archive=combinedHistory([dec1],[d,{...d,revision:2}], [{date:dec1.date,pillar:dec1.pillar,revision:2,rejectedDraft:{caption:'Different rejected text'}}]);
+ const archive=combinedHistory([dec1],[d,{...d,copyRevision:2,revision:2}], [{date:dec1.date,pillar:dec1.pillar,revision:2,rejectedDraft:{caption:'Different rejected text'}}]);
  assert.equal(archive.length,3);
  assert.equal(historyFor(next,archive).length,3);
 });

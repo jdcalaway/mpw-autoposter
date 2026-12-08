@@ -60,3 +60,26 @@ test('daily monthly and per-date review caps count failed requests too',()=>{
  assert.match(reviewBlock(Array.from({length:REVIEW_LIMITS.perMonth},(_,i)=>({day:'2026-12-01',date:'other'+i,status:'requesting'})),day,day),/Monthly/);
  assert.match(reviewBlock(Array.from({length:REVIEW_LIMITS.perDate},()=>({day:'2026-12-01',date:day,status:'rejected'})),day,day),/exhausted/);
 });
+
+test('existing pending post is re-reviewed without changing the approved caption',async()=>fixture(async root=>{
+ const saved={...draft,date:post.date,pillar:post.pillar,revision:1};
+ const pending={...post,...draft,graphicText:draft.headline,status:'pending_approval',issueNumber:123,awaitingCopy:false,freshCopy:true};
+ await writeFile(join(root,'content/calendar.json'),JSON.stringify({posts:[old,pending]}));
+ await writeFile(join(root,'content/fresh-copy.json'),JSON.stringify([saved]));
+ let calls=0;
+ await generateCopy({root,today:post.date,apiKey:'fixture',checkpoint:async()=>{},writer:async()=>assert.fail('must not rewrite approval'),
+   reviewer:async()=>{calls++;return {verdict:'original',matchedId:'',reason:'A different creative idea'};}});
+ assert.equal(calls,1);
+ const result=(await read(root,'fresh-copy'))[0];
+ assert.equal(result.caption,saved.caption);
+ assert.equal((await read(root,'calendar')).posts[1].issueNumber,123);
+ assert.equal(receiptHoldReason(pending,combinedHistory([old,pending],[result]),result.noveltyReview),null);
+}));
+test('checkpoint failure prevents reviewer request',async()=>fixture(async root=>{
+ let checkpoints=0,reviews=0;
+ await assert.rejects(generateCopy({root,today:post.date,apiKey:'fixture',writer:async()=>draft,
+  checkpoint:async()=>{if(++checkpoints===2)throw Error('review checkpoint failed');},
+  reviewer:async()=>{reviews++;return {verdict:'original',reason:'New'};}}),/held/);
+ assert.equal(reviews,0);
+ assert.equal((await read(root,'copy-ledger')).reviews[0].status,'requesting');
+}));
