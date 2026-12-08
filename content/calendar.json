@@ -3426,7 +3426,7 @@
       "image": "images/generated/test-2026-12-07-transformation.jpg",
       "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/generated/test-2026-12-07-transformation.jpg",
       "issueNumber": 113,
-      "status": "pending_approval",
+      "status": "posted",
       "ownerExtraReview": true,
       "creativeBrief": "Find a fresh transformation premise around the vocabulary of a dog haircut: the same phrase such as 'a little off' can describe very different lengths, or a nickname like 'puppy cut' is not a single measurement. Explore how a haircut's shape and length choices make the transformation individual, using a short specific observation, not a how-to list, client story or claim about the media. This angle has no matching phrase in the recorded archive. If you find an actual conceptual match, invent a different concrete premise instead. Do not repeat confidence, comfort, post-groom reactions, a day in the life, or mobile convenience as the hook.",
       "topic": "Grooming term “puppy cut” varies by coat and style",
@@ -3461,7 +3461,12 @@
       "mediaSource": "images/photos/transformation/nilla-2026-08-27.jpg",
       "groomer": "Sadie",
       "imageSource": "photo",
-      "contentHold": null
+      "contentHold": null,
+      "postedAt": "2026-12-07T17:59:39",
+      "results": {
+        "facebook": "1585957798283717_1837840945011222",
+        "instagram": "18124844303098780"
+      }
     },
     {
       "copyRevision": 1,
