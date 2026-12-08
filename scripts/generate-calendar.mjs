@@ -39,6 +39,7 @@ async function main() {
   const concepts = await readContent("campaigns.json", []);
   const drafts = await readContent("fresh-copy.json", []);
   const { reviews } = await readContent("reviews.json", { reviews: [] });
+  const copyRevisions = await readContent("copy-revisions.json", {});
   const byDate = new Map(existing.posts.filter(p => !p.isTest).map((p) => [p.date, p]));
   const posts = [];
 
@@ -52,7 +53,9 @@ async function main() {
     const concept = chooseConcept({ key, date, concepts: concepts.filter(c => c.targetDate === date && c.freshCopy), reviews, history });
     if (key === "testimonial" && !concept?.review) key = "booking";
     const p = pillars.pillars[key];
-    const revision = byDate.get(date)?.copyRevision || 1;
+    // An owner-approved retry (content/copy-revisions.json) starts a new copy
+    // revision for a post that is still only planned; it never lowers one.
+    const revision = Math.max(byDate.get(date)?.copyRevision || 1, Number(copyRevisions[date]) || 1);
     const draft = drafts.find(d => slotId(d) === date && d.date === date && d.pillar === key && (d.revision||1) === revision);
     const caption = concept?.review ? concept.caption : draft?.caption || "";
 
