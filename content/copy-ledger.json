@@ -1023,6 +1023,17 @@
           "Apply online via short form"
         ]
       }
+    },
+    {
+      "date": "2026-12-08",
+      "slotId": "2026-12-08",
+      "pillar": "transformation",
+      "revision": 2,
+      "day": "2026-12-08",
+      "model": "gpt-4.1-mini",
+      "status": "requesting",
+      "creativeHash": "dd01e273e9791ea974d14db14ba68dd7f247b318ebcf87ed157861ba91522a3c",
+      "historyHash": "011a965bd74d1cc2a86b7832b30b1fe107a16f3b39564e8efbad41da2ba426c1"
     }
   ],
   "adjudications": [
