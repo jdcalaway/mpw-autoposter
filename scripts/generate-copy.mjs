@@ -4,7 +4,7 @@ import {pathToFileURL} from 'node:url';
 import {execFileSync} from 'node:child_process';
 import {ROOT,todayLocal,addDays} from './lib/util.mjs';
 import {writeFreshCopy,copyBlock,MODEL} from './lib/fresh-copy.mjs';
-import {combinedHistory,historyFor,creativeDigest,historyDigest,conceptHoldReason,receiptHoldReason,makeReceipt,slotId,revision} from './lib/concept-policy.mjs';
+import {combinedHistory,historyFor,creativeDigest,historyDigest,conceptHoldReason,receiptHoldReason,makeReceipt,flaggedReceipt,reviewWarning,slotId,revision} from './lib/concept-policy.mjs';
 import {reviewNovelty,reviewBlock,REVIEW_MODEL,REVIEW_LIMITS} from './lib/novelty-review.mjs';
 const read=async(root,path,fallback)=>{try{return JSON.parse(await readFile(join(root,path),'utf8'));}catch(e){if(e.code==='ENOENT'&&fallback!==undefined)return fallback;throw e;}};
 const candidateFor=(post,draft)=>({...post,...draft,copyRevision:revision(post),graphicText:draft.headline});
@@ -28,33 +28,39 @@ export async function generateCopy({root=ROOT,apiKey,today,checkpoint,writer=wri
  if(!targets.length) return;
  if(!apiKey||!checkpoint) throw new Error('Writing requires the existing API secret and durable checkpoints.');
  const unresolved=[];
- async function check(post,candidate,archive) {
+ // The originality check is advisory. While another writing try is left, a
+ // suspected repeat sends the writer back once; on the last try the draft is
+ // kept and the concern is flagged on the approval issue for Jacob to judge.
+ // A check that cannot run (limit reached, bad answer, API error) never holds a post.
+ async function check(post,candidate,archive,final=true) {
    const local=conceptHoldReason(candidate,archive);
-   if(local)throw rejected(local,candidate);
+   if(local){ if(!final)throw rejected(local,candidate); return flaggedReceipt(candidate,archive,local.replace(/^Concept already used on/,'A similar idea ran on')); }
    const blocked=reviewBlock(ledger.reviews,post.date,today,slotId(post),testOnly&&post.ownerExtraReview===true,revision(post));
-   if(blocked)throw new Error(blocked);
+   if(blocked)return flaggedReceipt(candidate,archive,'The originality check did not run: '+blocked);
    const hash=creativeDigest(candidate), h=historyDigest(candidate,archive);
-   const previous=ledger.reviews.find(a=>a.day===today&&slotId(a)===slotId(post)&&a.creativeHash===hash&&a.historyHash===h);
-   if(previous)throw new Error(previous.reason||'Already attempted this originality review today.');
    const attempt={date:post.date,slotId:slotId(post),pillar:post.pillar,revision:revision(post),day:today,model:REVIEW_MODEL,status:'requesting',creativeHash:hash,historyHash:h};
    if(testOnly&&post.ownerExtraReview===true&&ledger.reviews.filter(a=>a.day===today).length>=REVIEW_LIMITS.perDay) attempt.ownerExtra=true;
    ledger.reviews.push(attempt);
    await persist(); // Charge the review budget durably BEFORE any external request.
    try {
-     const result=await reviewer({candidate,history:archive,apiKey});
+     let result;
+     try { result=await reviewer({candidate,history:archive,apiKey}); }
+     catch(e) { attempt.status='held';attempt.reason=e.message; return flaggedReceipt(candidate,archive,'The originality check did not run: '+e.message); }
      attempt.verdict=result.verdict;
      attempt.matchedId=result.matchedId||'';
      attempt.reason=result.reason;
      if(result.correction)attempt.correction=result.correction;
-     if(result.verdict==='duplicate')throw rejected('Concept already used: '+result.reason,candidate);
-     if(result.verdict!=='original')throw new Error('Originality review uncertain: '+(result.reason||'No clear verdict.'));
-     attempt.status='complete';
-     return {...makeReceipt(candidate,archive),method:result.correction?'corrected-ai-review':'ai-review',...(result.correction?{correction:result.correction}:{})};
-   } catch(e) {
-     attempt.status=e.code==='CONTENT_REJECTED'?'rejected':'held';
-     attempt.reason=e.message;
-     if(e.rejectedDraft)attempt.rejectedDraft=e.rejectedDraft;
-     throw e;
+     if(result.verdict==='original'){
+       attempt.status='complete';
+       return {...makeReceipt(candidate,archive),method:result.correction?'corrected-ai-review':'ai-review',...(result.correction?{correction:result.correction}:{})};
+     }
+     const warning=result.verdict==='duplicate'?reviewWarning(result.matchedId,result.reason):'The originality check was unsure: '+(result.reason||'no clear verdict.');
+     if(result.verdict==='duplicate'&&!final){
+       attempt.status='rejected';attempt.reason='Concept already used: '+result.reason;attempt.rejectedDraft=rejectedFields(candidate);
+       throw rejected(attempt.reason,candidate);
+     }
+     attempt.status='flagged';attempt.reason=warning;
+     return {...flaggedReceipt(candidate,archive,warning),method:'ai-review'};
    } finally {await persist();}
  }
  for(const post of targets){
@@ -81,7 +87,8 @@ export async function generateCopy({root=ROOT,apiKey,today,checkpoint,writer=wri
   }
   // At most two passes this run; permanent write and review caps still apply.
   for(let pass=0;pass<2;pass++){
-   const blocked=copyBlock(ledger.attempts,post.date,today,revision(post),slotId(post))||reviewBlock(ledger.reviews,post.date,today,slotId(post),testOnly&&post.ownerExtraReview===true,revision(post));
+   // Only the writing limits stop a try; a used-up check limit just leaves the draft unchecked.
+   const blocked=copyBlock(ledger.attempts,post.date,today,revision(post),slotId(post));
    if(blocked){reason=blocked;break;}
    const feedback=[...ledger.attempts,...ledger.reviews].filter(a=>slotId(a)===slotId(post)&&a.reason&&a.status!=='complete').map(a=>({reason:a.reason,draft:a.rejectedDraft}));
    const attempt={date:post.date,slotId:slotId(post),pillar:post.pillar,day:today,status:'requesting',model:MODEL,revision:revision(post)};
@@ -90,7 +97,9 @@ export async function generateCopy({root=ROOT,apiKey,today,checkpoint,writer=wri
     const archive=history();
     const draft=await writer({post,history:historyFor(post,archive),business:cfg.business,apiKey,rejectionFeedback:feedback});
     const candidate=candidateFor(post,draft);
-    const noveltyReview=await check(post,candidate,archive);
+    // Last try for this run when no further writing try is allowed after this one.
+    const final=pass===1||!!copyBlock(ledger.attempts.map(a=>a===attempt?{...a,status:'rejected'}:a),post.date,today,revision(post),slotId(post));
+    const noveltyReview=await check(post,candidate,archive,final);
     drafts.push({...draft,noveltyReview,date:post.date,slotId:slotId(post),isTest:!!post.isTest,pillar:post.pillar,revision:revision(post),model:MODEL,createdAt:new Date().toISOString()});
     attempt.status='complete';complete=true;
    }catch(e){

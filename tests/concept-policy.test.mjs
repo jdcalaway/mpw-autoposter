@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { sameCopy,contentHoldReason } from '../scripts/lib/content-policy.mjs';
-import { knownHook,conceptHoldReason,combinedHistory,historyFor,historyDigest,creativeDigest,makeReceipt,receiptHoldReason } from '../scripts/lib/concept-policy.mjs';
+import { knownHook,conceptHoldReason,combinedHistory,historyFor,historyDigest,creativeDigest,makeReceipt,receiptHoldReason,originalityWarning,flaggedReceipt } from '../scripts/lib/concept-policy.mjs';
 import { withCredit } from '../scripts/lib/groomers.mjs';
 const historical=JSON.parse(await readFile(new URL('./fixtures/concept-history.json',import.meta.url)));
 const [nov24,dec1,dec3,dec5]=historical;
@@ -16,7 +16,9 @@ test('real December 1 and 5 duplicate passes lexical but fails conceptual protec
  assert.equal(sameCopy(dec1.caption,dec5.caption),false);
  assert.equal(knownHook(dec1),'post-groom-behavior');
  assert.equal(knownHook(dec5),knownHook(dec1));
- assert.match(contentHoldReason(dec5,[dec1]),/Concept already used/);
+ // A repeated idea is flagged on the approval issue, not held (owner decision, Dec 8).
+ assert.equal(contentHoldReason(dec5,[dec1]),null);
+ assert.match(originalityWarning({...dec5,noveltyReview:makeReceipt(dec5,[dec1])},[dec1]),/similar idea ran on/);
  assert.match(conceptHoldReason(dec1,[nov24]),/Concept already used/);
  assert.equal(knownHook(dec3),null);
 });
@@ -40,20 +42,20 @@ test('calendar/draft duplicate counts once; revisions and rejected drafts remain
  assert.equal(archive.length,3);
  assert.equal(historyFor(next,archive).length,3);
 });
-test('receipt binds creative and history, survives verified credit/status changes',()=>{
+test('originality never holds a post; the approval issue shows any concern instead',()=>{
  const p={...next,caption:unique[0],graphicText:'Details',topic:'Craft'};
  const h=combinedHistory([dec1,dec3]);
  const receipt=makeReceipt(p,h);
  assert.equal(receiptHoldReason({...p,noveltyReview:receipt},h),null);
+ assert.equal(receiptHoldReason(p,h),null);
+ assert.equal(receiptHoldReason({...p,caption:p.caption+' Changed.',noveltyReview:receipt},[...h,nov24]),null);
+ assert.equal(originalityWarning({...p,noveltyReview:receipt},h),null);
+ assert.match(originalityWarning(p,h),/did not run/);
+ assert.equal(originalityWarning({...p,noveltyReview:flaggedReceipt(p,h,'May repeat the 2026-12-03 post.')},h),'May repeat the 2026-12-03 post.');
+ assert.equal(originalityWarning({...p,review:{verified:true}},h),null);
  const credited={...p,caption:withCredit(p.caption,'Kris'),groomer:'Kris',noveltyReview:receipt};
  assert.equal(creativeDigest(credited),creativeDigest(p));
- assert.equal(receiptHoldReason(credited,h),null);
- assert.match(receiptHoldReason({...credited,caption:credited.caption+' Changed.'},h),/wording changed/);
- assert.match(receiptHoldReason({...credited,graphicText:'Different'},h),/wording changed/);
- assert.match(receiptHoldReason(credited,[...h,nov24]),/stale/);
  assert.equal(historyDigest(p,[...h,{...dec5,date:'2027-05-01',status:'planned'}]),historyDigest(p,h));
- assert.match(receiptHoldReason(p,h),/Waiting/);
- assert.equal(receiptHoldReason({...p,review:{verified:true}},h),null);
 });
 test('job ad exemption is pair-specific, not a general semantic bypass',()=>{
  const ad={...next,pillar:'hiring',postFormat:'job_ad',caption:'Hiring facts'};

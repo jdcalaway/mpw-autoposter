@@ -1,5 +1,5 @@
 import { contentHoldReason, fingerprint } from "./lib/content-policy.mjs";
-import { receiptHoldReason, testApprovalToken } from "./lib/concept-policy.mjs";
+import { receiptHoldReason, originalityWarning, testApprovalToken } from "./lib/concept-policy.mjs";
 import { loadNoveltyHistory } from "./lib/novelty-history.mjs";
 // Runs daily (morning PT), in two phases so the approval issue never references
 // an image that isn't public yet:
@@ -75,6 +75,7 @@ async function openIssues(cfg, cal, history) {
       post.illustration ? "**Creative:** AI illustration — not an actual client pet or employee photograph. Check the van branding, animal/groomer details, headline and contact information before approving." : "",
       post.review ? `**Review source:** ${post.review.sourceUrl}\n**Reviewer:** ${post.review.author} · ${post.review.rating}/5\nVerify the quote and attribution before approving.` : "",
       ...groomerIssueLines(post),
+      originalityWarning(post, history) ? `⚠️ **Possible repeat:** ${originalityWarning(post, history)} Give it a thumbs-down to skip it if it feels too similar.` : "",
       `**Pillar:** ${post.pillarLabel}${post.imageSource === "reel" ? " · 🎬 Reel (video)" : post.imageSource === "graphic" ? " · auto-generated graphic" : post.imageSource === "illustration" ? " · AI campaign artwork" : " · your photo"}`,
       "",
       `![preview](${post.imageUrl})`,
