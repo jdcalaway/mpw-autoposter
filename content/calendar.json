@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T04:00:05.774Z",
+  "generatedAt": "2026-12-08T16:47:47.570Z",
   "timezone": "America/Los_Angeles",
   "posts": [
     {
@@ -3507,7 +3507,7 @@
       "contentHold": null
     },
     {
-      "copyRevision": 1,
+      "copyRevision": 2,
       "id": "2026-12-08",
       "date": "2026-12-08",
       "time": "12:00",
@@ -4129,6 +4129,29 @@
       "graphicText": "",
       "freshCopy": false,
       "awaitingCopy": true,
+      "image": null,
+      "imageUrl": null,
+      "issueNumber": null,
+      "status": "planned"
+    },
+    {
+      "copyRevision": 1,
+      "id": "2027-01-06",
+      "date": "2027-01-06",
+      "time": "10:00",
+      "datetimeLocal": "2027-01-06T10:00:00",
+      "pillar": "booking",
+      "pillarLabel": "Booking CTA",
+      "caption": "",
+      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #BookNow #MobileDogGrooming #DogGroomer #TriCities #TriCitiesDogs",
+      "imageIdea": "The van in a driveway, or a clean graphic with \"Book Now\" + your website.",
+      "prefersPhoto": false,
+      "graphicText": "",
+      "freshCopy": false,
+      "awaitingCopy": true,
+      "awaitingCreative": true,
+      "creativeAsset": null,
+      "illustration": true,
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
