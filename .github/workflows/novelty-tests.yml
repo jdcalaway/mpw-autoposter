@@ -3,7 +3,7 @@ on:
   pull_request:
     branches: [main]
   push:
-    branches: ['fix/conceptual-duplicate-detection']
+    branches: ['fix/conceptual-duplicate-detection', 'fix/originality-rollout-test-post']
 permissions:
   contents: read
 jobs:

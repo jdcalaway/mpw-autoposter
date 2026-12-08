@@ -1,9 +1,21 @@
 import { createHash } from 'node:crypto';
 
-export const POLICY_VERSION = 1;
+export const POLICY_VERSION = 2;
 const sha = value => createHash('sha256').update(JSON.stringify(value)).digest('hex');
-export const isJobAd = p => p?.pillar === 'hiring' && p?.postFormat === 'job_ad';
-const revision = p => p.copyRevision || p.revision || 1;
+export const slotId = p => p.slotId || (p.isTest ? p.id : p.date);
+export const revision = p => p.copyRevision || p.revision || 1;
+
+// Before format metadata was introduced, published recruiting ads used the
+// hiring pillar and a call/contact CTA. Classify only explicit ads, not every
+// hiring-related story, and never override an explicit non-job-ad format.
+export function isJobAd(p) {
+  if (p?.pillar !== 'hiring') return false;
+  if (p.postFormat) return p.postFormat === 'job_ad';
+  const caption = String(p.caption || '');
+  return /\b(?:hiring|looking for (?:our |a |the )?(?:next |new )?groomer|groomer (?:wanted|opening))\b/i.test(caption) &&
+    /\bgroom(?:er|ers|ing)\b/i.test(caption) &&
+    /\b(?:apply|call|contact|ask about|learn about|let.s talk)\b/i.test(caption);
+}
 
 // Only the verified footer is ignored; the actual published caption stays intact.
 export function creativeCaption(post) {
@@ -25,7 +37,7 @@ export function creativeFields(post) {
 }
 export const creativeDigest = post => sha(creativeFields(post));
 function identity(p) {
-  return [p.date, p.pillar || '', revision(p), p.isTest ? p.id : ''].join('|');
+  return [p.date, p.pillar || '', revision(p), slotId(p) === p.date ? '' : slotId(p)].join('|');
 }
 export const historyId = p => identity(p) + '|' + creativeDigest(p);
 
@@ -43,19 +55,16 @@ export function deduplicateHistory(posts) {
   });
 }
 export function combinedHistory(posts, drafts = [], attempts = [], reviews = []) {
-  const saved = drafts.map(d => ({...d, id: 'draft-' + d.date + '-' + revision(d), graphicText: d.headline, status: 'draft', freshCopy: true}));
+  const saved = drafts.map(d => ({...d, slotId:slotId(d), id: 'draft-' + slotId(d) + '-' + revision(d),
+    graphicText: d.headline, status: 'draft', freshCopy: true}));
   const rejected = [...attempts, ...reviews].filter(a => a.rejectedDraft).map((a,i) => ({
     ...a.rejectedDraft, date: a.date, pillar: a.pillar || a.rejectedDraft.pillar,
-    revision: a.revision || 1, id: 'rejected-' + a.date + '-' + i,
+    slotId:slotId(a), isTest:slotId(a)!==a.date,
+    revision: a.revision || 1, id: 'rejected-' + slotId(a) + '-' + i,
     status: 'rejected', graphicText: a.rejectedDraft.headline ?? a.rejectedDraft.graphicText
   }));
   // Old rejection records lack a pillar; recover it from the matching slot.
-  for (const p of rejected) {
-    p.pillar ||= posts.find(q => q.date === p.date && !q.isTest)?.pillar || '';
-    // Legacy hiring attempts predate the persisted postFormat field; hiring has
-    // always been assigned job_ad since the intentional exception was added.
-    if (p.pillar === 'hiring' && !p.postFormat) p.postFormat = 'job_ad';
-  }
+  for (const p of rejected) p.pillar ||= posts.find(q => slotId(q) === slotId(p))?.pillar || '';
   return deduplicateHistory([...posts, ...saved, ...rejected]);
 }
 
@@ -66,7 +75,10 @@ export function historyFor(post, history) {
     if (p.status === 'rejected' && p.date === post.date) return true;
     if (identity(p) === identity(post)) return false;
     return p.date < post.date || p.status === 'posted' ||
-      (p.date === post.date && revision(p) < revision(post));
+      (p.date === post.date && (slotId(p) !== slotId(post) || revision(p) < revision(post))) ||
+      // An extra manual post must not copy an already-written upcoming slot.
+      (post.isTest && (p.status === 'pending_approval' || p.status === 'draft' ||
+        (p.status === 'planned' && p.freshCopy)));
   })).filter(p => !(isJobAd(post) && isJobAd(p)));
 }
 export const historyDigest = (post, history) => sha(historyFor(post, history).map(historyId).sort());
@@ -78,11 +90,11 @@ export function knownHook(post) {
     post.graphicText || post.headline || ''
   ].join(' ').normalize('NFKC').toLowerCase();
   const grooming = /\b(groom\w*|haircut|fresh coat|trim)\b/.test(text);
-  const signature = /\b(signature (move|moment|ritual)|grooming move|post[- ]groom (style|personality|ritual|behavior))\b/.test(text);
+  const signature = /\b(signature (?:post[- ]groom(?:ing)? )?(?:move|moment|ritual|reaction)|grooming move|go[- ]to post[- ](?:groom|care) (?:move|ritual|reaction)|post[- ]groom (style|personality|ritual|behavior))\b/.test(text);
   const motifs = [
     /\b(tail wag\w*|wag\w* (?:their |its |a )?tail)\b/,
-    /\b(zoom\w*|victory lap|sprint\w*|ready to run|race\w* around)\b/,
-    /\b(flop\w*|bask\w*|loung\w*|stretch\w*|nap\w*)\b/,
+    /\b(zoom\w*|victory lap|sprint\w*|ready to run|race\w* around|bounce\w* (?:for|around))\b/,
+    /\b(flop\w*|bask\w*|loung\w*|stretch\w*|nap\w*|unwind)\b/,
     /\b(proud pose|strut\w*|show off)\b/
   ];
   const count = motifs.filter(p => p.test(text)).length;
@@ -97,7 +109,7 @@ export function conceptHoldReason(post, history) {
 }
 
 export function makeReceipt(post, history) {
-  return { version: POLICY_VERSION, verdict: 'original',
+  return { version: POLICY_VERSION, verdict: 'original', slotId:slotId(post), revision:revision(post), date:post.date,
     creativeHash: creativeDigest(post), historyHash: historyDigest(post, history),
     reviewedAt: new Date().toISOString() };
 }
@@ -108,6 +120,8 @@ export function receiptHoldReason(post, history, receipt = post.noveltyReview) {
   if (localHold) return localHold;
   if (!receipt || receipt.version !== POLICY_VERSION || receipt.verdict !== 'original')
     return 'Waiting for originality review.';
+  if (receipt.slotId !== slotId(post) || receipt.revision !== revision(post) || receipt.date !== post.date)
+    return 'Originality review belongs to a different post or revision.';
   if (receipt.creativeHash !== creativeDigest(post)) return 'Creative wording changed after originality review.';
   if (receipt.historyHash !== historyDigest(post, history)) return 'Originality review is stale; history changed.';
   return null;

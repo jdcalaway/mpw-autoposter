@@ -1,5 +1,5 @@
 import { graphicMode } from './lib/post-formats.mjs';
-import { creativeDigest } from './lib/concept-policy.mjs';
+import { creativeDigest, slotId } from './lib/concept-policy.mjs';
 // Builds a rolling content calendar from the pillar engine and writes
 // content/calendar.json. Preserves any status/image/issue data for dates that
 // already exist, so re-running never clobbers posts already in flight.
@@ -53,7 +53,7 @@ async function main() {
     if (key === "testimonial" && !concept?.review) key = "booking";
     const p = pillars.pillars[key];
     const revision = byDate.get(date)?.copyRevision || 1;
-    const draft = drafts.find(d => d.date === date && d.pillar === key && (d.revision||1) === revision);
+    const draft = drafts.find(d => slotId(d) === date && d.date === date && d.pillar === key && (d.revision||1) === revision);
     const caption = concept?.review ? concept.caption : draft?.caption || "";
 
     const prior = byDate.get(date);
@@ -98,8 +98,17 @@ async function main() {
     });
   }
 
+  // The writer may re-review yesterday's still-pending approval. Keep the
+  // caption and issue unchanged, but propagate an exact matching receipt.
+  const outside = existing.posts.filter(p => p.isTest || p.date < start || p.date >= addDays(start, days)).map(prior => {
+    if (prior.isTest || prior.status !== 'pending_approval') return prior;
+    const draft = drafts.find(d => slotId(d) === prior.date && d.date === prior.date && d.pillar === prior.pillar && (d.revision||1) === (prior.copyRevision||1));
+    const candidate = draft && {...prior,...draft,graphicText:draft.headline};
+    const receipt = draft?.noveltyReview;
+    return receipt && candidate && receipt.creativeHash === creativeDigest(prior) && receipt.creativeHash === creativeDigest(candidate) ? {...prior,noveltyReview:receipt} : prior;
+  });
   const result = { generatedAt: new Date().toISOString(), timezone: cfg.timezone,
-    posts: [...existing.posts.filter(p => p.isTest || p.date < start || p.date >= addDays(start, days)), ...posts]
+    posts: [...outside, ...posts]
       .sort((a,b) => a.date.localeCompare(b.date)) };
   const output = arg("output", "");
   if (output) await writeFile(output, JSON.stringify(result, null, 2) + "\n");

@@ -2,7 +2,7 @@ import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { ROOT } from './util.mjs';
-import { conceptHoldReason, isJobAd } from './concept-policy.mjs';
+import { conceptHoldReason, isJobAd, slotId } from './concept-policy.mjs';
 export { isJobAd };
 
 export const normalize = value => String(value || '').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
@@ -17,8 +17,10 @@ export function sameCopy(a, b) {
   return common / new Set([...A, ...B]).size >= 0.88;
 }
 export function priorContent(post, posts) {
-  return posts.filter(p => p.id !== post.id && (p.date < post.date || p.status === 'posted' || p.status === 'pending_approval') &&
-    (p.status !== 'planned' || p.image || p.date < post.date));
+  return posts.filter(p => p.id !== post.id && (p.date < post.date || p.status === 'posted' || p.status === 'pending_approval' ||
+    (p.date === post.date && slotId(p) !== slotId(post)) ||
+    (post.isTest && (p.status === 'draft' || (p.status === 'planned' && p.freshCopy)))) &&
+    (p.status !== 'planned' || p.image || p.caption || p.date < post.date));
 }
 // A job ad repeats the same facts on purpose (role, pay, schedule, apply link),
 // so it is not held for matching an earlier job ad. It is still checked against

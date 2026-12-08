@@ -9,26 +9,43 @@ concurrency:
   cancel-in-progress: false
 jobs:
   prepare-test:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
       - run: npm ci --no-audit --no-fund
-      - name: Prepare test artwork and save queue
+      - run: npm test
+      - name: Reserve separate test slot
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          node scripts/prepare-test.mjs
+          node scripts/prepare-test.mjs --create
+          git add content/calendar.json
+          git diff --cached --quiet || git commit -m "Reserve manual test post [skip ci]"
+          git push origin HEAD:main
+      - name: Generate and independently review fresh test copy
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: node scripts/generate-copy.mjs --test-only
+      - name: Apply reviewed copy and resolve unused media
+        run: |
+          node scripts/prepare-test.mjs --apply
+          node scripts/prepare.mjs --images-only --test-only
           git add content/calendar.json images/generated
-          git diff --cached --quiet || git commit -m "Prepare owner-approved test post [skip ci]"
-          git push
-      - name: Open approval preview
+          git diff --cached --quiet || git commit -m "Prepare reviewed manual test post [skip ci]"
+          git push origin HEAD:main
+      - name: Open test approval preview only
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          node scripts/prepare.mjs --issues-only
+          node scripts/prepare.mjs --issues-only --test-only
           git add content/calendar.json
-          git diff --cached --quiet || git commit -m "Save test approval issue [skip ci]"
-          git push
+          git diff --cached --quiet || git commit -m "Save manual test approval issue [skip ci]"
+          git push origin HEAD:main
+          node scripts/prepare-test.mjs --verify
