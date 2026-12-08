@@ -911,5 +911,35 @@
     "revision": 1,
     "model": "gpt-4.1-mini",
     "createdAt": "2026-12-08T01:58:58.890Z"
+  },
+  {
+    "caption": "A groomer sets up the van, tools gleaming under the soft cabin light. Outside, a curious dog sniffs the air, sensing a shift. The grooming begins—not just a clean-up, but a change in how the dog moves and feels, seen in a relaxed stance, a slow blink, a newfound ease in their step. Grooming here is a shared moment, an unspoken pause in the day, revealing a subtle transformation that only fresh care can bring.\n\nWondering about your own dog’s little moments post-groom? Book a visit at mobilepetworks.com or call (509) 591-5913 to see what unfolds.",
+    "headline": "Quiet Transformations: The Moments You Might Miss After Grooming",
+    "topic": "Recognizing the subtle, personal transformations grooming brings to dogs",
+    "scene": "An interior view of a mobile grooming van with warm light, a groomer preparing tools while a dog outside waits calmly, creating a gentle mood of anticipation and care.",
+    "postFormat": "mini_story",
+    "supportLines": [
+      "Tools gleam under soft mobile salon light",
+      "Dog senses change, shows calm relaxed signs",
+      "Grooming: a quiet moment of fresh transformation"
+    ],
+    "noveltyReview": {
+      "version": 2,
+      "verdict": "flagged",
+      "slotId": "2026-12-08",
+      "revision": 2,
+      "date": "2026-12-08",
+      "creativeHash": "8786b94a7fc7f11b337ebb5b1e268322e62cd561ef1e2c7425dc6d93e04a6503",
+      "historyHash": "d64ddf9710041df2faf2f853eb9279ae4a2960c1ada23c50df6a1c63bd83dfdf",
+      "reviewedAt": "2026-12-08T18:09:28.844Z",
+      "warning": "The originality check did not run: Daily originality review limit reached."
+    },
+    "date": "2026-12-08",
+    "slotId": "2026-12-08",
+    "isTest": false,
+    "pillar": "transformation",
+    "revision": 2,
+    "model": "gpt-4.1-mini",
+    "createdAt": "2026-12-08T18:09:28.844Z"
   }
 ]
