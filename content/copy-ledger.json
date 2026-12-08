@@ -781,5 +781,17 @@
       "resolvedReason": "User enabled text-generation permission on existing key",
       "resetOn": "2026-10-16"
     }
+  ],
+  "reviews": [
+    {
+      "date": "2026-12-07",
+      "pillar": "hiring",
+      "revision": 1,
+      "day": "2026-12-07",
+      "model": "gpt-4.1-mini",
+      "status": "requesting",
+      "creativeHash": "dac427fdd2672e65711f23092c9c19c59f40d0e9e11c2e77fa8d368133aae417",
+      "historyHash": "72633efff8b308a32392c09c0ef70c91b2be3078e9337c8077c4b5bf6de61651"
+    }
   ]
 }
