@@ -5,7 +5,7 @@ import {execFileSync} from 'node:child_process';
 import {ROOT,todayLocal,addDays} from './lib/util.mjs';
 import {writeFreshCopy,copyBlock,MODEL} from './lib/fresh-copy.mjs';
 import {combinedHistory,historyFor,creativeDigest,historyDigest,conceptHoldReason,receiptHoldReason,makeReceipt,slotId,revision} from './lib/concept-policy.mjs';
-import {reviewNovelty,reviewBlock,REVIEW_MODEL} from './lib/novelty-review.mjs';
+import {reviewNovelty,reviewBlock,REVIEW_MODEL,REVIEW_LIMITS} from './lib/novelty-review.mjs';
 const read=async(root,path,fallback)=>{try{return JSON.parse(await readFile(join(root,path),'utf8'));}catch(e){if(e.code==='ENOENT'&&fallback!==undefined)return fallback;throw e;}};
 const candidateFor=(post,draft)=>({...post,...draft,copyRevision:revision(post),graphicText:draft.headline});
 const rejectedFields=d=>({caption:d.caption,headline:d.headline??d.graphicText,topic:d.topic,postFormat:d.postFormat,supportLines:d.supportLines});
@@ -31,12 +31,13 @@ export async function generateCopy({root=ROOT,apiKey,today,checkpoint,writer=wri
  async function check(post,candidate,archive) {
    const local=conceptHoldReason(candidate,archive);
    if(local)throw rejected(local,candidate);
-   const blocked=reviewBlock(ledger.reviews,post.date,today,slotId(post));
+   const blocked=reviewBlock(ledger.reviews,post.date,today,slotId(post),testOnly&&post.ownerExtraReview===true);
    if(blocked)throw new Error(blocked);
    const hash=creativeDigest(candidate), h=historyDigest(candidate,archive);
    const previous=ledger.reviews.find(a=>a.day===today&&slotId(a)===slotId(post)&&a.creativeHash===hash&&a.historyHash===h);
    if(previous)throw new Error(previous.reason||'Already attempted this originality review today.');
    const attempt={date:post.date,slotId:slotId(post),pillar:post.pillar,revision:revision(post),day:today,model:REVIEW_MODEL,status:'requesting',creativeHash:hash,historyHash:h};
+   if(testOnly&&post.ownerExtraReview===true&&ledger.reviews.filter(a=>a.day===today).length>=REVIEW_LIMITS.perDay) attempt.ownerExtra=true;
    ledger.reviews.push(attempt);
    await persist(); // Charge the review budget durably BEFORE any external request.
    try {
@@ -79,7 +80,7 @@ export async function generateCopy({root=ROOT,apiKey,today,checkpoint,writer=wri
   }
   // At most two passes this run; permanent write and review caps still apply.
   for(let pass=0;pass<2;pass++){
-   const blocked=copyBlock(ledger.attempts,post.date,today,revision(post),slotId(post))||reviewBlock(ledger.reviews,post.date,today,slotId(post));
+   const blocked=copyBlock(ledger.attempts,post.date,today,revision(post),slotId(post))||reviewBlock(ledger.reviews,post.date,today,slotId(post),testOnly&&post.ownerExtraReview===true);
    if(blocked){reason=blocked;break;}
    const feedback=[...ledger.attempts,...ledger.reviews].filter(a=>slotId(a)===slotId(post)&&a.reason&&a.status!=='complete').map(a=>({reason:a.reason,draft:a.rejectedDraft}));
    const attempt={date:post.date,slotId:slotId(post),pillar:post.pillar,day:today,status:'requesting',model:MODEL,revision:revision(post)};

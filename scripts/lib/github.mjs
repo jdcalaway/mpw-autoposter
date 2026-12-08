@@ -44,13 +44,20 @@ export async function closeIssue(number) {
 }
 
 /** Returns "approved" | "skipped" | "pending" based on the approver's reaction. */
-export async function approvalDecision(number, approverLogin) {
+export async function approvalDecision(number, approverLogin, testToken = null) {
   const reactions = await gh(`/repos/${repo()}/issues/${number}/reactions`);
   const byApprover = reactions.filter(
     (r) => r.user && r.user.login.toLowerCase() === approverLogin.toLowerCase()
   );
   if (byApprover.some((r) => r.content === "+1")) return "approved";
   if (byApprover.some((r) => r.content === "-1")) return "skipped";
+  // Extra manual tests alone may also be explicitly approved by an owner-authored
+  // comment containing the exact preview digest. Ordinary approvals are unchanged.
+  if (testToken && /^[a-f0-9]{64}$/.test(testToken)) {
+    const comments = await gh(`/repos/${repo()}/issues/${number}/comments?per_page=100`);
+    if (comments.some(c=>c.user?.login?.toLowerCase()===approverLogin.toLowerCase() &&
+      c.body?.trim()==='Approve test post '+testToken)) return "approved";
+  }
   return "pending";
 }
 

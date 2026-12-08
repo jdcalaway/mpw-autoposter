@@ -77,7 +77,7 @@ export function historyFor(post, history) {
     return p.date < post.date || p.status === 'posted' ||
       (p.date === post.date && (slotId(p) !== slotId(post) || revision(p) < revision(post))) ||
       // An extra manual post must not copy an already-written upcoming slot.
-      (post.isTest && (p.status === 'pending_approval' || p.status === 'draft' ||
+      (post.isTest && (p.status === 'pending_approval' || p.status === 'draft' || p.status === 'rejected' ||
         (p.status === 'planned' && p.freshCopy)));
   })).filter(p => !(isJobAd(post) && isJobAd(p)));
 }
@@ -125,4 +125,13 @@ export function receiptHoldReason(post, history, receipt = post.noveltyReview) {
   if (receipt.creativeHash !== creativeDigest(post)) return 'Creative wording changed after originality review.';
   if (receipt.historyHash !== historyDigest(post, history)) return 'Originality review is stale; history changed.';
   return null;
+}
+
+// The owner's exact test approval command is bound to the reviewed caption,
+// hashtags, media files and receipt. It cannot be carried over to another draft.
+export function testApprovalToken(post) {
+  if (!post.isTest) return null;
+  return sha({slot:slotId(post),revision:revision(post),creative:creativeDigest(post),
+    caption:post.caption,hashtags:post.hashtags,imageUrl:post.imageUrl,videoUrl:post.videoUrl,
+    mediaHashes:[...(post.mediaHashes||[])].sort(),receipt:post.noveltyReview});
 }

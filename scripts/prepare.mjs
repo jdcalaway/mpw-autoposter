@@ -1,5 +1,5 @@
 import { contentHoldReason, fingerprint } from "./lib/content-policy.mjs";
-import { receiptHoldReason } from "./lib/concept-policy.mjs";
+import { receiptHoldReason, testApprovalToken } from "./lib/concept-policy.mjs";
 import { loadNoveltyHistory } from "./lib/novelty-history.mjs";
 // Runs daily (morning PT), in two phases so the approval issue never references
 // an image that isn't public yet:
@@ -89,6 +89,7 @@ async function openIssues(cfg, cal, history) {
       "---",
       "👍 **React with a thumbs-up on this issue to approve** — it posts to Facebook **and** Instagram at the scheduled time.",
       "👎 React with thumbs-down to skip it.",
+      post.isTest ? "Alternatively the owner may explicitly approve this exact test preview by commenting: `Approve test post " + testApprovalToken(post) + "`." : "",
       "_No reaction by post time = it holds and won't publish._",
     ].join("\n");
 

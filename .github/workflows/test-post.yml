@@ -1,6 +1,9 @@
 name: Prepare test post
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['content/manual-test-request.json']
 permissions:
   contents: write
   issues: write
@@ -25,7 +28,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          node scripts/prepare-test.mjs --create
+          if [ "$GITHUB_EVENT_NAME" = push ]; then
+            node scripts/prepare-test.mjs --create --owner-request
+          else
+            node scripts/prepare-test.mjs --create
+          fi
           git add content/calendar.json
           git diff --cached --quiet || git commit -m "Reserve manual test post [skip ci]"
           git push origin HEAD:main

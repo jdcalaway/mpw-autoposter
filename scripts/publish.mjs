@@ -1,5 +1,5 @@
 import { contentHoldReason, fingerprint } from "./lib/content-policy.mjs";
-import { receiptHoldReason } from "./lib/concept-policy.mjs";
+import { receiptHoldReason, testApprovalToken } from "./lib/concept-policy.mjs";
 import { loadNoveltyHistory } from "./lib/novelty-history.mjs";
 // Runs hourly. For every post that is due (scheduled time has passed) and still
 // awaiting a decision, it reads the approval issue and acts:
@@ -26,12 +26,17 @@ async function main() {
     throw new Error('Set "approverLogin" in config.json to your GitHub username first.');
   }
 
+  const targetIssue = process.argv.includes("--test-issue")
+    ? Number(process.argv[process.argv.indexOf("--test-issue")+1]) : null;
+  if (targetIssue !== null && (!Number.isSafeInteger(targetIssue) || targetIssue < 1))
+    throw new Error("Invalid test issue.");
   let changed = false;
   for (const post of cal.posts) {
+    if (targetIssue !== null && (!post.isTest || post.issueNumber !== targetIssue)) continue;
     if (post.status !== "pending_approval") continue;
     if (now < post.datetimeLocal) continue; // not due yet
 
-    const decision = await approvalDecision(post.issueNumber, cfg.approverLogin);
+    const decision = await approvalDecision(post.issueNumber, cfg.approverLogin, testApprovalToken(post));
 
     if (decision === "pending") {
       if (hoursBetween(post.datetimeLocal, now) > (cfg.approvalGraceHours || 12)) {

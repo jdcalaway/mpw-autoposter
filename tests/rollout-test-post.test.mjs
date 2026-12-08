@@ -5,7 +5,7 @@ import {join} from 'node:path';
 import {tmpdir} from 'node:os';
 import {execFileSync} from 'node:child_process';
 import {ROOT} from '../scripts/lib/util.mjs';
-import {isJobAd,historyFor,combinedHistory,historyId,makeReceipt,receiptHoldReason,knownHook,slotId,creativeDigest} from '../scripts/lib/concept-policy.mjs';
+import {isJobAd,historyFor,combinedHistory,historyId,makeReceipt,receiptHoldReason,knownHook,slotId,creativeDigest,testApprovalToken} from '../scripts/lib/concept-policy.mjs';
 import {contentHoldReason} from '../scripts/lib/content-policy.mjs';
 import {copyBlock,writeFreshCopy} from '../scripts/lib/fresh-copy.mjs';
 import {reviewBlock,reviewNovelty} from '../scripts/lib/novelty-review.mjs';
@@ -131,3 +131,23 @@ test('shared daily and monthly budgets prevent paid manual test, with per-slot a
  assert.equal((await read(root,'calendar')).posts.length,1);
  assert.match(copyBlock(full,date,date,1,id),/Daily/);
 }));
+
+test('one specifically authorized test review beyond daily cap, not a general budget increase',()=>{
+ const full=Array.from({length:4},(_,i)=>({date:'2026-12-0'+(i+1),day:date,status:'complete'}));
+ const id='test-'+date;
+ assert.equal(reviewBlock(full,date,date,id,true),null);
+ assert.match(reviewBlock(full,date,date,id),/Daily/);
+ assert.match(reviewBlock(full,date,date,date,true),/Daily/);
+ assert.match(reviewBlock(full,date,'2026-12-08','test-2026-12-08',false) || 'not blocked',/not blocked/);
+ assert.match(reviewBlock([...full,{date,day:date,slotId:id,ownerExtra:true,status:'requesting'}],date,date,id,true),/Daily/);
+ const monthly=Array.from({length:100},(_,i)=>({date:'other'+i,day:'2026-12-01'}));
+ assert.match(reviewBlock(monthly,date,date,id,true),/Monthly/);
+});
+test('manual approval command binds the exact reviewed test creative and media',()=>{
+ const post={...makeTestSlot(now),caption:draft.caption,graphicText:draft.headline,noveltyReview:makeReceipt({...makeTestSlot(now),...draft,graphicText:draft.headline},[]),mediaHashes:['xyz'],imageUrl:'https://example.test/image'};
+ const token=testApprovalToken(post);
+ assert.match(token,/^[a-f0-9]{64}$/);
+ assert.notEqual(testApprovalToken({...post,caption:post.caption+' Different.'}),token);
+ assert.notEqual(testApprovalToken({...post,imageUrl:'https://example.test/other'}),token);
+ assert.equal(testApprovalToken({...post,isTest:false}),null);
+});

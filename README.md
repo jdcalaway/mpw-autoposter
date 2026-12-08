@@ -203,3 +203,11 @@ Policy version 2 binds receipts to a specific slot and revision. Same-day manual
 regular posts check one another; adding creative history may require re-review of a
 saved pending approval without changing its wording. The manual test respects the same
 four daily and 100 monthly calls per writing/review budget, with three attempts per slot.
+
+An explicitly owner-requested one-off test can reserve one additional originality
+review on the exact local date when the daily review allowance is exhausted. The
+request is recorded in content/manual-test-request.json, the reservation in the
+ledger, and it expires on that date. Monthly and per-slot review limits and all
+writing limits remain unchanged. The regular preparation workflow cannot use it.
+An owner-authored approval comment with the exact test preview digest can trigger
+publishing that test only; ordinary posts still require the existing reaction.

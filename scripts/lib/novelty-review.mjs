@@ -2,8 +2,13 @@ import { creativeFields, historyFor, historyId, slotId } from './concept-policy.
 
 export const REVIEW_MODEL = 'gpt-4.1-mini';
 export const REVIEW_LIMITS = { perDay: 4, perMonth: 100, perDate: 3, maxOutputTokens: 350 };
-export function reviewBlock(reviews, date, today, slot = date) {
-  if (reviews.filter(a => a.day === today).length >= REVIEW_LIMITS.perDay) return 'Daily originality review limit reached.';
+// A specifically owner-requested one-off test may reserve ONE extra review.
+// Normal runs, monthly and per-slot caps are never raised.
+export function reviewBlock(reviews, date, today, slot = date, ownerExtra = false) {
+  const used = reviews.filter(a => a.day === today);
+  const permitted = ownerExtra === true && date === today && slot === 'test-' + today &&
+    !used.some(a => a.ownerExtra === true);
+  if (used.length >= REVIEW_LIMITS.perDay + (permitted ? 1 : 0)) return 'Daily originality review limit reached.';
   if (reviews.filter(a => a.day.slice(0,7) === today.slice(0,7)).length >= REVIEW_LIMITS.perMonth) return 'Monthly originality review limit reached.';
   if (reviews.filter(a => slotId(a) === slot).length >= REVIEW_LIMITS.perDate) return 'Originality reviews exhausted for this post.';
   return null;

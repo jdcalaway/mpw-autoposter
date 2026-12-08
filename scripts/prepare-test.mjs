@@ -19,9 +19,16 @@ export function makeTestSlot(now) {
     hashtags:'#MobilePetWorks #MobileDogGrooming #DogGrooming #BeforeAndAfter #GroomingTransformation #TriCities #TriCitiesDogs',
     prefersPhoto:true,freshCopy:false,awaitingCopy:true,image:null,imageUrl:null,issueNumber:null,status:'planned'};
 }
-export async function createTestSlot({root=ROOT,now}={}) {
+export async function createTestSlot({root=ROOT,now,ownerRequest=false}={}) {
   const cfg=await config(root);now ||= nowLocalString(cfg.timezone);
   const slot=makeTestSlot(now);
+  if(ownerRequest){
+    const req=await read(root,'manual-test-request');
+    if(req.date!==slot.date||req.slotId!==slot.id||req.ownerLogin!==cfg.approverLogin||req.extraReview!==true)
+      throw Error('Manual test request is missing, expired or not for the configured owner.');
+    slot.ownerExtraReview=true;
+    slot.creativeBrief=String(req.creativeBrief||'').slice(0,900);
+  }
   const cal=await read(root,'calendar');
   const existing=cal.posts.find(p=>p.id===slot.id);
   if(existing){
@@ -30,7 +37,7 @@ export async function createTestSlot({root=ROOT,now}={}) {
   }
   const ledger=await read(root,'copy-ledger',{attempts:[],reviews:[]});
   const blocked=copyBlock(ledger.attempts,slot.date,slot.date,1,slot.id)||
-    reviewBlock(ledger.reviews||[],slot.date,slot.date,slot.id);
+    reviewBlock(ledger.reviews||[],slot.date,slot.date,slot.id,slot.ownerExtraReview===true);
   if(blocked)throw Error(blocked+' No test slot created; existing budgets apply.');
   cal.posts.push(slot);
   await save(root,cal);
@@ -75,5 +82,5 @@ if(import.meta.url===pathToFileURL(process.argv[1]||'').href){
   const action=actions[process.argv[2]];
   if(!action)throw Error('Use --create, --apply or --verify.');
   if(process.env.GITHUB_ACTIONS!=='true'||process.env.GITHUB_REPOSITORY!=='jdcalaway/mpw-autoposter'||process.env.GITHUB_REF!=='refs/heads/main')throw Error('Run the owner-triggered test workflow on main.');
-  action().then(post=>console.log(post.id+': '+post.status+(post.issueNumber?' (approval #'+post.issueNumber+')':'')+'. Owner approval required.')).catch(e=>{console.error(e.message);process.exitCode=1;});
+  action({ownerRequest:process.argv.includes('--owner-request')}).then(post=>console.log(post.id+': '+post.status+(post.issueNumber?' (approval #'+post.issueNumber+')':'')+'. Owner approval required.')).catch(e=>{console.error(e.message);process.exitCode=1;});
 }
