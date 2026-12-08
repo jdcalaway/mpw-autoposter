@@ -3417,18 +3417,51 @@
       "datetimeLocal": "2026-12-07T17:52:55",
       "pillar": "transformation",
       "pillarLabel": "Transformation",
-      "caption": "",
-      "graphicText": "",
+      "caption": "The phrase \"puppy cut\" can mean different things depending on the dog's coat and the groomer's style—it’s not just one set length or shape. Have you noticed how the same haircut name might look uniquely different on your dog or your friends'? What’s your take on personalized grooming? Share your dog's go-to trim style and what makes it special! Ready for a custom groom? Visit mobilepetworks.com or call (509) 591-5913 to chat.\n\nGroomed by Sadie ✂️",
+      "graphicText": "How Do You Picture a \"Puppy Cut\" on Your Dog?",
       "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #BeforeAndAfter #GroomingTransformation #TriCities #TriCitiesDogs",
       "prefersPhoto": true,
-      "freshCopy": false,
-      "awaitingCopy": true,
-      "image": null,
-      "imageUrl": null,
+      "freshCopy": true,
+      "awaitingCopy": false,
+      "image": "images/generated/test-2026-12-07-transformation.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/generated/test-2026-12-07-transformation.jpg",
       "issueNumber": null,
       "status": "planned",
       "ownerExtraReview": true,
-      "creativeBrief": "Find a fresh transformation premise around the vocabulary of a dog haircut: the same phrase such as 'a little off' can describe very different lengths, or a nickname like 'puppy cut' is not a single measurement. Explore how a haircut's shape and length choices make the transformation individual, using a short specific observation, not a how-to list, client story or claim about the media. This angle has no matching phrase in the recorded archive. If you find an actual conceptual match, invent a different concrete premise instead. Do not repeat confidence, comfort, post-groom reactions, a day in the life, or mobile convenience as the hook."
+      "creativeBrief": "Find a fresh transformation premise around the vocabulary of a dog haircut: the same phrase such as 'a little off' can describe very different lengths, or a nickname like 'puppy cut' is not a single measurement. Explore how a haircut's shape and length choices make the transformation individual, using a short specific observation, not a how-to list, client story or claim about the media. This angle has no matching phrase in the recorded archive. If you find an actual conceptual match, invent a different concrete premise instead. Do not repeat confidence, comfort, post-groom reactions, a day in the life, or mobile convenience as the hook.",
+      "topic": "Grooming term “puppy cut” varies by coat and style",
+      "freshScene": "Real-media transformation; no generated illustration requested.",
+      "postFormat": "question",
+      "supportLines": [
+        "Short and fluffy or trimmed close?",
+        "Classic puppy cut or unique style?",
+        "What’s your dog’s signature trim?"
+      ],
+      "noveltyReview": {
+        "version": 2,
+        "verdict": "original",
+        "slotId": "test-2026-12-07",
+        "revision": 1,
+        "date": "2026-12-07",
+        "creativeHash": "89e3cde623dafa2b6877801a8309ca7de2fe966345ef2a19c301ab6f19c6c01f",
+        "historyHash": "789d5d38bc9bcca59f97483423f794a90541c65287f65d042fcd28f25658c263",
+        "reviewedAt": "2026-12-08T01:58:58.890Z",
+        "method": "corrected-ai-review",
+        "correction": {
+          "rule": "haircut-terminology-vs-post-groom-behavior-v1",
+          "originalVerdict": "duplicate",
+          "matchedId": "2026-11-10|transformation|1||65d2df22d50533389bbd1d3fbe35eaf64c52231554f9ed29531d31358455265f",
+          "originalReason": "Concept already used: The candidate caption and headline focus on the varied meanings and personalized styles of a \"puppy cut\" in dog grooming, inviting owners to share their dog's unique trim style. This specific premise of exploring the individuality and variability in grooming styles under the same name is substantially similar to the historical creative about dogs' unique post-groom moves and personalized grooming experiences, particularly the post discussing dogs' unique post-groom moves and the perspective on tailored grooming experiences. Although the wording differs, the core hook and intended takeaway are essentially the same."
+        }
+      },
+      "mediaHashes": [
+        "6b1299a52aa9cdbae18819e6589383ff1da09a435c9e38b37b69be1df80e05ee",
+        "634b693a202981c2ea18244471377b043c8de07f69734c982284bdc4eb93abcd"
+      ],
+      "mediaSource": "images/photos/transformation/nilla-2026-08-27.jpg",
+      "groomer": "Sadie",
+      "imageSource": "photo",
+      "contentHold": null
     },
     {
       "copyRevision": 1,
@@ -3486,7 +3519,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -3509,7 +3543,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -3529,7 +3564,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -3552,7 +3588,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -3572,7 +3609,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -3595,7 +3633,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -3618,7 +3657,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -3638,7 +3678,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -3661,7 +3702,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -3681,7 +3723,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -3704,7 +3747,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -3724,7 +3768,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -3747,7 +3792,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -3770,7 +3816,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -3790,7 +3837,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -3813,7 +3861,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -3833,7 +3882,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -3856,7 +3906,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -3876,7 +3927,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -3899,7 +3951,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -3922,7 +3975,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -3942,7 +3996,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -3965,7 +4020,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -3985,7 +4041,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4008,7 +4065,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4028,7 +4086,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4051,7 +4110,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4074,7 +4134,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4094,7 +4155,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     }
   ]
 }
