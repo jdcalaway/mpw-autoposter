@@ -39,7 +39,15 @@ jobs:
       - name: Generate and independently review fresh test copy
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-        run: node scripts/generate-copy.mjs --test-only
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = push ] && node -e 'process.exit(require("./content/manual-test-request.json").recovery ? 0 : 1)'; then
+            node scripts/prepare-test.mjs --recover
+            git add content/copy-ledger.json content/fresh-copy.json
+            git diff --cached --quiet || git commit -m "Recover concretely distinct reviewed test draft [skip ci]"
+            git push origin HEAD:main
+          else
+            node scripts/generate-copy.mjs --test-only
+          fi
       - name: Apply reviewed copy and resolve unused media
         run: |
           node scripts/prepare-test.mjs --apply

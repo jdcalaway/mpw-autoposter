@@ -45,10 +45,11 @@ export async function generateCopy({root=ROOT,apiKey,today,checkpoint,writer=wri
      attempt.verdict=result.verdict;
      attempt.matchedId=result.matchedId||'';
      attempt.reason=result.reason;
+     if(result.correction)attempt.correction=result.correction;
      if(result.verdict==='duplicate')throw rejected('Concept already used: '+result.reason,candidate);
      if(result.verdict!=='original')throw new Error('Originality review uncertain: '+(result.reason||'No clear verdict.'));
      attempt.status='complete';
-     return makeReceipt(candidate,archive);
+     return {...makeReceipt(candidate,archive),method:result.correction?'corrected-ai-review':'ai-review',...(result.correction?{correction:result.correction}:{})};
    } catch(e) {
      attempt.status=e.code==='CONTENT_REJECTED'?'rejected':'held';
      attempt.reason=e.message;
