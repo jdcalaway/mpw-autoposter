@@ -3499,12 +3499,17 @@
       "image": "images/generated/2026-12-07-hiring.jpg",
       "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/generated/2026-12-07-hiring.jpg",
       "issueNumber": 109,
-      "status": "pending_approval",
+      "status": "posted",
       "mediaHashes": [
         "8dae4e67f7873722c2248a32e437a148ad12b9abde49e7b36828b348ba85232a"
       ],
       "imageSource": "graphic",
-      "contentHold": null
+      "contentHold": null,
+      "postedAt": "2026-12-08T14:35:14",
+      "results": {
+        "facebook": "1585957798283717_1838983928230257",
+        "instagram": "18127168828940319"
+      }
     },
     {
       "copyRevision": 2,
@@ -3543,7 +3548,7 @@
       "image": "images/generated/2026-12-08-transformation.jpg",
       "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/generated/2026-12-08-transformation.jpg",
       "issueNumber": 116,
-      "status": "pending_approval",
+      "status": "posted",
       "mediaHashes": [
         "8a47dc6cee0e85086dd37526c70a882cc12cb2fe1c25191dc3c9024228afa805",
         "fbac10a5da0758c9b7fdb822318f024131f2703b6e5fff0af0bba3802d5d91d1"
@@ -3551,7 +3556,12 @@
       "mediaSource": "images/photos/transformation/meemee-2026-08-27.jpg",
       "groomer": "Kris",
       "imageSource": "photo",
-      "contentHold": null
+      "contentHold": null,
+      "postedAt": "2026-12-08T14:35:14",
+      "results": {
+        "facebook": "1585957798283717_1838984181563565",
+        "instagram": "18118638857128441"
+      }
     },
     {
       "copyRevision": 1,
