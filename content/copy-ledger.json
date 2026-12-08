@@ -789,9 +789,23 @@
       "revision": 1,
       "day": "2026-12-07",
       "model": "gpt-4.1-mini",
-      "status": "requesting",
+      "status": "rejected",
       "creativeHash": "dac427fdd2672e65711f23092c9c19c59f40d0e9e11c2e77fa8d368133aae417",
-      "historyHash": "72633efff8b308a32392c09c0ef70c91b2be3078e9337c8077c4b5bf6de61651"
+      "historyHash": "72633efff8b308a32392c09c0ef70c91b2be3078e9337c8077c4b5bf6de61651",
+      "verdict": "duplicate",
+      "matchedId": "2026-09-12|hiring|1||a80cb4929b45dd88535f35a3425dbc3f6eaa672903bf609075ee0d16f4efe28d",
+      "reason": "Concept already used: The candidate is a job ad for a mobile dog groomer position in the Tri-Cities, WA, specifying commission, schedule, and basic requirements. The historical content from 2026-09-12 also advertises hiring groomers in the Tri-Cities for Mobile Pet Works, inviting contact to discuss the role. Both share the central hook of hiring groomers for mobile grooming in this region, making this a substantial duplication in premise and call to action.",
+      "rejectedDraft": {
+        "caption": "Mobile Pet Works is hiring a Mobile Dog Groomer in the Tri-Cities, WA! This full-time role offers 40% commission plus tips, working Monday to Saturday. You will perform full grooms and baths, one dog at a time, inside a fully equipped grooming van at clients’ homes. Requirements include 2+ years professional grooming experience, comfort with various breeds and coat types, and a valid Washington driver's license. Our dispatcher handles booking. Ready to take your grooming skills on the road? Apply online: https://docs.google.com/forms/d/e/1FAIpQLScMPLC9fDGcR0McxfOrfhEoPH3rwr82XPtQJoIue56WkpUZMA/viewform Apply with the short online form.",
+        "headline": "Join Our Team as a Mobile Dog Groomer in Tri-Cities",
+        "topic": "Hiring groomers: Mobile Dog Groomer role in Tri-Cities, WA",
+        "postFormat": "job_ad",
+        "supportLines": [
+          "40% commission plus tips",
+          "Full-time, Monday to Saturday",
+          "Apply online via short form"
+        ]
+      }
     }
   ]
 }
