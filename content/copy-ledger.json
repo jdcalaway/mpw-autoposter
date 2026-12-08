@@ -1031,9 +1031,23 @@
       "revision": 2,
       "day": "2026-12-08",
       "model": "gpt-4.1-mini",
-      "status": "requesting",
+      "status": "rejected",
       "creativeHash": "dd01e273e9791ea974d14db14ba68dd7f247b318ebcf87ed157861ba91522a3c",
-      "historyHash": "011a965bd74d1cc2a86b7832b30b1fe107a16f3b39564e8efbad41da2ba426c1"
+      "historyHash": "011a965bd74d1cc2a86b7832b30b1fe107a16f3b39564e8efbad41da2ba426c1",
+      "verdict": "duplicate",
+      "matchedId": "2026-11-10|transformation|1||65d2df22d50533389bbd1d3fbe35eaf64c52231554f9ed29531d31358455265f",
+      "reason": "Concept already used: Both posts center on the specific idea of dogs showing unique, personal behaviors and 'signature moves' after grooming at home, celebrating these individual expressions as part of the mobile grooming experience. The candidate's caption and headline ask 'How does your dog unwind?' and describe dogs curling up or stretching after grooming, while the matched historical post asks 'What’s Your Dog’s Signature Post-Groom Move?' and invites sharing of unique post-groom behaviors. This is the same central hook and intended takeaway.",
+      "rejectedDraft": {
+        "caption": "After a trim or bath, some dogs seem to settle instantly, curling up in their favorite spot as if to say, \"I'm all set.\" Others take a moment, stretching and shaking off to say, \"Who's ready for a new adventure?\" Each groom wraps a little story of comfort or excitement. At Mobile Pet Works, we cherish these personal moments. Curious about your dog's post-groom vibe? Book a visit at mobilepetworks.com or call (509) 591-5913 to discover your pup's unique glow.",
+        "headline": "Calm Comfort or Playful Bounce: How Does Your Dog Unwind?",
+        "topic": "The small, personal moments dogs show after grooming",
+        "postFormat": "mini_story",
+        "supportLines": [
+          "Some pups curl up to rest right away",
+          "Others bounce off for fun and play",
+          "How does your dog unwind after grooming?"
+        ]
+      }
     }
   ],
   "adjudications": [
