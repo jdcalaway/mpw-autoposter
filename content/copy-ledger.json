@@ -1125,9 +1125,10 @@
       "revision": 1,
       "day": "2026-12-08",
       "model": "gpt-4.1-mini",
-      "status": "requesting",
+      "status": "held",
       "creativeHash": "ee284bac6e424639c789d2d2a508ddc4512db75aea341122fe8e047f0af76fea",
-      "historyHash": "d64ddf9710041df2faf2f853eb9279ae4a2960c1ada23c50df6a1c63bd83dfdf"
+      "historyHash": "d64ddf9710041df2faf2f853eb9279ae4a2960c1ada23c50df6a1c63bd83dfdf",
+      "reason": "Invalid originality review decision."
     }
   ],
   "adjudications": [
