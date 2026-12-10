@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T01:11:18.212Z",
+  "generatedAt": "2026-12-10T02:04:50.110Z",
   "timezone": "America/Los_Angeles",
   "posts": [
     {
@@ -3571,20 +3571,46 @@
       "datetimeLocal": "2026-12-09T10:00:00",
       "pillar": "booking",
       "pillarLabel": "Booking CTA",
-      "caption": "",
+      "caption": "Grooming isn’t just about the cut—it’s about where the magic happens. When your dog feels at ease, their true personality shines through, whether that’s a proud tail wag or a slow, happy stretch. Mobile Pet Works brings that special moment to your doorstep, no travel stress, just calm care where your dog belongs. Curious how we make grooming at home a personal experience? Reach out at (509) 591-5913 or mobilepetworks.com and find your dog’s next fresh moment.",
       "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #BookNow #MobileDogGrooming #DogGroomer #TriCities #TriCitiesDogs",
       "imageIdea": "The van in a driveway, or a clean graphic with \"Book Now\" + your website.",
       "prefersPhoto": false,
-      "graphicText": "",
-      "freshCopy": false,
-      "awaitingCopy": true,
-      "awaitingCreative": true,
+      "graphicText": "Fresh Cuts, Familiar Corners: Grooming Where Dogs Feel Their Best",
+      "freshCopy": true,
+      "awaitingCopy": false,
+      "topic": "How dogs’ personalities come alive in their favorite grooming spots",
+      "noveltyReview": {
+        "version": 2,
+        "verdict": "flagged",
+        "slotId": "2026-12-09",
+        "revision": 1,
+        "date": "2026-12-09",
+        "creativeHash": "2c4d0aa24152f7cfe348605c91fced41840b8647f93dbd6a1b63011588ed3a65",
+        "historyHash": "bd718d13c8cc38a59a308fc8911054d7e26d1d7c5e5994059a2a12f1f1ffc47e",
+        "reviewedAt": "2026-12-10T02:04:19.692Z",
+        "warning": "A similar idea ran on 2026-11-04: post-groom-behavior."
+      },
+      "freshScene": "An illustration of a cozy front porch with a relaxed dog enjoying a grooming session, soft natural light falling through trees, a mobile grooming van parked quietly nearby, conveying calm and familiarity.",
+      "awaitingCreative": false,
       "creativeAsset": null,
-      "illustration": true,
-      "image": null,
-      "imageUrl": null,
+      "illustration": false,
+      "postFormat": "punchline",
+      "supportLines": [
+        "Grooming at home brings out true dog personality",
+        "No travel stress means calmer, happier pups",
+        "Mobile Pet Works fits grooming to your dog’s space"
+      ],
+      "conceptId": null,
+      "forceGraphic": true,
+      "image": "images/generated/2026-12-09-booking.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/generated/2026-12-09-booking.jpg",
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": [
+        "f74d8fe9ed1bc2a20aa4b12dc9b047624431ab7b57f9ae80d5276c03a4c08aef"
+      ],
+      "imageSource": "graphic",
+      "contentHold": null
     },
     {
       "copyRevision": 1,
@@ -3594,17 +3620,47 @@
       "datetimeLocal": "2026-12-10T12:00:00",
       "pillar": "transformation",
       "pillarLabel": "Transformation",
-      "caption": "",
+      "caption": "Professional grooming isn’t just about aesthetics—it’s a bit like hitting a refresh button for your dog’s coat. The difference lies in managing the natural oils and texture of their fur: a skilled groomer knows when to adjust the bath, trim, or finish to suit your dog’s unique coat type. This careful attention helps keep the coat balanced and healthy, rather than just looking clean. If you’re curious about how thoughtful grooming transforms more than just appearances, let’s chat. Book your dog’s next appointment at mobilepetworks.com or call (509) 591-5913.\n\nGroomed by Sidney ✂️",
       "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #BeforeAndAfter #GroomingTransformation #TriCities #TriCitiesDogs",
       "imageIdea": "A before/after side-by-side. TIP: photograph every dog before and after — this is your best-performing content.",
       "prefersPhoto": true,
-      "graphicText": "",
-      "freshCopy": false,
-      "awaitingCopy": true,
-      "image": null,
-      "imageUrl": null,
+      "graphicText": "More Than Clean: How Groomers Tailor Care to Your Dog’s Coat",
+      "freshCopy": true,
+      "awaitingCopy": false,
+      "topic": "How professional grooming adjusts to different dog coat types",
+      "noveltyReview": {
+        "version": 2,
+        "verdict": "original",
+        "slotId": "2026-12-10",
+        "revision": 1,
+        "date": "2026-12-10",
+        "creativeHash": "7b63b1d9484ee6a056b0843ba855a08695eee525afdeca04b3071e5de45bb23f",
+        "historyHash": "518b9af12f952bbe0e2209429a8f7bbe7ffc88339eb84711524c05d254648b31",
+        "reviewedAt": "2026-12-10T02:04:47.215Z",
+        "method": "ai-review"
+      },
+      "freshScene": "An illustration of a dog with three distinct coat types (wavy, curly, straight) showing grooming tools and icons representing tailored care steps like specific shampoos, trimming scissor lengths, and brushing techniques.",
+      "postFormat": "checklist",
+      "supportLines": [
+        "Baths adjusted to coat texture",
+        "Trims tailored to fur type and length",
+        "Finishing touches enhance coat health"
+      ],
+      "image": "images/reels/vino-2026-08-28.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/reels/vino-2026-08-28.jpg",
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": [
+        "34338160ee98303b88010e0c637940eebd58a4ace31f4418a244475b5c8c3ab2",
+        "8ef833312e90255dc1e7b6ca614a181bcc008fee6593b1a98927059d0cd6354e"
+      ],
+      "mediaSource": "images/reels/vino-2026-08-28.mp4",
+      "groomer": "Sidney",
+      "videoRelPath": "images/reels/vino-2026-08-28.mp4",
+      "imageSource": "reel",
+      "mediaType": "reel",
+      "videoUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/reels/vino-2026-08-28.mp4",
+      "contentHold": null
     },
     {
       "copyRevision": 1,
@@ -3627,7 +3683,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -3647,7 +3704,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -3670,7 +3728,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -3693,7 +3752,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -3713,7 +3773,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -3736,7 +3797,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -3756,7 +3818,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -3779,7 +3842,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -3799,7 +3863,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -3822,7 +3887,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -3845,7 +3911,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -3865,7 +3932,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -3888,7 +3956,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -3908,7 +3977,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -3931,7 +4001,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -3951,7 +4022,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -3974,7 +4046,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -3997,7 +4070,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4017,7 +4091,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4040,7 +4115,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4060,7 +4136,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4083,7 +4160,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4103,7 +4181,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4126,7 +4205,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4149,7 +4229,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4169,7 +4250,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4192,7 +4274,29 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
+    },
+    {
+      "copyRevision": 1,
+      "id": "2027-01-07",
+      "date": "2027-01-07",
+      "time": "12:00",
+      "datetimeLocal": "2027-01-07T12:00:00",
+      "pillar": "transformation",
+      "pillarLabel": "Transformation",
+      "caption": "",
+      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #BeforeAndAfter #GroomingTransformation #TriCities #TriCitiesDogs",
+      "imageIdea": "A before/after side-by-side. TIP: photograph every dog before and after — this is your best-performing content.",
+      "prefersPhoto": true,
+      "graphicText": "",
+      "freshCopy": false,
+      "awaitingCopy": true,
+      "image": null,
+      "imageUrl": null,
+      "issueNumber": null,
+      "status": "planned",
+      "mediaHashes": []
     }
   ]
 }
