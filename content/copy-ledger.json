@@ -906,9 +906,22 @@
       "slotId": "2026-12-09",
       "pillar": "booking",
       "day": "2026-12-09",
-      "status": "requesting",
+      "status": "rejected",
       "model": "gpt-4.1-mini",
-      "revision": 1
+      "revision": 1,
+      "httpStatus": null,
+      "reason": "Graphic wording already used on 2026-11-27.",
+      "rejectedDraft": {
+        "caption": "Your dog's next grooming appointment shouldn't feel like a pitstop—they deserve a small moment of calm in their day. Mobile Pet Works arrives ready to create that space, no car trips, no waiting rooms, just honest care in your own driveway. Curious how a simple switch to mobile grooming fits your schedule? Call (509) 591-5913 or visit mobilepetworks.com to inquire about appointments today.",
+        "headline": "Skip the Wait, Groom at Home with Mobile Pet Works",
+        "topic": "Convenience of at-home mobile pet grooming in Tri-Cities",
+        "postFormat": "punchline",
+        "supportLines": [
+          "No car rides or waiting rooms for your dog",
+          "Grooming happens in your driveway or yard",
+          "Professional care comes directly to you"
+        ]
+      }
     }
   ],
   "resolvedAuthAttempts": [
