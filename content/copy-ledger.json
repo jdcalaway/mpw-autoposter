@@ -1235,9 +1235,12 @@
       "revision": 1,
       "day": "2026-12-09",
       "model": "gpt-4.1-mini",
-      "status": "requesting",
+      "status": "complete",
       "creativeHash": "7b63b1d9484ee6a056b0843ba855a08695eee525afdeca04b3071e5de45bb23f",
-      "historyHash": "518b9af12f952bbe0e2209429a8f7bbe7ffc88339eb84711524c05d254648b31"
+      "historyHash": "518b9af12f952bbe0e2209429a8f7bbe7ffc88339eb84711524c05d254648b31",
+      "verdict": "original",
+      "matchedId": "",
+      "reason": "The candidate post from pillar 'transformation' discusses how professional grooming tailors care to a dog's unique coat type by managing natural oils and texture, aiming for a balanced and healthy coat rather than just cleanliness. This specific angle about tailored grooming adjustments for coat texture and oils is not present in any historical post. Previous 'transformation' posts focus on general before/after grooming transformations, dogs' post-groom behaviors, grooming styles preferences (quick vs. spa), celebration of dogs' personalities after grooming, or subtle emotional and physical changes, but none detail the technical approach of adjusting baths, trims, or finishes based on coat type and natural oils. Therefore, this candidate post presents a genuinely different specific premise and takeaway."
     }
   ],
   "adjudications": [
