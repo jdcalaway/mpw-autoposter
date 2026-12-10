@@ -1227,6 +1227,17 @@
           "One-on-one care in familiar space"
         ]
       }
+    },
+    {
+      "date": "2026-12-10",
+      "slotId": "2026-12-10",
+      "pillar": "transformation",
+      "revision": 1,
+      "day": "2026-12-09",
+      "model": "gpt-4.1-mini",
+      "status": "requesting",
+      "creativeHash": "7b63b1d9484ee6a056b0843ba855a08695eee525afdeca04b3071e5de45bb23f",
+      "historyHash": "518b9af12f952bbe0e2209429a8f7bbe7ffc88339eb84711524c05d254648b31"
     }
   ],
   "adjudications": [
