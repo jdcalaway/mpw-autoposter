@@ -971,5 +971,35 @@
     "revision": 1,
     "model": "gpt-4.1-mini",
     "createdAt": "2026-12-10T02:04:19.692Z"
+  },
+  {
+    "caption": "Professional grooming isn’t just about aesthetics—it’s a bit like hitting a refresh button for your dog’s coat. The difference lies in managing the natural oils and texture of their fur: a skilled groomer knows when to adjust the bath, trim, or finish to suit your dog’s unique coat type. This careful attention helps keep the coat balanced and healthy, rather than just looking clean. If you’re curious about how thoughtful grooming transforms more than just appearances, let’s chat. Book your dog’s next appointment at mobilepetworks.com or call (509) 591-5913.",
+    "headline": "More Than Clean: How Groomers Tailor Care to Your Dog’s Coat",
+    "topic": "How professional grooming adjusts to different dog coat types",
+    "scene": "An illustration of a dog with three distinct coat types (wavy, curly, straight) showing grooming tools and icons representing tailored care steps like specific shampoos, trimming scissor lengths, and brushing techniques.",
+    "postFormat": "checklist",
+    "supportLines": [
+      "Baths adjusted to coat texture",
+      "Trims tailored to fur type and length",
+      "Finishing touches enhance coat health"
+    ],
+    "noveltyReview": {
+      "version": 2,
+      "verdict": "original",
+      "slotId": "2026-12-10",
+      "revision": 1,
+      "date": "2026-12-10",
+      "creativeHash": "7b63b1d9484ee6a056b0843ba855a08695eee525afdeca04b3071e5de45bb23f",
+      "historyHash": "518b9af12f952bbe0e2209429a8f7bbe7ffc88339eb84711524c05d254648b31",
+      "reviewedAt": "2026-12-10T02:04:47.215Z",
+      "method": "ai-review"
+    },
+    "date": "2026-12-10",
+    "slotId": "2026-12-10",
+    "isTest": false,
+    "pillar": "transformation",
+    "revision": 1,
+    "model": "gpt-4.1-mini",
+    "createdAt": "2026-12-10T02:04:48.466Z"
   }
 ]
