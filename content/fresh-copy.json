@@ -941,5 +941,35 @@
     "revision": 2,
     "model": "gpt-4.1-mini",
     "createdAt": "2026-12-08T18:09:28.844Z"
+  },
+  {
+    "caption": "Grooming isn’t just about the cut—it’s about where the magic happens. When your dog feels at ease, their true personality shines through, whether that’s a proud tail wag or a slow, happy stretch. Mobile Pet Works brings that special moment to your doorstep, no travel stress, just calm care where your dog belongs. Curious how we make grooming at home a personal experience? Reach out at (509) 591-5913 or mobilepetworks.com and find your dog’s next fresh moment.",
+    "headline": "Fresh Cuts, Familiar Corners: Grooming Where Dogs Feel Their Best",
+    "topic": "How dogs’ personalities come alive in their favorite grooming spots",
+    "scene": "An illustration of a cozy front porch with a relaxed dog enjoying a grooming session, soft natural light falling through trees, a mobile grooming van parked quietly nearby, conveying calm and familiarity.",
+    "postFormat": "punchline",
+    "supportLines": [
+      "Grooming at home brings out true dog personality",
+      "No travel stress means calmer, happier pups",
+      "Mobile Pet Works fits grooming to your dog’s space"
+    ],
+    "noveltyReview": {
+      "version": 2,
+      "verdict": "flagged",
+      "slotId": "2026-12-09",
+      "revision": 1,
+      "date": "2026-12-09",
+      "creativeHash": "2c4d0aa24152f7cfe348605c91fced41840b8647f93dbd6a1b63011588ed3a65",
+      "historyHash": "bd718d13c8cc38a59a308fc8911054d7e26d1d7c5e5994059a2a12f1f1ffc47e",
+      "reviewedAt": "2026-12-10T02:04:19.692Z",
+      "warning": "A similar idea ran on 2026-11-04: post-groom-behavior."
+    },
+    "date": "2026-12-09",
+    "slotId": "2026-12-09",
+    "isTest": false,
+    "pillar": "booking",
+    "revision": 1,
+    "model": "gpt-4.1-mini",
+    "createdAt": "2026-12-10T02:04:19.692Z"
   }
 ]
