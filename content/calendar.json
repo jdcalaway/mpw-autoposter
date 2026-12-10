@@ -3604,8 +3604,8 @@
       "forceGraphic": true,
       "image": "images/generated/2026-12-09-booking.jpg",
       "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/generated/2026-12-09-booking.jpg",
-      "issueNumber": null,
-      "status": "planned",
+      "issueNumber": 117,
+      "status": "pending_approval",
       "mediaHashes": [
         "f74d8fe9ed1bc2a20aa4b12dc9b047624431ab7b57f9ae80d5276c03a4c08aef"
       ],
@@ -3648,8 +3648,8 @@
       ],
       "image": "images/reels/vino-2026-08-28.jpg",
       "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/reels/vino-2026-08-28.jpg",
-      "issueNumber": null,
-      "status": "planned",
+      "issueNumber": 118,
+      "status": "pending_approval",
       "mediaHashes": [
         "34338160ee98303b88010e0c637940eebd58a4ace31f4418a244475b5c8c3ab2",
         "8ef833312e90255dc1e7b6ca614a181bcc008fee6593b1a98927059d0cd6354e"
