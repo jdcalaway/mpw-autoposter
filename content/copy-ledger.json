@@ -1180,6 +1180,17 @@
       "creativeHash": "ee284bac6e424639c789d2d2a508ddc4512db75aea341122fe8e047f0af76fea",
       "historyHash": "d64ddf9710041df2faf2f853eb9279ae4a2960c1ada23c50df6a1c63bd83dfdf",
       "reason": "Invalid originality review decision."
+    },
+    {
+      "date": "2026-12-10",
+      "slotId": "2026-12-10",
+      "pillar": "transformation",
+      "revision": 1,
+      "day": "2026-12-09",
+      "model": "gpt-4.1-mini",
+      "status": "requesting",
+      "creativeHash": "71db33dcc2f91c403d31711f48cb5eea55b65d06c979628bfa41f469505e1314",
+      "historyHash": "dae1f71e1c37d5bea6425cf40a29b17e5400b70196b1365c909dd099ba69deb7"
     }
   ],
   "adjudications": [
