@@ -1188,9 +1188,23 @@
       "revision": 1,
       "day": "2026-12-09",
       "model": "gpt-4.1-mini",
-      "status": "requesting",
+      "status": "rejected",
       "creativeHash": "71db33dcc2f91c403d31711f48cb5eea55b65d06c979628bfa41f469505e1314",
-      "historyHash": "dae1f71e1c37d5bea6425cf40a29b17e5400b70196b1365c909dd099ba69deb7"
+      "historyHash": "dae1f71e1c37d5bea6425cf40a29b17e5400b70196b1365c909dd099ba69deb7",
+      "verdict": "duplicate",
+      "matchedId": "2026-12-03|transformation|1||ebf684fb896c0cc899a68fd482bd4e49637aa4cb7a1b92c566dd24c6cef23bfe",
+      "reason": "Concept already used: The candidate post claims that professional grooming \"removes mats and irritants that we might not catch at home,\" boosting the dog's comfort, skin health, and mood through tailored, calm one-on-one care at home. This is substantially the same specific idea as the historical post from 2026-12-03 which states grooming \"helps keep their coat healthy and mat-free,\" \"removes dirt and allergens that could irritate their skin,\" and \"gives your dog a calm, one-on-one experience focused entirely on them,\" highlighting the real benefits of professional grooming beyond just appearance. Both convey the subtle but real physical and emotional improvements grooming brings through focused care at home. Thus, the central hook and takeaway are substantially the same.",
+      "rejectedDraft": {
+        "caption": "Ever notice how a fresh grooming session can change the way your dog moves and carries themselves? It’s more than clean fur—it’s about their comfort, their skin breathing easier, and their mood lifting. Professional grooming removes mats and irritants that we might not catch at home, giving your dog a chance to feel their best in everyday moments. And it all happens quietly in your own space, with a calm focus on your dog’s unique needs.\n\nReady to see this subtle but real difference? Reach out at mobilepetworks.com or call (509) 591-5913 to book your dog's next groom and let them own that fresh feeling!",
+        "headline": "Beyond the Brush: What Grooming Really Does for Your Dog",
+        "topic": "The real, subtle benefits of professional grooming at home",
+        "postFormat": "checklist",
+        "supportLines": [
+          "Removes mats and skin irritants",
+          "Boosts comfort and confidence",
+          "One-on-one care in familiar space"
+        ]
+      }
     }
   ],
   "adjudications": [
