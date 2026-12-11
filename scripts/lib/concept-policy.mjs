@@ -12,6 +12,10 @@ export function isJobAd(p) {
   if (p?.pillar !== 'hiring') return false;
   if (p.postFormat) return p.postFormat === 'job_ad';
   const caption = String(p.caption || '');
+  // Older drafts were saved without a format. One that names the groomer role
+  // and states the commission rate is a job ad however it opens ("on the
+  // lookout for a Mobile Dog Groomer ... 40% commission").
+  if (/\bgroomer\b/i.test(caption) && /\b\d+%\s*commission\b/i.test(caption) && /\bapply\b/i.test(caption)) return true;
   return /\b(?:hiring|looking for (?:our |a |the )?(?:next |new )?groomer|groomer (?:wanted|opening))\b/i.test(caption) &&
     /\bgroom(?:er|ers|ing)\b/i.test(caption) &&
     /\b(?:apply|call|contact|ask about|learn about|let.s talk)\b/i.test(caption);
