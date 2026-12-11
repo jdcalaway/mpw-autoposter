@@ -990,9 +990,22 @@
       "slotId": "2026-12-11",
       "pillar": "hiring",
       "day": "2026-12-10",
-      "status": "requesting",
+      "status": "rejected",
       "model": "gpt-4.1-mini",
-      "revision": 1
+      "revision": 1,
+      "httpStatus": null,
+      "reason": "Topic already used.",
+      "rejectedDraft": {
+        "caption": "We're searching for a Mobile Dog Groomer in the Tri-Cities who loves blending craftsmanship with freedom on the road. This full-time role offers 40% commission plus tips, with work scheduled Monday through Saturday. You’ll perform full grooms and baths—one dog at a time—inside our fully equipped grooming van right at clients' homes. To thrive here, you need at least 2 years of professional grooming experience, confidence with various breeds and coats, and a valid Washington driver’s license. Our dispatcher manages your bookings so you can focus on grooming. Ready to hit the road and join our team? Apply online now: https://docs.google.com/forms/d/e/1FAIpQLScMPLC9fDGcR0McxfOrfhEoPH3rwr82XPtQJoIue56WkpUZMA/viewform Apply with the short online form.",
+        "headline": "Hiring Mobile Dog Groomer in Tri-Cities, WA",
+        "topic": "Hiring groomers: Mobile Dog Groomer role in Tri-Cities, WA",
+        "postFormat": "job_ad",
+        "supportLines": [
+          "40% commission plus tips",
+          "Full-time, Monday to Saturday",
+          "Apply online: short form link"
+        ]
+      }
     }
   ],
   "resolvedAuthAttempts": [
