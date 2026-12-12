@@ -1034,9 +1034,22 @@
       "slotId": "2026-12-12",
       "pillar": "transformation",
       "day": "2026-12-11",
-      "status": "requesting",
+      "status": "rejected",
       "model": "gpt-4.1-mini",
-      "revision": 1
+      "revision": 1,
+      "httpStatus": null,
+      "reason": "Concept already used on 2026-11-04: post-groom-behavior.",
+      "rejectedDraft": {
+        "caption": "Every haircut and bath tells a story unique to your dog. Is your furry friend the type to strut around with a proud tail wag or curl up in a favorite corner to savor the calm? At Mobile Pet Works, grooming is tailored to your dog's personality and comfort right at home. Which post-groom move best fits your pup’s style? Share your stories, and when you’re ready for that tailored fresh feeling, give us a ring at (509) 591-5913 or visit mobilepetworks.com to book.",
+        "headline": "Strut Proud or Cozy Up? Your Dog’s Post-Groom Style",
+        "topic": "Celebrating dogs’ unique ways of enjoying their fresh groom",
+        "postFormat": "two_sides",
+        "supportLines": [
+          "Strut around with proud tail wag",
+          "Curl up and savor the calm",
+          "Which post-groom move is your dog’s style?"
+        ]
+      }
     }
   ],
   "resolvedAuthAttempts": [
