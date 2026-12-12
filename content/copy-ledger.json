@@ -1346,9 +1346,12 @@
       "revision": 1,
       "day": "2026-12-11",
       "model": "gpt-4.1-mini",
-      "status": "requesting",
+      "status": "flagged",
       "creativeHash": "dfd412452d11c955dcf7cedb080e4fd3064a4534b9ffe35f9a31bcc8a53f021f",
-      "historyHash": "2f36ad4801ba8abfebaf7f241f69e539e3fce3eb1e84915aa12c91b478f8b5d0"
+      "historyHash": "2f36ad4801ba8abfebaf7f241f69e539e3fce3eb1e84915aa12c91b478f8b5d0",
+      "verdict": "duplicate",
+      "matchedId": "2026-12-12|transformation|1||409c5f534a8ae4e64e74200a40c80b5343551ac6582348a25961194f920e4afa",
+      "reason": "May repeat the 2026-12-12 post. The candidate post and historical post both focus on the specific premise of contrasting two distinct dog post-groom looks or styles (precise trim vs. soft fluff in candidate; 'strut proud vs. cozy up' in history). Both ask which post-groom style fits the dog's personality and invite sharing stories about the dog's signature post-groom move, matching the specific claim and intended takeaway closely. The differences in wording or format do not change the central specific premise or core takeaway, so this is a duplicate."
     }
   ],
   "adjudications": [
