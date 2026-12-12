@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T07:28:27.997Z",
+  "generatedAt": "2026-12-12T07:24:23.962Z",
   "timezone": "America/Los_Angeles",
   "posts": [
     {
@@ -3704,18 +3704,45 @@
       "datetimeLocal": "2026-12-12T12:00:00",
       "pillar": "transformation",
       "pillarLabel": "Transformation",
-      "caption": "",
+      "caption": "Every dog's fresh look tells a story—some like the crisp lines and neat paws of a trimmed tail, while others shine with a fluff that shows off their unique coat texture. Which of these styles do you think captures your dog’s personality best: the precise clip, or the soft, natural fluff? If you see your pup in either of these looks, why not let us bring that seat-of-style visit to your driveway? Call (509) 591-5913 or visit mobilepetworks.com to chat about your dog's next groom.\n\nGroomed by Sidney ✂️",
       "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #BeforeAndAfter #GroomingTransformation #TriCities #TriCitiesDogs",
       "imageIdea": "A before/after side-by-side. TIP: photograph every dog before and after — this is your best-performing content.",
       "prefersPhoto": true,
-      "graphicText": "",
-      "freshCopy": false,
-      "awaitingCopy": true,
-      "image": null,
-      "imageUrl": null,
+      "graphicText": "Precision Clip or Natural Fluff? Your Dog’s Post-Groom Look",
+      "freshCopy": true,
+      "awaitingCopy": false,
+      "topic": "Distinct grooming styles: sharp trims versus natural coat embrace",
+      "noveltyReview": {
+        "version": 2,
+        "verdict": "flagged",
+        "slotId": "2026-12-12",
+        "revision": 1,
+        "date": "2026-12-12",
+        "creativeHash": "dfd412452d11c955dcf7cedb080e4fd3064a4534b9ffe35f9a31bcc8a53f021f",
+        "historyHash": "2f36ad4801ba8abfebaf7f241f69e539e3fce3eb1e84915aa12c91b478f8b5d0",
+        "reviewedAt": "2026-12-12T06:32:04.004Z",
+        "warning": "May repeat the 2026-12-12 post. The candidate post and historical post both focus on the specific premise of contrasting two distinct dog post-groom looks or styles (precise trim vs. soft fluff in candidate; 'strut proud vs. cozy up' in history). Both ask which post-groom style fits the dog's personality and invite sharing stories about the dog's signature post-groom move, matching the specific cl",
+        "method": "ai-review"
+      },
+      "freshScene": "Illustration of two dogs side by side—one with a sleek, trimmed silhouette and the other with a soft, fluffy coat—set against a calm residential street with a mobile grooming van parked nearby under soft daylight.",
+      "postFormat": "two_sides",
+      "supportLines": [
+        "Sharp, neat trims define a crisp look",
+        "Soft, fluffy coats showcase natural texture",
+        "Which style fits your dog’s personality best?"
+      ],
+      "image": "images/generated/2026-12-12-transformation.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/generated/2026-12-12-transformation.jpg",
       "issueNumber": null,
       "status": "planned",
-      "mediaHashes": []
+      "mediaHashes": [
+        "294b61b7a8ebefcac57a0faae76a3624a9b22f2b3bfab30f41549dbe144a4bc7",
+        "2d6d588ac69037496ab31572b49c833544cc58b9bdfd2636a396d074ce310e0a"
+      ],
+      "mediaSource": "images/photos/transformation/pickles-2026-08-29.jpg",
+      "groomer": "Sidney",
+      "imageSource": "photo",
+      "contentHold": null
     },
     {
       "copyRevision": 1,
@@ -4326,6 +4353,27 @@
       "awaitingCreative": true,
       "creativeAsset": null,
       "illustration": true,
+      "image": null,
+      "imageUrl": null,
+      "issueNumber": null,
+      "status": "planned",
+      "mediaHashes": []
+    },
+    {
+      "copyRevision": 1,
+      "id": "2027-01-09",
+      "date": "2027-01-09",
+      "time": "12:00",
+      "datetimeLocal": "2027-01-09T12:00:00",
+      "pillar": "transformation",
+      "pillarLabel": "Transformation",
+      "caption": "",
+      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #BeforeAndAfter #GroomingTransformation #TriCities #TriCitiesDogs",
+      "imageIdea": "A before/after side-by-side. TIP: photograph every dog before and after — this is your best-performing content.",
+      "prefersPhoto": true,
+      "graphicText": "",
+      "freshCopy": false,
+      "awaitingCopy": true,
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
