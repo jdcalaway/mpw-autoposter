@@ -3734,7 +3734,7 @@
       "image": "images/generated/2026-12-12-transformation.jpg",
       "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/generated/2026-12-12-transformation.jpg",
       "issueNumber": 120,
-      "status": "pending_approval",
+      "status": "posted",
       "mediaHashes": [
         "294b61b7a8ebefcac57a0faae76a3624a9b22f2b3bfab30f41549dbe144a4bc7",
         "2d6d588ac69037496ab31572b49c833544cc58b9bdfd2636a396d074ce310e0a"
@@ -3742,7 +3742,12 @@
       "mediaSource": "images/photos/transformation/pickles-2026-08-29.jpg",
       "groomer": "Sidney",
       "imageSource": "photo",
-      "contentHold": null
+      "contentHold": null,
+      "postedAt": "2026-12-12T22:45:23",
+      "results": {
+        "facebook": "1585957798283717_1844522534343063",
+        "instagram": "18134158591877540"
+      }
     },
     {
       "copyRevision": 1,
