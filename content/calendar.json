@@ -3785,8 +3785,8 @@
       ],
       "image": "images/generated/2026-12-13-creative.jpg",
       "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/generated/2026-12-13-creative.jpg",
-      "issueNumber": null,
-      "status": "planned",
+      "issueNumber": 121,
+      "status": "pending_approval",
       "mediaHashes": [
         "99cd8dcbdf20b4e35bca5bf60727589d3a439a28c761521e9223bb49c5561cce",
         "473ce0c859af752b2b2ab7c2cac250700eb293c842c99c5fe2bf5826a6455df7"
