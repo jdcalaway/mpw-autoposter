@@ -1068,6 +1068,15 @@
       "status": "complete",
       "model": "gpt-4.1-mini",
       "revision": 1
+    },
+    {
+      "date": "2026-12-14",
+      "slotId": "2026-12-14",
+      "pillar": "hiring",
+      "day": "2026-12-13",
+      "status": "requesting",
+      "model": "gpt-4.1-mini",
+      "revision": 1
     }
   ],
   "resolvedAuthAttempts": [
