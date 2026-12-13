@@ -2,6 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { contentHoldReason, sameCopy, fingerprint, unusedMedia } from '../scripts/lib/content-policy.mjs';
+import { isJobAd, combinedHistory } from '../scripts/lib/concept-policy.mjs';
+import { validateCopy } from '../scripts/lib/fresh-copy.mjs';
 import { chooseConcept } from '../scripts/lib/campaigns.mjs';
 const old = {id:'old',date:'2026-01-01',status:'posted',caption:'A full grooming salon at your door.'};
 const next = {id:'next',date:'2026-10-16',status:'planned'};
@@ -46,4 +48,16 @@ test('job ads are not held for matching an earlier job ad', () => {
   // Other posts are still checked against the job ad, and the job ad against them.
   assert.match(contentHoldReason({...next,pillar:'booking',postFormat:'punchline'}, [ad]), /Caption/);
   assert.match(contentHoldReason(next, [{...ad,pillar:'booking',postFormat:'punchline'}]), /Caption/);
+});
+
+test('older job-ad drafts saved without a format still count as job ads', () => {
+  // Real Nov 28 rejected drafts: no postFormat, and they open without the word "hiring".
+  for (const caption of [
+    'Mobile Pet Works is on the hunt for an experienced Mobile Dog Groomer in the Tri-Cities area! This full-time role offers 40% commission plus tips, working Monday to Saturday. Apply online.',
+    'Mobile Pet Works is on the lookout for a Mobile Dog Groomer in the Tri-Cities! This full-time role offers 40% commission plus tips and a Monday to Saturday schedule. Apply with the short online form.',
+  ]) assert.equal(isJobAd({pillar:'hiring',caption}), true);
+  // A hiring-pillar story with no pay rate is still not a job ad.
+  assert.equal(isJobAd({pillar:'hiring',caption:'A day on the road with our groomer, one dog at a time. Apply if that sounds like you.'}), false);
+  // An explicit non-job-ad format is never overridden.
+  assert.equal(isJobAd({pillar:'hiring',postFormat:'mini_story',caption:'We need a groomer. 40% commission. Apply online.'}), false);
 });
