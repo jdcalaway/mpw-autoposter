@@ -416,5 +416,21 @@
     "availableFrom": "2026-12-02",
     "expiresOn": "2027-01-31",
     "batchId": "post-2026-12-02"
+  },
+  {
+    "id": "ai-2026-12-13-booking",
+    "freshCopy": true,
+    "targetDate": "2026-12-13",
+    "pillar": "booking",
+    "objective": "booking",
+    "headline": "The Quiet Pause: Grooming Calm Right at Home",
+    "caption": "You know that moment when your dog's grooming is done, and they just seem to exhale—settling into their favorite spot, content and calm? That peaceful pause, away from busy salons or car rides, is the magic of grooming at home. Mobile Pet Works brings that calm right to your driveway, making grooming a gentle, familiar experience for your dog.\n\nCurious how a mobile groom fits your pup’s comfort zone? Call (509) 591-5913 or visit mobilepetworks.com to chat about a visit tailored to your dog’s rhythm in the Tri-Cities.",
+    "asset": "images/creative/cloud/ai-2026-12-13-booking.jpg",
+    "generator": "github-openai",
+    "sourceTemplateId": "fresh-copy-2026-12-13",
+    "createdAt": "2026-12-12",
+    "availableFrom": "2026-12-12",
+    "expiresOn": "2027-02-10",
+    "batchId": "post-2026-12-13"
   }
 ]
