@@ -1431,6 +1431,17 @@
           "Apply online: short form link"
         ]
       }
+    },
+    {
+      "date": "2026-12-14",
+      "slotId": "2026-12-14",
+      "pillar": "hiring",
+      "revision": 1,
+      "day": "2026-12-13",
+      "model": "gpt-4.1-mini",
+      "status": "requesting",
+      "creativeHash": "8bf607f6c88ac5f9d2e30e0f8387eb68dd18d2acb79434080da357143df0c7fc",
+      "historyHash": "fc90600bbd94f739de34812697cdcac10c3c675cc8cb01471f218836b830184d"
     }
   ],
   "adjudications": [
