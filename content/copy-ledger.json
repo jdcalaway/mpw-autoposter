@@ -1384,6 +1384,17 @@
       "verdict": "original",
       "matchedId": "",
       "reason": "The candidate caption and supporting lines emphasize the peaceful pause and calm after grooming at home, specifically highlighting the dog's settling into their favorite spot and the tranquility of grooming at home versus noisy salons or car rides. While some historical posts discuss dogs' post-groom signature moves or the comfort of home grooming, none explicitly present the specific premise of 'that moment when your dog's grooming is done, and they just seem to exhale—settling into their favorite spot, content and calm' as the central hook. The candidate's focus on the 'quiet pause' as a magical, calming moment uniquely delivered by mobile grooming to the driveway distinguishes it from the archive, which mainly covers general grooming benefits, mobile convenience, or asks about signature post-groom behaviors without this storytelling angle of a calm exhale at home after grooming."
+    },
+    {
+      "date": "2026-12-14",
+      "slotId": "2026-12-14",
+      "pillar": "hiring",
+      "revision": 1,
+      "day": "2026-12-13",
+      "model": "gpt-4.1-mini",
+      "status": "requesting",
+      "creativeHash": "b92875726f9669f61a8331c4fac03b8e95cee125d048de18a8bc75e484170035",
+      "historyHash": "fc90600bbd94f739de34812697cdcac10c3c675cc8cb01471f218836b830184d"
     }
   ],
   "adjudications": [
