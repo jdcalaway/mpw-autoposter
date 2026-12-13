@@ -1392,9 +1392,23 @@
       "revision": 1,
       "day": "2026-12-13",
       "model": "gpt-4.1-mini",
-      "status": "requesting",
+      "status": "rejected",
       "creativeHash": "b92875726f9669f61a8331c4fac03b8e95cee125d048de18a8bc75e484170035",
-      "historyHash": "fc90600bbd94f739de34812697cdcac10c3c675cc8cb01471f218836b830184d"
+      "historyHash": "fc90600bbd94f739de34812697cdcac10c3c675cc8cb01471f218836b830184d",
+      "verdict": "duplicate",
+      "matchedId": "2026-10-17|hiring|1||19606c8ed2cbcd58f2a53407c2be85cd39ec1ec3d6b726467db31317d951ff34",
+      "reason": "Concept already used: The candidate caption and headline \"Join Our Team as a Mobile Dog Groomer in Tri-Cities\" and the text about a mobile dog grooming role in Tri-Cities with focus on a grooming van, specific work details, and applying online duplicate the earlier post dated 2026-10-17 with headline \"Work on wheels: Groom in the Tri-Cities neighborhood\" which similarly promotes a mobile dog groomer role in the Tri-Cities area describing the job as grooming in a van traveling in the community. The premise and central hiring pitch are substantially the same.",
+      "rejectedDraft": {
+        "caption": "Mobile Pet Works is hiring a Mobile Dog Groomer in Tri-Cities, WA! This full-time role offers 40% commission plus tips, with a Monday to Saturday schedule. You'll perform full baths and grooms, one dog at a time, inside a fully equipped grooming van at clients’ homes. Requirements:\n• 2+ years of professional grooming experience\n• Comfortable with various breeds and coat types\n• Valid Washington driver's license\nBookings are handled by our dispatcher so you can focus on your craft.\nReady to roll? Apply online: https://docs.google.com/forms/d/e/1FAIpQLScMPLC9fDGcR0McxfOrfhEoPH3rwr82XPtQJoIue56WkpUZMA/viewform\nApply with the short online form.",
+        "headline": "Join Our Team as a Mobile Dog Groomer in Tri-Cities",
+        "topic": "Hiring groomers: Mobile Dog Groomer role in Tri-Cities, WA",
+        "postFormat": "job_ad",
+        "supportLines": [
+          "40% commission plus tips",
+          "Full-time, Monday to Saturday",
+          "Apply online: short form link"
+        ]
+      }
     }
   ],
   "adjudications": [
