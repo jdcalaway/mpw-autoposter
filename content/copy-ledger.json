@@ -1361,6 +1361,17 @@
       "verdict": "duplicate",
       "matchedId": "2026-12-12|transformation|1||409c5f534a8ae4e64e74200a40c80b5343551ac6582348a25961194f920e4afa",
       "reason": "May repeat the 2026-12-12 post. The candidate post and historical post both focus on the specific premise of contrasting two distinct dog post-groom looks or styles (precise trim vs. soft fluff in candidate; 'strut proud vs. cozy up' in history). Both ask which post-groom style fits the dog's personality and invite sharing stories about the dog's signature post-groom move, matching the specific claim and intended takeaway closely. The differences in wording or format do not change the central specific premise or core takeaway, so this is a duplicate."
+    },
+    {
+      "date": "2026-12-13",
+      "slotId": "2026-12-13",
+      "pillar": "booking",
+      "revision": 1,
+      "day": "2026-12-12",
+      "model": "gpt-4.1-mini",
+      "status": "requesting",
+      "creativeHash": "0092c0f442ea8e4bd3aaba78de36c2870766f4499dca83d0ce1d822474ec1197",
+      "historyHash": "1804647161b580afcb17ec5fba1115b1725e1e71d0975f7e6cfadf5cd2f9e453"
     }
   ],
   "adjudications": [
