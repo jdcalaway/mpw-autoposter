@@ -1062,5 +1062,36 @@
     "revision": 1,
     "model": "gpt-4.1-mini",
     "createdAt": "2026-12-13T05:12:30.410Z"
+  },
+  {
+    "caption": "Our Mobile Dog Groomer role in Tri-Cities offers a unique mix of craft and independence. You'll work full-time, Monday to Saturday, grooming one dog at a time inside a fully equipped van right at clients' homes. The position requires 2+ years of grooming experience, comfort with various breeds and coats, and a valid Washington driver's license. You'll earn 40% commission plus tips, with bookings handled by a dispatcher so you can focus on your skills. Ready to bring your grooming talent on the road? Apply online: https://docs.google.com/forms/d/e/1FAIpQLScMPLC9fDGcR0McxfOrfhEoPH3rwr82XPtQJoIue56WkpUZMA/viewform  Apply with the short online form.",
+    "headline": "Join Our Team as a Mobile Dog Groomer in Tri-Cities",
+    "topic": "Hiring groomers: Mobile Dog Groomer role in Tri-Cities, WA",
+    "scene": "Illustration of a friendly, professional groomer standing next to a well-equipped mobile grooming van in a sunny Tri-Cities neighborhood. The groomer is holding grooming tools, with a happy dog nearby, showcasing a balance of craftsmanship and mobility.",
+    "postFormat": "job_ad",
+    "supportLines": [
+      "40% commission plus tips",
+      "Full-time, Monday to Saturday",
+      "Apply online: short form link"
+    ],
+    "noveltyReview": {
+      "version": 2,
+      "verdict": "flagged",
+      "slotId": "2026-12-14",
+      "revision": 1,
+      "date": "2026-12-14",
+      "creativeHash": "8bf607f6c88ac5f9d2e30e0f8387eb68dd18d2acb79434080da357143df0c7fc",
+      "historyHash": "fc90600bbd94f739de34812697cdcac10c3c675cc8cb01471f218836b830184d",
+      "reviewedAt": "2026-12-13T16:27:43.371Z",
+      "warning": "May repeat the 2026-10-17 post. Both the candidate and the historical post present a mobile groomer role in Tri-Cities featuring grooming in a fully equipped van outside clients' homes, highlighting freedom from noisy salons, local neighborhood work, and encouraging candidates to call or apply online. The core premise and offering, including the app structure and work environment, is substantially",
+      "method": "ai-review"
+    },
+    "date": "2026-12-14",
+    "slotId": "2026-12-14",
+    "isTest": false,
+    "pillar": "hiring",
+    "revision": 1,
+    "model": "gpt-4.1-mini",
+    "createdAt": "2026-12-13T16:27:44.542Z"
   }
 ]
