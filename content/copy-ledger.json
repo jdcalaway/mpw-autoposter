@@ -1065,7 +1065,7 @@
       "slotId": "2026-12-13",
       "pillar": "booking",
       "day": "2026-12-12",
-      "status": "requesting",
+      "status": "complete",
       "model": "gpt-4.1-mini",
       "revision": 1
     }
