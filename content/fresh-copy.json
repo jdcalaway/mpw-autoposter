@@ -1093,5 +1093,36 @@
     "revision": 1,
     "model": "gpt-4.1-mini",
     "createdAt": "2026-12-13T16:27:44.542Z"
+  },
+  {
+    "caption": "After a grooming session, some dogs take a moment to survey their world with fresh eyes—a subtle tilt of the head, a brief pause, maybe a soft blink. It’s like they’re rediscovering comfort in their own coat, a gentle reminder that grooming is more than a look—it’s a feeling. What’s your dog’s little sign that they’ve embraced their fresh groom? Share your pup’s unique post-groom moment! \n\nCurious about how a calm, tailored mobile groom can highlight your dog’s personality? Reach out at mobilepetworks.com or call (509) 591-5913 to chat about a visit.",
+    "headline": "After Grooming, What’s Your Dog’s Quiet “I Feel Fresh” Move?",
+    "topic": "Noticing the little personal gestures dogs show after grooming at home",
+    "scene": "Illustrate a calm dog resting in a favorite cozy spot, eyes half-closed with a gentle blink, softly tilting its head as if sensing a new freshness in the air—a moment of quiet contentment in a familiar home environment, with soft natural light filtering through a window.",
+    "postFormat": "question",
+    "supportLines": [
+      "A tilt of the head, a soft blink",
+      "A slow, satisfied pause",
+      "What’s your dog’s fresh groom sign?"
+    ],
+    "noveltyReview": {
+      "version": 2,
+      "verdict": "flagged",
+      "slotId": "2026-12-15",
+      "revision": 1,
+      "date": "2026-12-15",
+      "creativeHash": "f8cf2365eab3edcef4fe5bf664ea149ec32bc9318b3fa9dfbbe547c501f020e5",
+      "historyHash": "765463be916a7f159a51770bb4fa06090905cd5955b464194e6279ff0da646d3",
+      "reviewedAt": "2026-12-15T10:47:51.181Z",
+      "warning": "May repeat the 2026-12-08 post. Both the candidate and the historical post (2026-12-08|transformation|2) focus on the subtle, quiet moments dogs display after grooming—head tilts, gentle stretches, and a fresh feeling that goes beyond the look. The candidate's caption about dogs surveying their world with fresh eyes and rediscovering comfort is substantially the same specific premise as the histor",
+      "method": "ai-review"
+    },
+    "date": "2026-12-15",
+    "slotId": "2026-12-15",
+    "isTest": false,
+    "pillar": "transformation",
+    "revision": 1,
+    "model": "gpt-4.1-mini",
+    "createdAt": "2026-12-15T10:47:52.329Z"
   }
 ]
