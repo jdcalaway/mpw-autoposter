@@ -1136,9 +1136,22 @@
       "slotId": "2026-12-16",
       "pillar": "booking",
       "day": "2026-12-15",
-      "status": "requesting",
+      "status": "rejected",
       "model": "gpt-4.1-mini",
-      "revision": 1
+      "revision": 1,
+      "httpStatus": null,
+      "reason": "Concept already used: The candidate caption's central premise is moving grooming to a calm, waiting-free, home-based experience that eliminates car rides and waiting rooms, turning grooming into a moment the dog looks forward to. This matches the historical post dated 2026-10-23 with caption: \"Sometimes it's not just about the groom—it's about the vibe. Picture this: Your dog gets a fresh cut right outside your home, no car rides, no noisy waiting rooms. It’s grooming turned into a comfy neighborhood visit.\" Both focus on the same specific central idea of transforming dog grooming into a relaxed home-side appointment without travel or wait, with the same intended takeaway about the calm comfort mobile grooming provides. The differences in wording and minor details do not create an original angle.",
+      "rejectedDraft": {
+        "caption": "Shelving the old \"car ride to the salon\" routine means your dog’s grooming scene comes with no wait, no worry, just open-air calm right outside your door. It’s not just convenience—it’s turning grooming into a moment your dog actually looks forward to. Think your pup would enjoy their next groom like this? Give us a ring at (509) 591-5913 or head to mobilepetworks.com to schedule a visit that fits your day and your dog’s rhythm.",
+        "headline": "Skip the trip, keep the calm: Groom at home with ease",
+        "topic": "Turning grooming visits into calm, waiting-free moments",
+        "postFormat": "punchline",
+        "supportLines": [
+          "No car rides or waiting rooms anymore",
+          "Grooming takes place right outside your door",
+          "Mobile Pet Works brings calm to your pup’s day"
+        ]
+      }
     }
   ],
   "resolvedAuthAttempts": [
