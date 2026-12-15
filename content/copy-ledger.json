@@ -1501,6 +1501,17 @@
           "What’s your dog’s fresh groom tell?"
         ]
       }
+    },
+    {
+      "date": "2026-12-15",
+      "slotId": "2026-12-15",
+      "pillar": "transformation",
+      "revision": 1,
+      "day": "2026-12-15",
+      "model": "gpt-4.1-mini",
+      "status": "requesting",
+      "creativeHash": "f8cf2365eab3edcef4fe5bf664ea149ec32bc9318b3fa9dfbbe547c501f020e5",
+      "historyHash": "765463be916a7f159a51770bb4fa06090905cd5955b464194e6279ff0da646d3"
     }
   ],
   "adjudications": [
