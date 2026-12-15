@@ -1454,6 +1454,17 @@
       "verdict": "duplicate",
       "matchedId": "2026-10-17|hiring|1||19606c8ed2cbcd58f2a53407c2be85cd39ec1ec3d6b726467db31317d951ff34",
       "reason": "May repeat the 2026-10-17 post. Both the candidate and the historical post present a mobile groomer role in Tri-Cities featuring grooming in a fully equipped van outside clients' homes, highlighting freedom from noisy salons, local neighborhood work, and encouraging candidates to call or apply online. The core premise and offering, including the app structure and work environment, is substantially the same."
+    },
+    {
+      "date": "2026-12-15",
+      "slotId": "2026-12-15",
+      "pillar": "transformation",
+      "revision": 1,
+      "day": "2026-12-15",
+      "model": "gpt-4.1-mini",
+      "status": "requesting",
+      "creativeHash": "1a798d8ec01ac0dc8866e8cbde27c78351b789306f0f3e02f5d47a47998bfde4",
+      "historyHash": "8b0dd4ae7f1cf8ab382b1b473b6a38cca8dbd7a1e61d82e5c2620dd7ae1452b4"
     }
   ],
   "adjudications": [
