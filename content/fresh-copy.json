@@ -1124,5 +1124,36 @@
     "revision": 1,
     "model": "gpt-4.1-mini",
     "createdAt": "2026-12-15T10:47:52.329Z"
+  },
+  {
+    "caption": "The moment your dog hears the van pull up—no kennel smells, no waiting, just their grooming salon rolling up to the porch. It’s grooming on your schedule, in your space, with familiar sights and smells that make the whole visit smoother for everyone. Curious how mobile grooming fits your day and your dog’s comfort? Give us a call at (509) 591-5913 or visit mobilepetworks.com to schedule a visit in the Tri-Cities.",
+    "headline": "No Waiting Rooms, Just Your Dog’s Grooming Salon on Wheels",
+    "topic": "Mobile grooming brings familiar comfort to your dog’s routine",
+    "scene": "Illustration of a friendly grooming van parked in a sunny driveway, with a dog happily waiting by the door; neighborhood houses softly in the background, evoking calm and familiarity.",
+    "postFormat": "punchline",
+    "supportLines": [
+      "Grooming done right outside your door",
+      "No kennels or unfamiliar spaces",
+      "Mobile Pet Works brings calm care home"
+    ],
+    "noveltyReview": {
+      "version": 2,
+      "verdict": "flagged",
+      "slotId": "2026-12-16",
+      "revision": 1,
+      "date": "2026-12-16",
+      "creativeHash": "42930bfce5f8f27ac9fc020737d89b049a3c6911cc30fd615bbf22e6532c7d2b",
+      "historyHash": "0c9bc50cf3d8d77a2844ad6c051794a43f88b086ef421ea2e681ece4d88e16b7",
+      "reviewedAt": "2026-12-15T10:48:21.071Z",
+      "warning": "May repeat the 2026-10-25 post. The candidate caption and headline express the same central hook and premise as the historical post from 2026-10-25: 'Home Sweet Groom: Calm Care Just Outside Your Door'. Both describe mobile grooming as a calm, personal experience at home without car rides or waiting rooms, emphasizing familiar sights and smells that make the process smoother and less stressful for",
+      "method": "ai-review"
+    },
+    "date": "2026-12-16",
+    "slotId": "2026-12-16",
+    "isTest": false,
+    "pillar": "booking",
+    "revision": 1,
+    "model": "gpt-4.1-mini",
+    "createdAt": "2026-12-15T10:48:22.481Z"
   }
 ]
