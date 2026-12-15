@@ -1105,9 +1105,22 @@
       "slotId": "2026-12-15",
       "pillar": "transformation",
       "day": "2026-12-15",
-      "status": "requesting",
+      "status": "rejected",
       "model": "gpt-4.1-mini",
-      "revision": 1
+      "revision": 1,
+      "httpStatus": null,
+      "reason": "Concept already used: Both posts focus on the subtle physical and emotional changes a dog shows immediately after grooming, describing this as a \"quiet reset\" or \"quiet transformation\" that includes relaxed posture, gentle stretches, soft blinks, and overall ease. The candidate caption describes a similar subtle shift in how dogs behave post-groom (pausing, stretching, blinking contentedly) as a quiet reset felt at home, which matches the specific premise of the historical post 2026-12-08|transformation|2 about recognizing subtle personal transformations grooming brings to dogs. This is the same specific central idea despite different wording and format.",
+      "rejectedDraft": {
+        "caption": "Ever notice how a fresh groom changes more than just your dog’s fur? It’s in a subtle shift—how they pause, the little stretch they take, or that soft blink of contentment that says, \"Ah, that feels good.\" It’s a quiet reset that helps them move easier and feel at ease in their own skin, all without leaving the comfort of home. What’s your pup’s tell when they’re feeling fresh? \n\nReady to see that calm transformation in your dog? Reach out at mobilepetworks.com or call (509) 591-5913 to schedule a visit in the Tri-Cities.",
+        "headline": "Not Just a Groom: The Quiet Reset Your Dog Feels at Home",
+        "topic": "Subtle physical and emotional changes dogs show after grooming at home",
+        "postFormat": "question",
+        "supportLines": [
+          "Soft stretch signals comfort and ease",
+          "Subtle blinks show contentment",
+          "What’s your dog’s fresh groom tell?"
+        ]
+      }
     }
   ],
   "resolvedAuthAttempts": [
