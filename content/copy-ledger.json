@@ -1571,6 +1571,17 @@
           "Mobile Pet Works brings calm to your pup’s day"
         ]
       }
+    },
+    {
+      "date": "2026-12-16",
+      "slotId": "2026-12-16",
+      "pillar": "booking",
+      "revision": 1,
+      "day": "2026-12-15",
+      "model": "gpt-4.1-mini",
+      "status": "requesting",
+      "creativeHash": "42930bfce5f8f27ac9fc020737d89b049a3c6911cc30fd615bbf22e6532c7d2b",
+      "historyHash": "0c9bc50cf3d8d77a2844ad6c051794a43f88b086ef421ea2e681ece4d88e16b7"
     }
   ],
   "adjudications": [
