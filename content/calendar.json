@@ -3896,8 +3896,8 @@
       ],
       "image": "images/generated/2026-12-15-transformation.jpg",
       "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/generated/2026-12-15-transformation.jpg",
-      "issueNumber": null,
-      "status": "planned",
+      "issueNumber": 123,
+      "status": "pending_approval",
       "mediaHashes": [
         "02dc17222043fbceab535764518e3d3781de70878a50896263f9184002e80bb7",
         "97e4253227568ddbc07006a0e8b431c7ccafcb27cabb539d6d52155231a0d751"
@@ -3949,8 +3949,8 @@
       "forceGraphic": true,
       "image": "images/generated/2026-12-16-booking.jpg",
       "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/generated/2026-12-16-booking.jpg",
-      "issueNumber": null,
-      "status": "planned",
+      "issueNumber": 124,
+      "status": "pending_approval",
       "mediaHashes": [
         "444920818445b9cc35de1b67f317e1b93d5bd84b96f61038723760859f708162"
       ],
