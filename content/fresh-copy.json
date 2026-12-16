@@ -1155,5 +1155,35 @@
     "revision": 1,
     "model": "gpt-4.1-mini",
     "createdAt": "2026-12-15T10:48:22.481Z"
+  },
+  {
+    "caption": "Every groomer knows a subtle trick: it’s the final smoothing stroke that tells the most about how your dog’s feeling. It’s less about the scissors and more about the pause—the tiny moment when fur settles just right, the dog’s body relaxes, and you can almost see them breathing easier. That calm, balanced moment? It’s the real charm of professional grooming, right in your own backyard. Ready to see this quiet glow-up for your pup? Book at mobilepetworks.com or call (509) 591-5913.",
+    "headline": "The Groomer’s Final Stroke: More Than Just a Trim",
+    "topic": "The subtle calming moment at the end of a professional dog groom",
+    "scene": "Illustrate a quiet backyard scene with a peaceful dog receiving a gentle final brush from a groomer inside a stylish, compact mobile salon van. Emphasize calm, soft natural light, and the close connection between groomer and dog.",
+    "postFormat": "checklist",
+    "supportLines": [
+      "A final brush that calms the coat",
+      "The moment fur settles and dog relaxes",
+      "Grooming’s quiet charm at home"
+    ],
+    "noveltyReview": {
+      "version": 2,
+      "verdict": "original",
+      "slotId": "2026-12-17",
+      "revision": 1,
+      "date": "2026-12-17",
+      "creativeHash": "05ed707fbd5af0d0fb84ecf98971264d72f916189f23574bdc2aef9ab62407f9",
+      "historyHash": "d8cd2e270a4103777578c443af2b3500f242d3339d3d15342062080126dc79cf",
+      "reviewedAt": "2026-12-16T21:42:10.181Z",
+      "method": "ai-review"
+    },
+    "date": "2026-12-17",
+    "slotId": "2026-12-17",
+    "isTest": false,
+    "pillar": "transformation",
+    "revision": 1,
+    "model": "gpt-4.1-mini",
+    "createdAt": "2026-12-16T21:42:11.562Z"
   }
 ]
