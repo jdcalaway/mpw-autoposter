@@ -3897,7 +3897,7 @@
       "image": "images/generated/2026-12-15-transformation.jpg",
       "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/generated/2026-12-15-transformation.jpg",
       "issueNumber": 123,
-      "status": "pending_approval",
+      "status": "posted",
       "mediaHashes": [
         "02dc17222043fbceab535764518e3d3781de70878a50896263f9184002e80bb7",
         "97e4253227568ddbc07006a0e8b431c7ccafcb27cabb539d6d52155231a0d751"
@@ -3905,7 +3905,12 @@
       "mediaSource": "images/photos/transformation/rocky-2026-08-27.jpg",
       "groomer": "Kayla",
       "imageSource": "photo",
-      "contentHold": null
+      "contentHold": null,
+      "postedAt": "2026-12-15T20:08:57",
+      "results": {
+        "facebook": "1585957798283717_1848240470637936",
+        "instagram": "18026614448951246"
+      }
     },
     {
       "copyRevision": 1,
