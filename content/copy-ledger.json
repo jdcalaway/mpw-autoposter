@@ -1594,6 +1594,17 @@
       "verdict": "duplicate",
       "matchedId": "2026-10-25|booking|1||b8b299e347b4402590a9efb9698cecbaf0be06d44ace1c320d153220d286ef17",
       "reason": "May repeat the 2026-10-25 post. The candidate caption and headline express the same central hook and premise as the historical post from 2026-10-25: 'Home Sweet Groom: Calm Care Just Outside Your Door'. Both describe mobile grooming as a calm, personal experience at home without car rides or waiting rooms, emphasizing familiar sights and smells that make the process smoother and less stressful for dogs. The specific takeaway about a grooming salon visiting the home and the dog's comfort with familiar surroundings is the same. This is a clear duplication of the specific angle despite wording and format differences."
+    },
+    {
+      "date": "2026-12-17",
+      "slotId": "2026-12-17",
+      "pillar": "transformation",
+      "revision": 1,
+      "day": "2026-12-16",
+      "model": "gpt-4.1-mini",
+      "status": "requesting",
+      "creativeHash": "05ed707fbd5af0d0fb84ecf98971264d72f916189f23574bdc2aef9ab62407f9",
+      "historyHash": "d8cd2e270a4103777578c443af2b3500f242d3339d3d15342062080126dc79cf"
     }
   ],
   "adjudications": [
