@@ -1161,6 +1161,15 @@
       "status": "complete",
       "model": "gpt-4.1-mini",
       "revision": 1
+    },
+    {
+      "date": "2026-12-17",
+      "slotId": "2026-12-17",
+      "pillar": "transformation",
+      "day": "2026-12-16",
+      "status": "requesting",
+      "model": "gpt-4.1-mini",
+      "revision": 1
     }
   ],
   "resolvedAuthAttempts": [
