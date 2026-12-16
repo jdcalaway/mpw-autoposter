@@ -3955,12 +3955,17 @@
       "image": "images/generated/2026-12-16-booking.jpg",
       "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/generated/2026-12-16-booking.jpg",
       "issueNumber": 124,
-      "status": "pending_approval",
+      "status": "posted",
       "mediaHashes": [
         "444920818445b9cc35de1b67f317e1b93d5bd84b96f61038723760859f708162"
       ],
       "imageSource": "graphic",
-      "contentHold": null
+      "contentHold": null,
+      "postedAt": "2026-12-16T14:54:53",
+      "results": {
+        "facebook": "1585957798283717_1849254983869818",
+        "instagram": "18083664764476290"
+      }
     },
     {
       "copyRevision": 1,
