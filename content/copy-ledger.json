@@ -1617,6 +1617,17 @@
       "verdict": "original",
       "matchedId": "",
       "reason": "The candidate post uniquely focuses on the specific subtle calming moment during grooming—the final smoothing stroke when the dog's fur settles and they visibly relax, capturing a quiet glow-up moment. This specific premise about the final stroke revealing the dog's feeling and the calm pause is not found in any historical posts. While the archive has many transformation posts showing before/after and general grooming benefits, none explicitly discuss the final stroke or that particular calm, balanced moment as the central hook."
+    },
+    {
+      "date": "2026-12-18",
+      "slotId": "2026-12-18",
+      "pillar": "hiring",
+      "revision": 1,
+      "day": "2026-12-17",
+      "model": "gpt-4.1-mini",
+      "status": "requesting",
+      "creativeHash": "29723069732b9622d713d17ac3c820a5d5727313e7b779c3991c0237fd4c8c45",
+      "historyHash": "da91583ae45ad87a89fe2984cb03528c077409155044be193780da8bdd73e366"
     }
   ],
   "adjudications": [
