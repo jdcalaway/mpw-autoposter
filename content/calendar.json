@@ -4056,8 +4056,8 @@
       "forceGraphic": true,
       "image": "images/generated/2026-12-18-hiring.jpg",
       "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/generated/2026-12-18-hiring.jpg",
-      "issueNumber": null,
-      "status": "planned",
+      "issueNumber": 126,
+      "status": "pending_approval",
       "mediaHashes": [
         "9e06106a03e2df780fb1d6030673fd1df95a871d9b3e863318e4e4cfe1f959c4"
       ],
