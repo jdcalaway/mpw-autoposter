@@ -1176,9 +1176,22 @@
       "slotId": "2026-12-18",
       "pillar": "hiring",
       "day": "2026-12-17",
-      "status": "requesting",
+      "status": "rejected",
       "model": "gpt-4.1-mini",
-      "revision": 1
+      "revision": 1,
+      "httpStatus": null,
+      "reason": "Concept already used: The candidate caption is a direct hiring job ad for a mobile dog groomer role in Tri-Cities with a call to apply through an online form, specifying experience, location, pay, schedule, and the mobile van grooming format. Historical post 2026-11-21|hiring|1||af4e85c0215fe4a456bf28d753900b7aacf707727da242dcfebb8ca3f97ef565 also precisely presents a mobile groomer hiring pitch in Tri-Cities with a similar call to action for applying online at the same link and details about mobile grooming van work and experience requirements. Both share the exact central hiring hook: recruiting experienced groomers for a mobile grooming role in Tri-Cities with a commission-plus-tip pay structure and dispatcher-handled bookings. This specific primary narrative constitutes duplication despite moderate wording differences.",
+      "rejectedDraft": {
+        "caption": "Mobile Pet Works is on the lookout for a Mobile Dog Groomer in Tri-Cities, WA! This full-time gig pays 40% commission plus tips and runs Monday through Saturday. You'll groom and bathe one dog at a time in our fully equipped grooming van right at client homes. We need someone with 2+ years of grooming experience, comfortable with all coat types and breeds, plus a valid Washington driver's license. Bookings? Handled by our dispatcher so you can focus on your craft. Ready to take your skills mobile? Apply online at https://docs.google.com/forms/d/e/1FAIpQLScMPLC9fDGcR0McxfOrfhEoPH3rwr82XPtQJoIue56WkpUZMA/viewform. Apply with the short online form.",
+        "headline": "Join Our Team as a Mobile Dog Groomer in Tri-Cities",
+        "topic": "Hiring groomers: Mobile Dog Groomer role in Tri-Cities, WA",
+        "postFormat": "job_ad",
+        "supportLines": [
+          "40% commission plus tips",
+          "Full-time, Monday to Saturday",
+          "Apply online: short form link"
+        ]
+      }
     }
   ],
   "resolvedAuthAttempts": [
