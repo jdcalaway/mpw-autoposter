@@ -1216,5 +1216,36 @@
     "revision": 1,
     "model": "gpt-4.1-mini",
     "createdAt": "2026-12-17T18:25:18.482Z"
+  },
+  {
+    "caption": "After grooming, some dogs suddenly become the awkwardly graceful ballerinas of the dog world, carefully navigating the slippery porch, while others bounce like they've just leveled up in a game. Does your dog turn into a cautious tiptoer or a joyful zoomer when their paws hit the ground post-groom? Share your pup’s post-groom gait — is it more of a careful dance or a happy sprint? Curious to see how a home groom could spark your dog’s signature moves? Let’s chat at mobilepetworks.com or (509) 591-5913!",
+    "headline": "Careful Tiptoer or Zoom Champion? Your Pup’s Post-Groom Dance",
+    "topic": "Exploring dogs' unique movements right after grooming at home",
+    "scene": "Illustrate two dogs side by side: one stepping delicately on a porch with paws gently placed, the other joyfully sprinting with ears flapping and tail high, capturing contrasting post-groom movements in warm, inviting home surroundings.",
+    "postFormat": "two_sides",
+    "supportLines": [
+      "Careful tiptoe: cautious steps post-groom",
+      "Happy zoom: joyful sprints after fresh cut",
+      "Which dance does your dog perform? Share below!"
+    ],
+    "noveltyReview": {
+      "version": 2,
+      "verdict": "flagged",
+      "slotId": "2026-12-19",
+      "revision": 1,
+      "date": "2026-12-19",
+      "creativeHash": "7795245535891a67088b93061e3f75a2c49eeb8bd3f74490cb55d37e8790580b",
+      "historyHash": "2bec4d25ed94f8c4f1bd3564828aebf635e6517659346aacd55e1ae98e6f5eea",
+      "reviewedAt": "2026-12-18T18:05:53.999Z",
+      "warning": "May repeat the 2026-11-10 post. The candidate caption and headline focus on dogs exhibiting signature movements like careful stepping or joyful zooming post-groom, essentially the same specific premise as the historical post dated 2026-11-10. That post asks about dogs' unique post-groom moves (victory laps, poses, zooms) and celebrates individual signature reactions after grooming. Both share the ",
+      "method": "ai-review"
+    },
+    "date": "2026-12-19",
+    "slotId": "2026-12-19",
+    "isTest": false,
+    "pillar": "transformation",
+    "revision": 1,
+    "model": "gpt-4.1-mini",
+    "createdAt": "2026-12-18T18:05:55.664Z"
   }
 ]
