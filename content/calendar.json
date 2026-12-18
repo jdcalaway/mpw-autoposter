@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T19:32:07.204Z",
+  "generatedAt": "2026-12-18T19:31:12.502Z",
   "timezone": "America/Los_Angeles",
   "posts": [
     {
@@ -4077,18 +4077,45 @@
       "datetimeLocal": "2026-12-19T12:00:00",
       "pillar": "transformation",
       "pillarLabel": "Transformation",
-      "caption": "",
+      "caption": "After grooming, some dogs suddenly become the awkwardly graceful ballerinas of the dog world, carefully navigating the slippery porch, while others bounce like they've just leveled up in a game. Does your dog turn into a cautious tiptoer or a joyful zoomer when their paws hit the ground post-groom? Share your pup’s post-groom gait — is it more of a careful dance or a happy sprint? Curious to see how a home groom could spark your dog’s signature moves? Let’s chat at mobilepetworks.com or (509) 591-5913!\n\nGroomed by Sadie ✂️",
       "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #BeforeAndAfter #GroomingTransformation #TriCities #TriCitiesDogs",
       "imageIdea": "A before/after side-by-side. TIP: photograph every dog before and after — this is your best-performing content.",
       "prefersPhoto": true,
-      "graphicText": "",
-      "freshCopy": false,
-      "awaitingCopy": true,
-      "image": null,
-      "imageUrl": null,
+      "graphicText": "Careful Tiptoer or Zoom Champion? Your Pup’s Post-Groom Dance",
+      "freshCopy": true,
+      "awaitingCopy": false,
+      "topic": "Exploring dogs' unique movements right after grooming at home",
+      "noveltyReview": {
+        "version": 2,
+        "verdict": "flagged",
+        "slotId": "2026-12-19",
+        "revision": 1,
+        "date": "2026-12-19",
+        "creativeHash": "7795245535891a67088b93061e3f75a2c49eeb8bd3f74490cb55d37e8790580b",
+        "historyHash": "2bec4d25ed94f8c4f1bd3564828aebf635e6517659346aacd55e1ae98e6f5eea",
+        "reviewedAt": "2026-12-18T18:05:53.999Z",
+        "warning": "May repeat the 2026-11-10 post. The candidate caption and headline focus on dogs exhibiting signature movements like careful stepping or joyful zooming post-groom, essentially the same specific premise as the historical post dated 2026-11-10. That post asks about dogs' unique post-groom moves (victory laps, poses, zooms) and celebrates individual signature reactions after grooming. Both share the ",
+        "method": "ai-review"
+      },
+      "freshScene": "Illustrate two dogs side by side: one stepping delicately on a porch with paws gently placed, the other joyfully sprinting with ears flapping and tail high, capturing contrasting post-groom movements in warm, inviting home surroundings.",
+      "postFormat": "two_sides",
+      "supportLines": [
+        "Careful tiptoe: cautious steps post-groom",
+        "Happy zoom: joyful sprints after fresh cut",
+        "Which dance does your dog perform? Share below!"
+      ],
+      "image": "images/generated/2026-12-19-transformation.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/generated/2026-12-19-transformation.jpg",
       "issueNumber": null,
       "status": "planned",
-      "mediaHashes": []
+      "mediaHashes": [
+        "9634c5b79e7e30d5c68fc99df6aa8c686a88e676266d3869d2fecdc200cee1cf",
+        "1837fcdc5de98f1c45330e60f108e849a2d2c26e6828794c16665d82034839ab"
+      ],
+      "mediaSource": "images/photos/transformation/stabler-2026-08-28.jpg",
+      "groomer": "Sadie",
+      "imageSource": "photo",
+      "contentHold": null
     },
     {
       "copyRevision": 1,
@@ -4699,6 +4726,27 @@
       "awaitingCreative": true,
       "creativeAsset": null,
       "illustration": true,
+      "image": null,
+      "imageUrl": null,
+      "issueNumber": null,
+      "status": "planned",
+      "mediaHashes": []
+    },
+    {
+      "copyRevision": 1,
+      "id": "2027-01-16",
+      "date": "2027-01-16",
+      "time": "12:00",
+      "datetimeLocal": "2027-01-16T12:00:00",
+      "pillar": "transformation",
+      "pillarLabel": "Transformation",
+      "caption": "",
+      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #BeforeAndAfter #GroomingTransformation #TriCities #TriCitiesDogs",
+      "imageIdea": "A before/after side-by-side. TIP: photograph every dog before and after — this is your best-performing content.",
+      "prefersPhoto": true,
+      "graphicText": "",
+      "freshCopy": false,
+      "awaitingCopy": true,
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
