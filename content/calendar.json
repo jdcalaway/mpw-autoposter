@@ -4106,8 +4106,8 @@
       ],
       "image": "images/generated/2026-12-19-transformation.jpg",
       "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/generated/2026-12-19-transformation.jpg",
-      "issueNumber": null,
-      "status": "planned",
+      "issueNumber": 127,
+      "status": "pending_approval",
       "mediaHashes": [
         "9634c5b79e7e30d5c68fc99df6aa8c686a88e676266d3869d2fecdc200cee1cf",
         "1837fcdc5de98f1c45330e60f108e849a2d2c26e6828794c16665d82034839ab"
