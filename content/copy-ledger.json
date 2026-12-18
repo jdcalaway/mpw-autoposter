@@ -1223,6 +1223,15 @@
           "Which grooming spot does your dog prefer?"
         ]
       }
+    },
+    {
+      "date": "2026-12-19",
+      "slotId": "2026-12-19",
+      "pillar": "transformation",
+      "day": "2026-12-18",
+      "status": "requesting",
+      "model": "gpt-4.1-mini",
+      "revision": 1
     }
   ],
   "resolvedAuthAttempts": [
