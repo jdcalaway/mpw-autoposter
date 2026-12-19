@@ -1238,9 +1238,22 @@
       "slotId": "2026-12-20",
       "pillar": "booking",
       "day": "2026-12-19",
-      "status": "requesting",
+      "status": "rejected",
       "model": "gpt-4.1-mini",
-      "revision": 1
+      "revision": 1,
+      "httpStatus": null,
+      "reason": "Concept already used: The candidate caption and headline both describe grooming happening right outside the dog's home with no car rides or noisy salons involved, emphasizing calm, personalized care at the dog's own space. The 2026-10-25 booking post caption similarly tells a mini story about the dog greeting the groomer at home, with grooming starting on the familiar porch and resulting in a fresh and relaxed dog at home, highlighting the comfort and calm of mobile grooming in the dog's own space. Both share the specific premise of mobile grooming as a calm, familiar, and comfortable experience done right outside the dog's door, replacing salon visits and car rides, focused on the dog's ease and tailored care. This is the same specific central idea.",
+      "rejectedDraft": {
+        "caption": "The routine’s familiar: the van pulls up, tools at the ready, and there’s a quiet moment where your dog’s porch becomes the perfect little salon. No cars, no waiting rooms—just a calm, steady rhythm of care tailored to your pup’s own space. Ready to try a groom that fits your dog’s day instead of upending it? Give us a call at (509) 591-5913 or visit mobilepetworks.com to discuss making this your pup’s next grooming day.",
+        "headline": "A Groom Right Where Your Dog Feels Most at Ease",
+        "topic": "The everyday ease of professional grooming done at home",
+        "postFormat": "mini_story",
+        "supportLines": [
+          "Grooming happens right outside your dog’s door",
+          "No car rides or unfamiliar noise involved",
+          "Tailored care fits your dog’s own space"
+        ]
+      }
     }
   ],
   "resolvedAuthAttempts": [
