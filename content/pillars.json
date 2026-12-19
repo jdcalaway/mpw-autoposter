@@ -204,6 +204,21 @@
         "#TriCitiesJobs",
         "#GroomerJobs"
       ]
+    },
+    "holiday": {
+      "label": "Holiday",
+      "color": "#0F5132",
+      "soft": "#FFF8EB",
+      "time": "10:00",
+      "prefersPhoto": false,
+      "imageIdea": "A festive branded holiday card. Wording comes from content/holidays.json.",
+      "captions": [
+        "Happy holidays from all of us at Mobile Pet Works!"
+      ],
+      "graphicLines": [
+        "Happy holidays from Mobile Pet Works"
+      ],
+      "tags": []
     }
   }
 }
