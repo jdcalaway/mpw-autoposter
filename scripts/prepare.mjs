@@ -73,10 +73,11 @@ async function openIssues(cfg, cal, history) {
     const body = [
       `**Scheduled:** ${post.datetimeLocal.replace("T", " ")} (${cfg.timezone})`,
       post.illustration ? "**Creative:** AI illustration — not an actual client pet or employee photograph. Check the van branding, animal/groomer details, headline and contact information before approving." : "",
+      post.holiday ? `**Holiday post:** ${post.holiday.name}. Written ahead for this date (content/holidays.json), so it skips the AI writer and originality check. Check the card and caption before approving.` : "",
       post.review ? `**Review source:** ${post.review.sourceUrl}\n**Reviewer:** ${post.review.author} · ${post.review.rating}/5\nVerify the quote and attribution before approving.` : "",
       ...groomerIssueLines(post),
       originalityWarning(post, history) ? `⚠️ **Possible repeat:** ${originalityWarning(post, history)} Give it a thumbs-down to skip it if it feels too similar.` : "",
-      `**Pillar:** ${post.pillarLabel}${post.imageSource === "reel" ? " · 🎬 Reel (video)" : post.imageSource === "graphic" ? " · auto-generated graphic" : post.imageSource === "illustration" ? " · AI campaign artwork" : " · your photo"}`,
+      `**Pillar:** ${post.pillarLabel}${post.imageSource === "reel" ? " · 🎬 Reel (video)" : post.imageSource === "graphic" ? (post.holiday ? " · holiday card" : " · auto-generated graphic") : post.imageSource === "illustration" ? " · AI campaign artwork" : " · your photo"}`,
       "",
       `![preview](${post.imageUrl})`,
       post.mediaType === "reel" ? `\n▶️ **[Watch the Reel](${post.videoUrl})** before approving` : "",

@@ -1,0 +1,313 @@
+{
+  "note": "Holiday posts written ahead. Each one takes its date's slot in the weekly rotation and still needs the owner's thumbs-up on its approval issue. Add the next year's holidays before the last date here passes.",
+  "posts": [
+    {
+      "date": "2026-12-23",
+      "holiday": "Christmas",
+      "theme": "christmas",
+      "time": "10:00",
+      "kicker": "Holiday safety",
+      "headline": "Keep the holiday treats on the human plate",
+      "line": "Chocolate, grapes, raisins, xylitol and cooked bones can all make dogs sick.",
+      "caption": "The holiday spread is for the humans. 🎄 Chocolate, grapes, raisins, sugar-free treats with xylitol, and cooked bones can all make dogs sick. Keep plates out of reach this week, and if your pup gets into something, call your vet right away.\n\nWishing you a merry (and mess-free) Christmas from all of us at Mobile Pet Works! 🐾",
+      "tags": [
+        "#HolidayPetSafety",
+        "#ChristmasDogs"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "holiday": "Christmas Eve",
+      "theme": "christmas",
+      "time": "10:00",
+      "kicker": "Merry Christmas Eve",
+      "headline": "Stockings hung. Cookies out. Dog on patrol.",
+      "line": "From our family to yours",
+      "caption": "Stockings are hung, cookies are out, and someone with four paws is keeping a very close eye on that plate. 🍪🐶\n\nMerry Christmas Eve from our family at Mobile Pet Works to yours. Share a photo of your pup in their holiday best below. We'd love to see them! 🎄",
+      "tags": [
+        "#ChristmasEve",
+        "#ChristmasDogs"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "holiday": "Christmas Day",
+      "theme": "christmas",
+      "time": "09:00",
+      "kicker": "Merry Christmas",
+      "headline": "Thank you for a wonderful year, Tri-Cities",
+      "line": "Wishing you and your pups a merry Christmas",
+      "caption": "Merry Christmas from all of us at Mobile Pet Works! 🎄🐾\n\nThank you for welcoming our groomers to your driveways this year and trusting us with your dogs. We hope your day is full of family, good food, and plenty of puppy snuggles.",
+      "tags": [
+        "#MerryChristmas",
+        "#ChristmasDogs"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "holiday": "New Year's Eve",
+      "theme": "newyear",
+      "time": "12:00",
+      "kicker": "New Year's Eve",
+      "headline": "Fireworks tonight? Help your dog feel safe",
+      "line": "Keep them inside, give them a quiet spot, and check their ID tag.",
+      "caption": "Fireworks are fun for us, but loud bangs can scare a lot of dogs. 🎆 Tonight, keep your pup indoors, set up a quiet room with their bed and a favorite toy, and turn on some music or the TV to soften the noise. It's also a good time to make sure their ID tag and microchip info are up to date.\n\nHappy New Year's Eve from Mobile Pet Works! 🐾",
+      "tags": [
+        "#NewYearsEve",
+        "#FireworksAndPets"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "holiday": "New Year's Day",
+      "theme": "newyear",
+      "time": "10:00",
+      "kicker": "Happy New Year",
+      "headline": "New year. Fresh start. Fresh coat.",
+      "line": "Thank you for a wonderful 2026, Tri-Cities!",
+      "caption": "Happy New Year from Mobile Pet Works! 🎉\n\nThank you for a wonderful 2026, Tri-Cities. We're excited for another year of happy, freshly groomed pups right in your driveway. When your dog is ready for their first groom of 2027, ask about an appointment at mobilepetworks.com. 🐾",
+      "tags": [
+        "#HappyNewYear",
+        "#NewYear2027"
+      ]
+    },
+    {
+      "date": "2027-02-11",
+      "holiday": "Valentine's week",
+      "theme": "valentines",
+      "time": "12:00",
+      "kicker": "Valentine's week",
+      "headline": "Who's your furry valentine?",
+      "line": "Show us the pup who stole your heart",
+      "caption": "Valentine's Day is almost here, and some of us already know exactly who our valentine is. ❤️🐶\n\nDrop a photo of the pup who stole your heart in the comments. We'd love to meet them!",
+      "tags": [
+        "#Valentines",
+        "#DogValentine"
+      ]
+    },
+    {
+      "date": "2027-02-14",
+      "holiday": "Valentine's Day",
+      "theme": "valentines",
+      "time": "10:00",
+      "kicker": "Happy Valentine's Day",
+      "headline": "Unconditional love comes with four paws",
+      "line": "Happy Valentine's Day from Mobile Pet Works",
+      "caption": "Happy Valentine's Day! ❤️ Nobody greets you at the door quite like your dog does.\n\nFrom all of us at Mobile Pet Works, thank you for sharing your pups with us. Give yours an extra treat today (a dog-safe one 😉).",
+      "tags": [
+        "#ValentinesDay",
+        "#DogLove"
+      ]
+    },
+    {
+      "date": "2027-03-17",
+      "holiday": "St. Patrick's Day",
+      "theme": "stpatricks",
+      "time": "10:00",
+      "kicker": "Happy St. Patrick's Day",
+      "headline": "Lucky to groom the best dogs in the Tri-Cities",
+      "line": "No four-leaf clover needed",
+      "caption": "Happy St. Patrick's Day! ☘️ We don't need a four-leaf clover. We're lucky enough to spend our days with the best dogs in the Tri-Cities.\n\nIs your pup wearing green today? Show us in the comments! 🐾",
+      "tags": [
+        "#StPatricksDay",
+        "#LuckyDog"
+      ]
+    },
+    {
+      "date": "2027-03-28",
+      "holiday": "Easter",
+      "theme": "easter",
+      "time": "10:00",
+      "kicker": "Happy Easter",
+      "headline": "Wishing you a peaceful Easter with family",
+      "line": "Keep the chocolate eggs away from curious noses",
+      "caption": "Happy Easter from all of us at Mobile Pet Works! 🐣🌷\n\nIf there's an egg hunt at your house today, keep an eye on the chocolate and candy so curious noses don't find them first. Wishing you a peaceful day with your family.",
+      "tags": [
+        "#HappyEaster",
+        "#EasterDogs"
+      ]
+    },
+    {
+      "date": "2027-05-09",
+      "holiday": "Mother's Day",
+      "theme": "mothersday",
+      "time": "10:00",
+      "kicker": "Happy Mother's Day",
+      "headline": "To every mom, and every dog mom",
+      "line": "Thank you for all the love you give",
+      "caption": "Happy Mother's Day! 💐 To the moms, the dog moms, and everyone who keeps the water bowl full and the treats coming: thank you.\n\nWe hope your day is filled with love, family, and a few slobbery kisses. 🐾",
+      "tags": [
+        "#MothersDay",
+        "#DogMom"
+      ]
+    },
+    {
+      "date": "2027-05-31",
+      "holiday": "Memorial Day",
+      "theme": "memorial",
+      "time": "10:00",
+      "kicker": "Memorial Day",
+      "headline": "Remembering those who gave all",
+      "line": "With gratitude, from Mobile Pet Works",
+      "caption": "This Memorial Day, we pause to remember and honor the men and women who gave their lives serving our country. 🇺🇸\n\nWith gratitude from all of us at Mobile Pet Works.",
+      "tags": [
+        "#MemorialDay",
+        "#Remember"
+      ]
+    },
+    {
+      "date": "2027-06-20",
+      "holiday": "Father's Day",
+      "theme": "fathersday",
+      "time": "10:00",
+      "kicker": "Happy Father's Day",
+      "headline": "To the dads and the dog dads",
+      "line": "Thanks for the walks, the fetch and the secret treats",
+      "caption": "Happy Father's Day to all the dads and dog dads out there! 🐶 Thanks for the long walks, the backyard fetch, and the extra treats you think nobody sees.\n\nEnjoy your day, from all of us at Mobile Pet Works.",
+      "tags": [
+        "#FathersDay",
+        "#DogDad"
+      ]
+    },
+    {
+      "date": "2027-07-03",
+      "holiday": "Fourth of July weekend",
+      "theme": "july4",
+      "time": "12:00",
+      "kicker": "Fireworks weekend",
+      "headline": "Get your dog ready for the Fourth",
+      "line": "A quiet room, a current ID tag, and someone home all help.",
+      "caption": "Fourth of July fireworks are almost here, and lots of dogs find them scary. 🎆 Before tomorrow night, set up a quiet room inside, check that your dog's ID tag and microchip info are current, and plan to have someone home with them if you can.\n\nHave a safe holiday weekend, Tri-Cities! 🐾",
+      "tags": [
+        "#FourthOfJuly",
+        "#FireworksAndPets"
+      ]
+    },
+    {
+      "date": "2027-07-04",
+      "holiday": "Independence Day",
+      "theme": "july4",
+      "time": "10:00",
+      "kicker": "Happy 4th of July",
+      "headline": "Barbecues for us. A cozy, quiet spot for them.",
+      "line": "Keep your pup safe indoors when the fireworks start",
+      "caption": "Happy Fourth of July from Mobile Pet Works! 🇺🇸🎆 Enjoy the barbecues and time with family today, and keep your pup safe and cozy indoors when the fireworks start tonight.",
+      "tags": [
+        "#FourthOfJuly",
+        "#IndependenceDay"
+      ]
+    },
+    {
+      "date": "2027-09-06",
+      "holiday": "Labor Day",
+      "theme": "laborday",
+      "time": "10:00",
+      "kicker": "Happy Labor Day",
+      "headline": "Thank you to everyone who keeps the Tri-Cities running",
+      "line": "Including our own hard-working groomers",
+      "caption": "Happy Labor Day! 🇺🇸 Today we're thankful for everyone who works hard to keep the Tri-Cities running, including our own team of groomers who keep your dogs looking their best all year long.\n\nEnjoy the long weekend, from Mobile Pet Works! 🐾",
+      "tags": [
+        "#LaborDay",
+        "#TriCities"
+      ]
+    },
+    {
+      "date": "2027-10-31",
+      "holiday": "Halloween",
+      "theme": "halloween",
+      "time": "10:00",
+      "kicker": "Happy Halloween",
+      "headline": "Trick or treat? Keep the candy for the humans",
+      "line": "Chocolate and xylitol candy are dangerous for dogs",
+      "caption": "Happy Halloween! 🎃 Is your pup dressing up this year? Show us their costume in the comments!\n\nA quick reminder: keep the candy bowl and wrappers out of reach, since chocolate and sugar-free candy with xylitol are dangerous for dogs. If the doorbell makes your dog anxious, a quiet room can help tonight. 👻",
+      "tags": [
+        "#Halloween",
+        "#HalloweenDogs"
+      ]
+    },
+    {
+      "date": "2027-11-25",
+      "holiday": "Thanksgiving",
+      "theme": "thanksgiving",
+      "time": "10:00",
+      "kicker": "Happy Thanksgiving",
+      "headline": "Thankful for you, and for every dog we groom",
+      "line": "Skip the turkey bones and fatty scraps today",
+      "caption": "Happy Thanksgiving from Mobile Pet Works! 🦃🍂 We're thankful for every family who lets us care for their dogs, and for our groomers who do it with so much care.\n\nIf your pup is begging at the table, skip the turkey bones and rich, fatty scraps. A small bite of plain, boneless turkey is a safer treat.",
+      "tags": [
+        "#Thanksgiving",
+        "#Thankful"
+      ]
+    },
+    {
+      "date": "2027-12-23",
+      "holiday": "Christmas",
+      "theme": "christmas",
+      "time": "12:00",
+      "kicker": "Holiday safety",
+      "headline": "Deck the halls, and dog-proof the tree",
+      "line": "Tinsel, ornaments, cords and wrapped chocolate can tempt curious pups.",
+      "caption": "Deck the halls, and dog-proof the tree! 🎄 Tinsel, ribbon, glass ornaments and light cords can all tempt curious pups, and wrapped chocolate under the tree is easy for a good nose to find. A few minutes of tidying can save a trip to the emergency vet.\n\nHappy Christmas week from Mobile Pet Works! 🐾",
+      "tags": [
+        "#HolidayPetSafety",
+        "#ChristmasTree"
+      ]
+    },
+    {
+      "date": "2027-12-24",
+      "holiday": "Christmas Eve",
+      "theme": "christmas",
+      "time": "10:00",
+      "kicker": "Merry Christmas Eve",
+      "headline": "Dear Santa, I was a very good dog. Mostly.",
+      "line": "Did your pup make the nice list?",
+      "caption": "Dear Santa, I was a very good dog this year. Mostly. (The couch cushion was already like that.) 🎅🐶\n\nMerry Christmas Eve from our family at Mobile Pet Works to yours! Did your pup make the nice list? Tell us in the comments.",
+      "tags": [
+        "#ChristmasEve",
+        "#NiceList"
+      ]
+    },
+    {
+      "date": "2027-12-25",
+      "holiday": "Christmas Day",
+      "theme": "christmas",
+      "time": "09:00",
+      "kicker": "Merry Christmas",
+      "headline": "Peace, joy, and puppy snuggles",
+      "line": "From our whole team at Mobile Pet Works",
+      "caption": "Merry Christmas, Tri-Cities! 🎄 Thank you for another wonderful year of letting us pull up to your homes and care for your dogs. From our whole team at Mobile Pet Works, we hope your day is merry, bright, and full of love. 🐾",
+      "tags": [
+        "#MerryChristmas",
+        "#ChristmasDogs"
+      ]
+    },
+    {
+      "date": "2027-12-31",
+      "holiday": "New Year's Eve",
+      "theme": "newyear",
+      "time": "12:00",
+      "kicker": "New Year's Eve",
+      "headline": "Ringing in 2028? Keep your pup calm and cozy",
+      "line": "A quiet spot, a favorite chew, and their collar on",
+      "caption": "Ringing in 2028 tonight? 🎆 If fireworks scare your dog, give them a quiet spot indoors with their bed, a favorite chew, and some background music. Double-check that their collar and ID tag are on, just in case.\n\nHappy New Year's Eve from Mobile Pet Works!",
+      "tags": [
+        "#NewYearsEve",
+        "#FireworksAndPets"
+      ]
+    },
+    {
+      "date": "2028-01-01",
+      "holiday": "New Year's Day",
+      "theme": "newyear",
+      "time": "10:00",
+      "kicker": "Happy New Year",
+      "headline": "Cheers to a fresh year and fresh coats",
+      "line": "Thank you for a great 2027, Tri-Cities!",
+      "caption": "Happy New Year! 🎉 Thank you for making 2027 such a great year for our team. Here's to another year of happy pups and stress-free grooms right at home. Ask about your dog's first appointment of 2028 at mobilepetworks.com. 🐾",
+      "tags": [
+        "#HappyNewYear",
+        "#NewYear2028"
+      ]
+    }
+  ]
+}

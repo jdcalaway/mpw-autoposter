@@ -138,6 +138,8 @@ const matchedDate = id => String(id || '').split('|')[0];
 // One line for the approval issue, or null when there is nothing to flag.
 export function originalityWarning(post, history, receipt = post.noveltyReview) {
   if (post.review?.verified === true) return null;
+  // Holiday posts use fixed wording written ahead for that date (content/holidays.json).
+  if (post.holiday) return null;
   const local = conceptHoldReason(post, history);
   if (local) return local.replace(/^Concept already used on/, 'A similar idea ran on');
   if (!receipt) return 'The originality check did not run for this post.';

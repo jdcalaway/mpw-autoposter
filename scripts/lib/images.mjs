@@ -63,6 +63,7 @@ export async function resolveImage({ cfg, post, posts = [] }) {
     const relPath = `images/generated/${mediaStem(post)}-${post.pillar}.jpg`;
     await renderGraphic({ cfg, pillar, pillarKey: post.pillar,
       bodyText: post.graphicText || "Grooming that comes to you", review: post.review, postFormat:post.postFormat, supportLines:post.supportLines,
+      holiday: post.holiday,
       variantSeed: mediaStem(post), outPath: join(ROOT, relPath) });
     return { relPath, source: "graphic" };
   }

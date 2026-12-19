@@ -20,7 +20,7 @@ export async function generateCopy({root=ROOT,apiKey,today,checkpoint,writer=wri
  const persist=async()=>{await writeFile(join(root,'content/copy-ledger.json'),JSON.stringify(ledger,null,2)+'\n');await writeFile(join(root,'content/fresh-copy.json'),JSON.stringify(drafts,null,2)+'\n');await checkpoint();};
  const history=()=>combinedHistory(cal.posts,drafts,ledger.attempts,ledger.reviews);
  const savedFor=post=>drafts.find(d=>slotId(d)===slotId(post)&&d.date===post.date&&d.pillar===post.pillar&&revision(d)===revision(post));
- const targets=cal.posts.filter(p=>!p.review&&(testOnly
+ const targets=cal.posts.filter(p=>!p.review&&!p.holiday&&(testOnly
    ? p.isTest&&p.date===today&&['planned','pending_approval'].includes(p.status)
    : !p.isTest&&p.date<=addDays(today,1)&&
      (p.status==='planned'&&p.date>=today||p.status==='pending_approval'&&p.date>=addDays(today,-1))))

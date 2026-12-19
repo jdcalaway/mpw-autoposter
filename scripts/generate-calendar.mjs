@@ -9,6 +9,7 @@ import { creativeDigest, slotId } from './lib/concept-policy.mjs';
 import { loadConfig, loadPillars, loadCalendar, saveCalendar, todayLocal, addDays } from "./lib/util.mjs";
 import { chooseConcept, readContent } from "./lib/campaigns.mjs";
 import { contentHoldReason } from "./lib/content-policy.mjs";
+import { validateHolidays, holidayFor } from "./lib/holidays.mjs";
 import { writeFile } from "node:fs/promises";
 
 function arg(name, fallback) {
@@ -28,6 +29,40 @@ function buildHashtags(pillars, key, area, date) {
   return tags.join(" ");
 }
 
+// Fixed, owner-reviewable wording: no AI writing, AI artwork or originality check.
+function holidayPost({ holiday, pillars, area, prior }) {
+  const p = pillars.pillars.holiday;
+  const tags = [...new Set([...pillars.baseTags, ...holiday.tags,
+    ...buildHashtags(pillars, "holiday", area, holiday.date).split(" ").filter(t => !pillars.baseTags.includes(t))])];
+  return {
+    ...(prior?.supersededIssueNumbers ? {supersededIssueNumbers: prior.supersededIssueNumbers} : {}),
+    copyRevision: prior?.copyRevision || 1,
+    id: holiday.date,
+    date: holiday.date,
+    time: holiday.time,
+    datetimeLocal: `${holiday.date}T${holiday.time}:00`,
+    pillar: "holiday",
+    pillarLabel: `${p.label}: ${holiday.holiday}`,
+    caption: holiday.caption,
+    hashtags: tags.join(" "),
+    imageIdea: p.imageIdea,
+    prefersPhoto: false,
+    graphicText: holiday.headline,
+    holiday: { name: holiday.holiday, theme: holiday.theme, kicker: holiday.kicker, line: holiday.line || "" },
+    conceptId: `holiday-${holiday.date}`,
+    objective: "holiday",
+    freshCopy: false,
+    awaitingCopy: false,
+    forceGraphic: true,
+    illustration: false,
+    creativeAsset: null,
+    image: null,
+    imageUrl: null,
+    issueNumber: null,
+    status: "planned",
+  };
+}
+
 async function main() {
   const cfg = await loadConfig();
   const pillars = await loadPillars();
@@ -40,6 +75,7 @@ async function main() {
   const drafts = await readContent("fresh-copy.json", []);
   const { reviews } = await readContent("reviews.json", { reviews: [] });
   const copyRevisions = await readContent("copy-revisions.json", {});
+  const holidays = validateHolidays(await readContent("holidays.json", { posts: [] }));
   const byDate = new Map(existing.posts.filter(p => !p.isTest).map((p) => [p.date, p]));
   const posts = [];
 
@@ -60,6 +96,12 @@ async function main() {
     const caption = concept?.review ? concept.caption : draft?.caption || "";
 
     const prior = byDate.get(date);
+    const holiday = !override && holidayFor(holidays, date);
+    if (holiday && !(prior && ((prior.status && prior.status !== "planned") || (prior.freshCopy && prior.image)))) {
+      // A holiday post takes this date's slot. A post already in flight stays as it is.
+      posts.push(holidayPost({ holiday, pillars, area, prior }));
+      continue;
+    }
     if (prior && ((prior.status && prior.status !== "planned") || (prior.freshCopy && prior.image))) {
       // A post already in flight (approved/posted/skipped/pending) — leave it be.
       // A refreshed receipt can be attached without changing approved wording.

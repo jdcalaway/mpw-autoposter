@@ -1,5 +1,7 @@
 # Mobile Pet Works — Auto-Poster
 
+**Holiday posts (December 19, 2026):** Festive posts for Christmas, New Year's, Valentine's Day and the other major holidays are written ahead in `content/holidays.json`. On each listed date the holiday post takes that day's slot in the rotation, with a themed holiday card drawn in code (no AI writing or paid artwork). It still needs your thumbs-up like any other post. To change one, edit its entry; add the next year's holidays before the last date in the file passes.
+
 **AI artwork update (October 10, 2026):** Every AI campaign post requires unused artwork. Missing images are generated for upcoming posts; failures or spending limits hold the post. See [current image policy](docs/cloud-ai-images.md).
 
 **Marketing upgrade:** See [the current creative and Google review setup guide](docs/marketing-upgrade.md) for recruiting posts, illustrated ads, rotating backgrounds, and sourced reviews. The weekly rotation and setup details there supersede the original seven-pillar description below.
