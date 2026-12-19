@@ -4062,12 +4062,17 @@
       "image": "images/generated/2026-12-18-hiring.jpg",
       "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/generated/2026-12-18-hiring.jpg",
       "issueNumber": 126,
-      "status": "pending_approval",
+      "status": "posted",
       "mediaHashes": [
         "9e06106a03e2df780fb1d6030673fd1df95a871d9b3e863318e4e4cfe1f959c4"
       ],
       "imageSource": "graphic",
-      "contentHold": null
+      "contentHold": null,
+      "postedAt": "2026-12-18T23:30:18",
+      "results": {
+        "facebook": "1585957798283717_1852107333584583",
+        "instagram": "18028380998716076"
+      }
     },
     {
       "copyRevision": 1,
