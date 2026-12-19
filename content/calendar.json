@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T19:00:14.287Z",
+  "generatedAt": "2026-12-19T20:05:26.492Z",
   "timezone": "America/Los_Angeles",
   "posts": [
     {
@@ -4194,8 +4194,7 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
@@ -4215,8 +4214,7 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
@@ -4224,68 +4222,92 @@
       "date": "2026-12-23",
       "time": "10:00",
       "datetimeLocal": "2026-12-23T10:00:00",
-      "pillar": "booking",
-      "pillarLabel": "Booking CTA",
-      "caption": "",
-      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #BookNow #MobileDogGrooming #DogGroomer #TriCities #TriCitiesDogs",
-      "imageIdea": "The van in a driveway, or a clean graphic with \"Book Now\" + your website.",
+      "pillar": "holiday",
+      "pillarLabel": "Holiday: Christmas",
+      "caption": "The holiday spread is for the humans. 🎄 Chocolate, grapes, raisins, sugar-free treats with xylitol, and cooked bones can all make dogs sick. Keep plates out of reach this week, and if your pup gets into something, call your vet right away.\n\nWishing you a merry (and mess-free) Christmas from all of us at Mobile Pet Works! 🐾",
+      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #HolidayPetSafety #ChristmasDogs #TriCities #TriCitiesDogs",
+      "imageIdea": "A festive branded holiday card. Wording comes from content/holidays.json.",
       "prefersPhoto": false,
-      "graphicText": "",
+      "graphicText": "Keep the holiday treats on the human plate",
+      "holiday": {
+        "name": "Christmas",
+        "theme": "christmas",
+        "kicker": "Holiday safety",
+        "line": "Chocolate, grapes, raisins, xylitol and cooked bones can all make dogs sick."
+      },
+      "conceptId": "holiday-2026-12-23",
+      "objective": "holiday",
       "freshCopy": false,
-      "awaitingCopy": true,
-      "awaitingCreative": true,
+      "awaitingCopy": false,
+      "forceGraphic": true,
+      "illustration": false,
       "creativeAsset": null,
-      "illustration": true,
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
       "id": "2026-12-24",
       "date": "2026-12-24",
-      "time": "12:00",
-      "datetimeLocal": "2026-12-24T12:00:00",
-      "pillar": "transformation",
-      "pillarLabel": "Transformation",
-      "caption": "",
-      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #BeforeAndAfter #GroomingTransformation #TriCities #TriCitiesDogs",
-      "imageIdea": "A before/after side-by-side. TIP: photograph every dog before and after — this is your best-performing content.",
-      "prefersPhoto": true,
-      "graphicText": "",
+      "time": "10:00",
+      "datetimeLocal": "2026-12-24T10:00:00",
+      "pillar": "holiday",
+      "pillarLabel": "Holiday: Christmas Eve",
+      "caption": "Stockings are hung, cookies are out, and someone with four paws is keeping a very close eye on that plate. 🍪🐶\n\nMerry Christmas Eve from our family at Mobile Pet Works to yours. Share a photo of your pup in their holiday best below. We'd love to see them! 🎄",
+      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #ChristmasEve #ChristmasDogs #TriCities #TriCitiesDogs",
+      "imageIdea": "A festive branded holiday card. Wording comes from content/holidays.json.",
+      "prefersPhoto": false,
+      "graphicText": "Stockings hung. Cookies out. Dog on patrol.",
+      "holiday": {
+        "name": "Christmas Eve",
+        "theme": "christmas",
+        "kicker": "Merry Christmas Eve",
+        "line": "From our family to yours"
+      },
+      "conceptId": "holiday-2026-12-24",
+      "objective": "holiday",
       "freshCopy": false,
-      "awaitingCopy": true,
+      "awaitingCopy": false,
+      "forceGraphic": true,
+      "illustration": false,
+      "creativeAsset": null,
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
       "id": "2026-12-25",
       "date": "2026-12-25",
-      "time": "18:00",
-      "datetimeLocal": "2026-12-25T18:00:00",
-      "pillar": "hiring",
-      "pillarLabel": "Groomer careers",
-      "caption": "",
-      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #TriCitiesJobs #GroomerJobs #TriCities #TriCitiesDogs",
-      "imageIdea": "Illustrated recruiting campaign or branded hiring card",
+      "time": "09:00",
+      "datetimeLocal": "2026-12-25T09:00:00",
+      "pillar": "holiday",
+      "pillarLabel": "Holiday: Christmas Day",
+      "caption": "Merry Christmas from all of us at Mobile Pet Works! 🎄🐾\n\nThank you for welcoming our groomers to your driveways this year and trusting us with your dogs. We hope your day is full of family, good food, and plenty of puppy snuggles.",
+      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #MerryChristmas #ChristmasDogs #TriCities #TriCitiesDogs",
+      "imageIdea": "A festive branded holiday card. Wording comes from content/holidays.json.",
       "prefersPhoto": false,
-      "graphicText": "",
+      "graphicText": "Thank you for a wonderful year, Tri-Cities",
+      "holiday": {
+        "name": "Christmas Day",
+        "theme": "christmas",
+        "kicker": "Merry Christmas",
+        "line": "Wishing you and your pups a merry Christmas"
+      },
+      "conceptId": "holiday-2026-12-25",
+      "objective": "holiday",
       "freshCopy": false,
-      "awaitingCopy": true,
-      "awaitingCreative": true,
+      "awaitingCopy": false,
+      "forceGraphic": true,
+      "illustration": false,
       "creativeAsset": null,
-      "illustration": true,
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
@@ -4305,8 +4327,7 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
@@ -4329,8 +4350,7 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
@@ -4353,8 +4373,7 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
@@ -4374,8 +4393,7 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
@@ -4398,8 +4416,7 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
@@ -4407,44 +4424,61 @@
       "date": "2026-12-31",
       "time": "12:00",
       "datetimeLocal": "2026-12-31T12:00:00",
-      "pillar": "transformation",
-      "pillarLabel": "Transformation",
-      "caption": "",
-      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #BeforeAndAfter #GroomingTransformation #TriCities #TriCitiesDogs",
-      "imageIdea": "A before/after side-by-side. TIP: photograph every dog before and after — this is your best-performing content.",
-      "prefersPhoto": true,
-      "graphicText": "",
+      "pillar": "holiday",
+      "pillarLabel": "Holiday: New Year's Eve",
+      "caption": "Fireworks are fun for us, but loud bangs can scare a lot of dogs. 🎆 Tonight, keep your pup indoors, set up a quiet room with their bed and a favorite toy, and turn on some music or the TV to soften the noise. It's also a good time to make sure their ID tag and microchip info are up to date.\n\nHappy New Year's Eve from Mobile Pet Works! 🐾",
+      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #NewYearsEve #FireworksAndPets #TriCities #TriCitiesDogs",
+      "imageIdea": "A festive branded holiday card. Wording comes from content/holidays.json.",
+      "prefersPhoto": false,
+      "graphicText": "Fireworks tonight? Help your dog feel safe",
+      "holiday": {
+        "name": "New Year's Eve",
+        "theme": "newyear",
+        "kicker": "New Year's Eve",
+        "line": "Keep them inside, give them a quiet spot, and check their ID tag."
+      },
+      "conceptId": "holiday-2026-12-31",
+      "objective": "holiday",
       "freshCopy": false,
-      "awaitingCopy": true,
+      "awaitingCopy": false,
+      "forceGraphic": true,
+      "illustration": false,
+      "creativeAsset": null,
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
       "id": "2027-01-01",
       "date": "2027-01-01",
-      "time": "18:00",
-      "datetimeLocal": "2027-01-01T18:00:00",
-      "pillar": "hiring",
-      "pillarLabel": "Groomer careers",
-      "caption": "",
-      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #TriCitiesJobs #GroomerJobs #TriCities #TriCitiesDogs",
-      "imageIdea": "Illustrated recruiting campaign or branded hiring card",
+      "time": "10:00",
+      "datetimeLocal": "2027-01-01T10:00:00",
+      "pillar": "holiday",
+      "pillarLabel": "Holiday: New Year's Day",
+      "caption": "Happy New Year from Mobile Pet Works! 🎉\n\nThank you for a wonderful 2026, Tri-Cities. We're excited for another year of happy, freshly groomed pups right in your driveway. When your dog is ready for their first groom of 2027, ask about an appointment at mobilepetworks.com. 🐾",
+      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #HappyNewYear #NewYear2027 #TriCities #TriCitiesDogs",
+      "imageIdea": "A festive branded holiday card. Wording comes from content/holidays.json.",
       "prefersPhoto": false,
-      "graphicText": "",
+      "graphicText": "New year. Fresh start. Fresh coat.",
+      "holiday": {
+        "name": "New Year's Day",
+        "theme": "newyear",
+        "kicker": "Happy New Year",
+        "line": "Thank you for a wonderful 2026, Tri-Cities!"
+      },
+      "conceptId": "holiday-2027-01-01",
+      "objective": "holiday",
       "freshCopy": false,
-      "awaitingCopy": true,
-      "awaitingCreative": true,
+      "awaitingCopy": false,
+      "forceGraphic": true,
+      "illustration": false,
       "creativeAsset": null,
-      "illustration": true,
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
@@ -4464,8 +4498,7 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
@@ -4488,8 +4521,7 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
@@ -4512,8 +4544,7 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
@@ -4533,8 +4564,7 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
@@ -4557,8 +4587,7 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
@@ -4578,8 +4607,7 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
@@ -4602,8 +4630,7 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
@@ -4623,8 +4650,7 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
@@ -4647,8 +4673,7 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
@@ -4671,8 +4696,7 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
@@ -4692,8 +4716,7 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
@@ -4716,8 +4739,7 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
@@ -4737,8 +4759,7 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
@@ -4761,8 +4782,7 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
@@ -4782,8 +4802,7 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     },
     {
       "copyRevision": 1,
@@ -4806,8 +4825,7 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned",
-      "mediaHashes": []
+      "status": "planned"
     }
   ]
 }
