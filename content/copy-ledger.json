@@ -1732,6 +1732,17 @@
       "verdict": "duplicate",
       "matchedId": "2026-11-10|transformation|1||65d2df22d50533389bbd1d3fbe35eaf64c52231554f9ed29531d31358455265f",
       "reason": "May repeat the 2026-11-10 post. The candidate caption and headline focus on dogs exhibiting signature movements like careful stepping or joyful zooming post-groom, essentially the same specific premise as the historical post dated 2026-11-10. That post asks about dogs' unique post-groom moves (victory laps, poses, zooms) and celebrates individual signature reactions after grooming. Both share the concrete takeaway of observing and celebrating dogs' distinct, characteristic behaviors immediately following grooming, thus the premise is duplicated despite different wording."
+    },
+    {
+      "date": "2026-12-20",
+      "slotId": "2026-12-20",
+      "pillar": "booking",
+      "revision": 1,
+      "day": "2026-12-19",
+      "model": "gpt-4.1-mini",
+      "status": "requesting",
+      "creativeHash": "d42e863366ae2e40eb0f2ef3d5355e090983bd10a3f88ea554162226c07bff33",
+      "historyHash": "859ab1e5b06252c381a79bde9a539294578868905cdec0ffc8220e161b4dbe73"
     }
   ],
   "adjudications": [
