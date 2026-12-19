@@ -960,6 +960,48 @@
       ],
       "referenceSha256": "e154ddfddbac882caeca42cc8346b04f1196c856da5cbcfa98eecf5aaa483259",
       "completedOn": "2026-12-12"
+    },
+    {
+      "id": "post-2026-12-20",
+      "date": "2026-12-19",
+      "provider": "github-openai",
+      "status": "partial",
+      "model": "gpt-image-2",
+      "size": "1536x1024",
+      "quality": "high",
+      "reference": "images/creative/van-reference.jpg",
+      "items": [
+        {
+          "id": "ai-2026-12-20-booking",
+          "freshCopy": true,
+          "targetDate": "2026-12-20",
+          "pillar": "booking",
+          "objective": "booking",
+          "sourceTemplateId": "fresh-copy-2026-12-20",
+          "headline": "A Calm Grooming Moment, Right at Your Doorstep",
+          "caption": "You hear the door open, and it’s not a busy salon but your own quiet driveway. A gentle greeting, a few familiar smells, then the first careful strokes of a trim—right where your dog feels safest. Grooming at home means no disruptions, just a rhythm that fits your dog's comfort and your schedule. Ready to bring this calm experience home? Reach out at (509) 591-5913 or visit mobilepetworks.com to explore appointments in the Tri-Cities.",
+          "style": {
+            "name": "golden-poster",
+            "direction": "Premium mid-century travel-poster illustration with refined screenprint texture, warm golden landscape, blue silhouettes and expressive character design.",
+            "background": "#FFD25A",
+            "ink": "#172E4D",
+            "accent": "#0146A3"
+          },
+          "prompt": "Create new premium landscape social advertising artwork for Mobile Pet Works, mobile dog grooming in Tri-Cities, Washington.\nThe uploaded photo is ONLY a vehicle design reference. Invent a fresh illustration, composition, dog and environment; do not reproduce the photograph or its neighborhood.\nWhen the van is shown, preserve its distinctive elongated white shuttle-bus body, long dark tinted window band, white cab facing right, front passenger doors, blue lower stripe and large blue paw near the rear.\nThe side brand name, if visible, must read MOBILE PET WORKS. Omit the old website and phone lettering from the reference. Do not invent a different logo or vehicle.\nArt direction: Premium mid-century travel-poster illustration with refined screenprint texture, warm golden landscape, blue silhouettes and expressive character design.\nScene: Cozy suburban driveway scene with a grooming van parked quietly, a dog calmly welcoming the groomer at the doorstep, light morning or afternoon sun filtering through trees, evoking a peaceful and personal atmosphere.\nThe separately typeset ad headline will be: A Calm Grooming Moment, Right at Your Doorstep\nCreate illustration only: no headline, contact details, captions, watermarks, badges, prices or extra text in the artwork. The ad typography is added separately below the illustration.\nUse the entire 3:2 landscape canvas. Keep all important subjects within a generous 8% safe margin. Expressive beautiful dogs, correct anatomy and gentle, credible grooming handling.\nClearly crafted illustration, not a documentary photograph or a real employee/customer portrait. No before-and-after comparison, fabricated review, pay/benefit claim, scarcity, guaranteed results or availability. No scissors near faces.",
+          "sourceAsset": "images/creative/cloud/ai-2026-12-20-booking-source.png",
+          "asset": "images/creative/cloud/ai-2026-12-20-booking.jpg",
+          "status": "requesting",
+          "attempts": [
+            {
+              "date": "2026-12-19",
+              "startedAt": "2026-12-19T17:37:07.249Z",
+              "status": "requesting"
+            }
+          ]
+        }
+      ],
+      "assets": [],
+      "referenceSha256": "e154ddfddbac882caeca42cc8346b04f1196c856da5cbcfa98eecf5aaa483259"
     }
   ]
 }
