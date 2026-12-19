@@ -1779,6 +1779,17 @@
           "Tailored care fits your dog’s own space"
         ]
       }
+    },
+    {
+      "date": "2026-12-20",
+      "slotId": "2026-12-20",
+      "pillar": "booking",
+      "revision": 1,
+      "day": "2026-12-19",
+      "model": "gpt-4.1-mini",
+      "status": "requesting",
+      "creativeHash": "ed5517d63909ab89010c2c6a0047573dcfdc1b00741e4f059d8962b791ff8b64",
+      "historyHash": "f1b3fdf680175d12589cf646fa60d844476c2561e9fe8ed61d7c5f227161114e"
     }
   ],
   "adjudications": [
