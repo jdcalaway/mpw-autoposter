@@ -1232,6 +1232,15 @@
       "status": "complete",
       "model": "gpt-4.1-mini",
       "revision": 1
+    },
+    {
+      "date": "2026-12-20",
+      "slotId": "2026-12-20",
+      "pillar": "booking",
+      "day": "2026-12-19",
+      "status": "requesting",
+      "model": "gpt-4.1-mini",
+      "revision": 1
     }
   ],
   "resolvedAuthAttempts": [
