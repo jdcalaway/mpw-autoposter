@@ -432,5 +432,21 @@
     "availableFrom": "2026-12-12",
     "expiresOn": "2027-02-10",
     "batchId": "post-2026-12-13"
+  },
+  {
+    "id": "ai-2026-12-20-booking",
+    "freshCopy": true,
+    "targetDate": "2026-12-20",
+    "pillar": "booking",
+    "objective": "booking",
+    "headline": "A Calm Grooming Moment, Right at Your Doorstep",
+    "caption": "You hear the door open, and it’s not a busy salon but your own quiet driveway. A gentle greeting, a few familiar smells, then the first careful strokes of a trim—right where your dog feels safest. Grooming at home means no disruptions, just a rhythm that fits your dog's comfort and your schedule. Ready to bring this calm experience home? Reach out at (509) 591-5913 or visit mobilepetworks.com to explore appointments in the Tri-Cities.",
+    "asset": "images/creative/cloud/ai-2026-12-20-booking.jpg",
+    "generator": "github-openai",
+    "sourceTemplateId": "fresh-copy-2026-12-20",
+    "createdAt": "2026-12-19",
+    "availableFrom": "2026-12-19",
+    "expiresOn": "2027-02-17",
+    "batchId": "post-2026-12-20"
   }
 ]
