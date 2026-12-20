@@ -102,6 +102,25 @@ test('a job ad that leaves out the form address gets it added, not rejected',asy
  assert.equal(withApplyLink(withLink,hp,biz),withLink);
  assert.equal(withApplyLink(noLink,{...hp,pillar:'booking'},biz),noLink);
 });
+test('a job ad that leaves out the pay gets the pay line added ahead of the form link',()=>{
+ const hiring={pay:'40% commission plus tips',applyUrl:'https://docs.google.com/forms/d/e/TESTFORM/viewform'};
+ const biz={name:'Mobile Pet Works',website:'mobilepetworks.com',phone:'(509) 591-5913',hiring};
+ const hp={id:'2026-12-21',date:'2026-12-21',pillar:'hiring',status:'planned',awaitingCopy:true};
+ // Wording close to the Dec 20 try that was rejected for leaving out the pay.
+ const noPay={postFormat:'job_ad',supportLines:['40% commission plus tips','Full-time, Monday to Saturday','Apply online: short form link'],
+  caption:`Take your grooming craft to the road with Mobile Pet Works! Work full-time Monday to Saturday in a fully equipped van. We need 2+ years of experience and a valid Washington driver's license. Ready to hit the road? Apply online with our short form today: ${hiring.applyUrl}`,
+  headline:'Hiring Mobile Dog Groomer in Tri-Cities, WA',topic:'Hiring groomers: Mobile Dog Groomer role in Tri-Cities, WA',scene:'A clean grooming van parked outside a Tri-Cities home'};
+ assert.throws(()=>validateCopy(noPay,hp,[],biz),/state the pay/);
+ const fixed=withApplyLink(noPay,hp,biz);
+ assert.ok(fixed.caption.includes('Pay: 40% commission plus tips.'));
+ assert.ok(fixed.caption.indexOf('Pay:')<fixed.caption.indexOf(hiring.applyUrl));
+ assert.ok(fixed.caption.trimEnd().endsWith(hiring.applyUrl));
+ // Missing both: pay, then the link, still ending on how to apply.
+ const neither=withApplyLink({...noPay,caption:'Mobile Pet Works is hiring a mobile dog groomer in the Tri-Cities. Apply with our short form.'},hp,biz);
+ assert.ok(neither.caption.endsWith(`Pay: 40% commission plus tips.\n\nApply here: ${hiring.applyUrl}`));
+ // Booking posts are never touched.
+ assert.equal(withApplyLink(noPay,{...hp,pillar:'booking'},biz),noPay);
+});
 test('hiring facts reach the writer only for hiring posts',async()=>{
  const biz={name:'Mobile Pet Works',hiring:{pay:'40% commission plus tips'}};
  const seen=[];const fetchImpl=async(url,options)=>{seen.push(JSON.parse(JSON.parse(options.body).messages[1].content));return Response.json({choices:[{finish_reason:'stop',message:{content:JSON.stringify(draft)}}]});};
