@@ -1329,6 +1329,15 @@
           "Apply online: short form link"
         ]
       }
+    },
+    {
+      "date": "2026-12-21",
+      "slotId": "2026-12-21",
+      "pillar": "hiring",
+      "day": "2026-12-20",
+      "status": "requesting",
+      "model": "gpt-4.1-mini",
+      "revision": 2
     }
   ],
   "resolvedAuthAttempts": [
