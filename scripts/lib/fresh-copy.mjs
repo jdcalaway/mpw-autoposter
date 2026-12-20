@@ -35,6 +35,13 @@ export function copyBlock(attempts, date, today, revision = 1, slot = date) {
   if (attempts.some(a=>slotId(a)===slot && a.day===today && !['auth_error','rejected'].includes(a.status) && (a.revision||1)===revision)) return 'Already attempted this post today.';
   return null;
 }
+// The writer sometimes says "apply with our short form" but leaves the form's address out.
+// The address is a fixed fact, so add it in code rather than spend a writing try on it.
+export function withApplyLink(draft, post, business = {}) {
+  const applyUrl = post?.pillar === 'hiring' ? String(business?.hiring?.applyUrl || '') : '';
+  if (!applyUrl || typeof draft?.caption !== 'string' || draft.caption.includes(applyUrl)) return draft;
+  return {...draft, caption: `${draft.caption.trimEnd()}\n\nApply here: ${applyUrl}`};
+}
 export function validateCopy(draft, post, history, business = {}) {
   for (const [key,max] of [['caption',900],['headline',70],['topic',160],['scene',400]]) {
     if (typeof draft[key] !== 'string' || !draft[key].trim() || draft[key].length > max) throw new Error(`Invalid fresh ${key}.`);
@@ -117,7 +124,7 @@ export async function writeFreshCopy({post, history, business, apiKey, rejection
   const result=await response.json();
   const choice=result.choices?.[0];
   if(choice?.finish_reason!=='stop'||choice.message?.refusal) throw new Error('Writer did not return a complete draft.');
-  const draft=JSON.parse(choice.message.content);
+  const draft=withApplyLink(JSON.parse(choice.message.content),post,business);
   try { return validateCopy(draft,post,history,business); }
   catch(error) { error.code='CONTENT_REJECTED'; error.rejectedDraft={caption:draft.caption,headline:draft.headline,topic:draft.topic,postFormat:draft.postFormat,supportLines:draft.supportLines}; throw error; }
 }
