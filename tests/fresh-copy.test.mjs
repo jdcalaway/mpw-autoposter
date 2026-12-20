@@ -5,7 +5,7 @@ import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {execFileSync} from 'node:child_process';
 import {ROOT} from '../scripts/lib/util.mjs';
-import {writeFreshCopy,validateCopy,copyBlock} from '../scripts/lib/fresh-copy.mjs';
+import {writeFreshCopy,validateCopy,copyBlock,withApplyLink} from '../scripts/lib/fresh-copy.mjs';
 import {generateCopy} from '../scripts/generate-copy.mjs';
 const reviewer=async()=>({verdict:'original',matchedId:'',reason:'Distinct idea.'});
 const post={id:'2026-10-20',date:'2026-10-20',pillar:'tip',status:'planned',awaitingCopy:true};
@@ -84,6 +84,23 @@ test('hiring posts must be direct job ads with the confirmed pay and the form li
  const bp={id:'2026-11-29',date:'2026-11-29',pillar:'booking',status:'planned',awaitingCopy:true};
  const book={...ad,postFormat:'punchline',caption:`Book at mobilepetworks.com ${hiring.applyUrl}`,topic:'Weekend booking reminder',headline:'Book your groom'};
  assert.throws(()=>validateCopy(book,bp,[],biz),/external link/);
+});
+test('a job ad that leaves out the form address gets it added, not rejected',async()=>{
+ const hiring={pay:'40% commission plus tips',applyUrl:'https://docs.google.com/forms/d/e/TESTFORM/viewform'};
+ const biz={name:'Mobile Pet Works',website:'mobilepetworks.com',phone:'(509) 591-5913',hiring};
+ const hp={id:'2026-12-21',date:'2026-12-21',pillar:'hiring',status:'planned',awaitingCopy:true};
+ // Wording close to the Dec 21 drafts that were rejected three times for the missing link.
+ const noLink={postFormat:'job_ad',supportLines:['40% commission plus tips','Full-time, Monday to Saturday','Apply online: short form link'],
+  caption:"We're seeking a seasoned Mobile Dog Groomer to join our Tri-Cities team! You'll groom Monday through Saturday and earn 40% commission plus tips. Requirements include 2+ years of grooming experience and a valid Washington driver's license. Apply online now with our short form.",
+  headline:'Hiring Mobile Dog Groomer in Tri-Cities, WA',topic:'Hiring groomers: Mobile Dog Groomer role in Tri-Cities, WA',scene:'A clean grooming van parked outside a Tri-Cities home'};
+ const fetchImpl=async()=>Response.json({choices:[{finish_reason:'stop',message:{content:JSON.stringify(noLink)}}]});
+ const written=await writeFreshCopy({post:hp,history:[],business:biz,apiKey:'fixture',fetchImpl});
+ assert.ok(written.caption.startsWith(noLink.caption));
+ assert.ok(written.caption.endsWith(`Apply here: ${hiring.applyUrl}`));
+ // A caption that already has the link is left alone, and other pillars never get it.
+ const withLink={...noLink,caption:`${noLink.caption} ${hiring.applyUrl}`};
+ assert.equal(withApplyLink(withLink,hp,biz),withLink);
+ assert.equal(withApplyLink(noLink,{...hp,pillar:'booking'},biz),noLink);
 });
 test('hiring facts reach the writer only for hiring posts',async()=>{
  const biz={name:'Mobile Pet Works',hiring:{pay:'40% commission plus tips'}};
