@@ -1357,7 +1357,7 @@
       "slotId": "2026-12-21",
       "pillar": "hiring",
       "day": "2026-12-21",
-      "status": "requesting",
+      "status": "complete",
       "model": "gpt-4.1-mini",
       "revision": 3
     }
