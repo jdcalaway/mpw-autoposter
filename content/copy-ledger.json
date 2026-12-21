@@ -1366,9 +1366,22 @@
       "slotId": "2026-12-22",
       "pillar": "transformation",
       "day": "2026-12-21",
-      "status": "requesting",
+      "status": "rejected",
       "model": "gpt-4.1-mini",
-      "revision": 1
+      "revision": 1,
+      "httpStatus": null,
+      "reason": "Concept already used: The candidate caption and headline both focus on observing the subtle, personal signs dogs give after grooming that indicate they feel fresh and comfortable, such as head tilts or a calm sigh. This matches closely the specific premise and takeaway of historical content dated 2026-12-15 (ID: 1a798d8ec01ac0dc8866e8cbde27c78351b789306f0f3e02f5d47a47998bfde4) which asks about the dog's quiet 'I feel fresh' move after grooming and highlights subtle physical and emotional changes dogs show at home after grooming.",
+      "rejectedDraft": {
+        "caption": "Ever caught your pup pausing to \"check in\" mid-groom, like they’re silently approving the work? That little moment—when they tilt their head or settle into a calm sigh—can tell you everything about how grooming really touches their day. It’s more than a clean look; it’s a tiny, quiet reset nestled between familiar scents and gentle hands. What’s a subtle sign your dog gives during or after grooming that says, \"Yep, this feels good\"? Share below! Curious to see your dog’s unique glow-up? Book at mobilepetworks.com or call (509) 591-5913.",
+        "headline": "What’s Your Dog’s Quiet “This Feels Good” Groom Moment?",
+        "topic": "Recognizing subtle dog reactions that show comfort during grooming",
+        "postFormat": "question",
+        "supportLines": [
+          "Calm sighs or relaxed head tilts?",
+          "Gentle pauses during grooming?",
+          "What’s your dog’s comfort signal?"
+        ]
+      }
     }
   ],
   "resolvedAuthAttempts": [
