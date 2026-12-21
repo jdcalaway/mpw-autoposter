@@ -1308,5 +1308,35 @@
     "revision": 3,
     "model": "gpt-4.1-mini",
     "createdAt": "2026-12-21T16:23:03.383Z"
+  },
+  {
+    "caption": "Have you noticed how a dog’s posture changes once grooming is over? Sometimes it’s a subtle shift—a looser shoulder, a little tail wag without prompting, or a gentle stretch that wasn’t there before. These quiet signals say more than any flashy before-and-after photo. They tell us grooming is about making dogs feel balanced in how they carry themselves every day, not just about looking neat. What’s a small but unmistakable sign your dog feels different after a grooming session? Share your observations! When you’re ready, book a visit at mobilepetworks.com or call (509) 591-5913 to see what this gentle transformation feels like at home.",
+    "headline": "What’s Your Dog’s Quiet Body Language Change After Grooming?",
+    "topic": "Observing subtle physical shifts in dogs after grooming",
+    "scene": "Illustration of a dog in relaxed posture next to a grooming van, showing gentle body language changes like a tail wag or stretch, with a calm neighborhood background.",
+    "postFormat": "question",
+    "supportLines": [
+      "Tail wags or loose body posture?",
+      "Gentle stretches or relaxed shoulders?",
+      "What subtle signs does your dog show?"
+    ],
+    "noveltyReview": {
+      "version": 2,
+      "verdict": "flagged",
+      "slotId": "2026-12-22",
+      "revision": 1,
+      "date": "2026-12-22",
+      "creativeHash": "cc4b9c820ec837c2538cab64979a4fdb4f584432250afccdca73e0f24c53fda5",
+      "historyHash": "eba89dc42fb64ebfa71fafcfc67d667b1c4ff724930c52691c98e51225717ac7",
+      "reviewedAt": "2026-12-21T16:23:28.489Z",
+      "warning": "A similar idea ran on 2026-11-04: post-groom-behavior."
+    },
+    "date": "2026-12-22",
+    "slotId": "2026-12-22",
+    "isTest": false,
+    "pillar": "transformation",
+    "revision": 1,
+    "model": "gpt-4.1-mini",
+    "createdAt": "2026-12-21T16:23:28.489Z"
   }
 ]
