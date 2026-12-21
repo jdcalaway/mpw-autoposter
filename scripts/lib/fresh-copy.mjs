@@ -35,12 +35,25 @@ export function copyBlock(attempts, date, today, revision = 1, slot = date) {
   if (attempts.some(a=>slotId(a)===slot && a.day===today && !['auth_error','rejected'].includes(a.status) && (a.revision||1)===revision)) return 'Already attempted this post today.';
   return null;
 }
-// The writer sometimes says "apply with our short form" but leaves the form's address out.
-// The address is a fixed fact, so add it in code rather than spend a writing try on it.
+// The writer sometimes leaves a fixed job fact out of a job ad: the form's address
+// ("apply with our short form") or the pay. Both are fixed facts, so add them in
+// code rather than spend a writing try on them.
 export function withApplyLink(draft, post, business = {}) {
-  const applyUrl = post?.pillar === 'hiring' ? String(business?.hiring?.applyUrl || '') : '';
-  if (!applyUrl || typeof draft?.caption !== 'string' || draft.caption.includes(applyUrl)) return draft;
-  return {...draft, caption: `${draft.caption.trimEnd()}\n\nApply here: ${applyUrl}`};
+  if (post?.pillar !== 'hiring' || typeof draft?.caption !== 'string') return draft;
+  const hiring = business?.hiring || {};
+  const applyUrl = String(hiring.applyUrl || '');
+  const pay = String(hiring.pay || '');
+  const payRate = pay.match(/\d+%/)?.[0];
+  let caption = draft.caption.trimEnd();
+  if (payRate && pay && !caption.includes(payRate)) {
+    const payLine = `Pay: ${pay.replace(/\.$/, '')}.`;
+    const at = applyUrl ? caption.indexOf(applyUrl) : -1;
+    // Put the pay ahead of the sentence that carries the form link, so the ad still ends on how to apply.
+    const cut = at < 0 ? -1 : Math.max(caption.lastIndexOf('. ', at), caption.lastIndexOf('! ', at), caption.lastIndexOf('? ', at), caption.lastIndexOf('\n', at));
+    caption = cut < 0 ? `${caption}\n\n${payLine}` : `${caption.slice(0, cut + 1).trimEnd()}\n\n${payLine}\n\n${caption.slice(cut + 1).trimStart()}`;
+  }
+  if (applyUrl && !caption.includes(applyUrl)) caption = `${caption}\n\nApply here: ${applyUrl}`;
+  return caption === draft.caption ? draft : {...draft, caption};
 }
 export function validateCopy(draft, post, history, business = {}) {
   for (const [key,max] of [['caption',900],['headline',70],['topic',160],['scene',400]]) {
