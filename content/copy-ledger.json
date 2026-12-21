@@ -1890,6 +1890,17 @@
       "verdict": "duplicate",
       "matchedId": "2026-10-25|booking|1||b8b299e347b4402590a9efb9698cecbaf0be06d44ace1c320d153220d286ef17",
       "reason": "May repeat the 2026-10-25 post. Both the candidate and history post 2026-10-25 are mini stories about grooming at home that emphasize the calm, familiar, personal experience of the dog being groomed at home rather than at a busy salon, with a focus on grooming starting in the dog's own safe space, the lack of car rides, and the relaxed visits tailored to dogs' comfort. The headline and caption narratives both describe the home environment transforming grooming into a calm moment for dogs, addressing the dog's mood and comfort outside their door. This specific central premise and story are substantially the same."
+    },
+    {
+      "date": "2026-12-21",
+      "slotId": "2026-12-21",
+      "pillar": "hiring",
+      "revision": 3,
+      "day": "2026-12-21",
+      "model": "gpt-4.1-mini",
+      "status": "requesting",
+      "creativeHash": "e0d60084b33b069fb59134e87c1d42e573ab4c805f9c1b8780203c7ff119330a",
+      "historyHash": "f995418da50b8d50df506c318909c73b2d27bd8286cd340a40c1b9a88e2cb3e7"
     }
   ],
   "adjudications": [
