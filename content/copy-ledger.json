@@ -1913,6 +1913,17 @@
       "verdict": "original",
       "matchedId": "",
       "reason": "The candidate caption and content is a straightforward job ad for a full-time Mobile Dog Groomer position in the Tri-Cities area with specifics about experience, schedule, pay, and application link. The historical archive contains no job ads with the exact same hiring details or format. Although there are many hiring posts about mobile groomers, none share the same specific details (40% commission plus tips pay, Monday-Saturday schedule, 2+ years experience, location, van-based grooming, online application form) in the precise job ad style. No historical post duplicates this exact specific recruitment message or format."
+    },
+    {
+      "date": "2026-12-22",
+      "slotId": "2026-12-22",
+      "pillar": "transformation",
+      "revision": 1,
+      "day": "2026-12-21",
+      "model": "gpt-4.1-mini",
+      "status": "requesting",
+      "creativeHash": "22c6e38a9303b7a3ddd0cea9981449fab956ec15a8bd626059a3f0708cf2a702",
+      "historyHash": "3f3758a6befd6592abbedfeb890a04d2488ac37a1772e64bcda4274d765a7f23"
     }
   ],
   "adjudications": [
