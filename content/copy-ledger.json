@@ -1898,9 +1898,12 @@
       "revision": 3,
       "day": "2026-12-21",
       "model": "gpt-4.1-mini",
-      "status": "requesting",
+      "status": "complete",
       "creativeHash": "e0d60084b33b069fb59134e87c1d42e573ab4c805f9c1b8780203c7ff119330a",
-      "historyHash": "f995418da50b8d50df506c318909c73b2d27bd8286cd340a40c1b9a88e2cb3e7"
+      "historyHash": "f995418da50b8d50df506c318909c73b2d27bd8286cd340a40c1b9a88e2cb3e7",
+      "verdict": "original",
+      "matchedId": "",
+      "reason": "The candidate caption and content is a straightforward job ad for a full-time Mobile Dog Groomer position in the Tri-Cities area with specifics about experience, schedule, pay, and application link. The historical archive contains no job ads with the exact same hiring details or format. Although there are many hiring posts about mobile groomers, none share the same specific details (40% commission plus tips pay, Monday-Saturday schedule, 2+ years experience, location, van-based grooming, online application form) in the precise job ad style. No historical post duplicates this exact specific recruitment message or format."
     }
   ],
   "adjudications": [
