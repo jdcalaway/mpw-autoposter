@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:32:30.078Z",
+  "generatedAt": "2026-12-21T16:23:30.259Z",
   "timezone": "America/Los_Angeles",
   "posts": [
     {
@@ -4184,27 +4184,53 @@
       }
     },
     {
-      "copyRevision": 2,
+      "copyRevision": 3,
       "id": "2026-12-21",
       "date": "2026-12-21",
       "time": "18:00",
       "datetimeLocal": "2026-12-21T18:00:00",
       "pillar": "hiring",
       "pillarLabel": "Groomer careers",
-      "caption": "",
+      "caption": "Mobile Pet Works is looking for a full-time Mobile Dog Groomer in the Tri-Cities area! If you have over 2 years of grooming experience, enjoy working one-on-one, and have a valid Washington driver's license, this could be your next move. You'll work Monday to Saturday, grooming dogs right at their homes from our fully equipped van. We take care of booking, so you can focus on honing your craft. Ready to ride along and style on wheels? Apply now with our short online form.\n\nPay: 40% commission plus tips.\n\nApply here: https://docs.google.com/forms/d/e/1FAIpQLScMPLC9fDGcR0McxfOrfhEoPH3rwr82XPtQJoIue56WkpUZMA/viewform",
       "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #TriCitiesJobs #GroomerJobs #TriCities #TriCitiesDogs",
       "imageIdea": "Illustrated recruiting campaign or branded hiring card",
       "prefersPhoto": false,
-      "graphicText": "",
-      "freshCopy": false,
-      "awaitingCopy": true,
-      "awaitingCreative": true,
+      "graphicText": "Join Our Team as a Mobile Dog Groomer in Tri-Cities",
+      "freshCopy": true,
+      "awaitingCopy": false,
+      "topic": "Hiring groomers: Mobile Dog Groomer role in Tri-Cities, WA",
+      "noveltyReview": {
+        "version": 2,
+        "verdict": "original",
+        "slotId": "2026-12-21",
+        "revision": 3,
+        "date": "2026-12-21",
+        "creativeHash": "e0d60084b33b069fb59134e87c1d42e573ab4c805f9c1b8780203c7ff119330a",
+        "historyHash": "f995418da50b8d50df506c318909c73b2d27bd8286cd340a40c1b9a88e2cb3e7",
+        "reviewedAt": "2026-12-21T16:23:02.154Z",
+        "method": "ai-review"
+      },
+      "freshScene": "Illustration of a grooming van parked outside a home with a groomer waving at a happy dog on the porch, surrounded by a friendly neighborhood street scene with houses and trees.",
+      "awaitingCreative": false,
       "creativeAsset": null,
-      "illustration": true,
-      "image": null,
-      "imageUrl": null,
+      "illustration": false,
+      "postFormat": "job_ad",
+      "supportLines": [
+        "40% commission plus tips",
+        "Full-time, Monday to Saturday",
+        "Apply online: short form link"
+      ],
+      "conceptId": null,
+      "forceGraphic": true,
+      "image": "images/generated/2026-12-21-hiring.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/generated/2026-12-21-hiring.jpg",
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": [
+        "62edde7a454cf5ce71dd6e70aca692c934192ca10add71cecc37137a3516bb27"
+      ],
+      "imageSource": "graphic",
+      "contentHold": null
     },
     {
       "copyRevision": 1,
@@ -4214,17 +4240,44 @@
       "datetimeLocal": "2026-12-22T12:00:00",
       "pillar": "transformation",
       "pillarLabel": "Transformation",
-      "caption": "",
+      "caption": "Have you noticed how a dog’s posture changes once grooming is over? Sometimes it’s a subtle shift—a looser shoulder, a little tail wag without prompting, or a gentle stretch that wasn’t there before. These quiet signals say more than any flashy before-and-after photo. They tell us grooming is about making dogs feel balanced in how they carry themselves every day, not just about looking neat. What’s a small but unmistakable sign your dog feels different after a grooming session? Share your observations! When you’re ready, book a visit at mobilepetworks.com or call (509) 591-5913 to see what this gentle transformation feels like at home.\n\nGroomed by Sidney ✂️",
       "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #TransformationTuesday #BeforeAndAfter #GroomingTransformation #TriCities #TriCitiesDogs",
       "imageIdea": "A before/after side-by-side. TIP: photograph every dog before and after — this is your best-performing content.",
       "prefersPhoto": true,
-      "graphicText": "",
-      "freshCopy": false,
-      "awaitingCopy": true,
-      "image": null,
-      "imageUrl": null,
+      "graphicText": "What’s Your Dog’s Quiet Body Language Change After Grooming?",
+      "freshCopy": true,
+      "awaitingCopy": false,
+      "topic": "Observing subtle physical shifts in dogs after grooming",
+      "noveltyReview": {
+        "version": 2,
+        "verdict": "flagged",
+        "slotId": "2026-12-22",
+        "revision": 1,
+        "date": "2026-12-22",
+        "creativeHash": "cc4b9c820ec837c2538cab64979a4fdb4f584432250afccdca73e0f24c53fda5",
+        "historyHash": "eba89dc42fb64ebfa71fafcfc67d667b1c4ff724930c52691c98e51225717ac7",
+        "reviewedAt": "2026-12-21T16:23:28.489Z",
+        "warning": "A similar idea ran on 2026-11-04: post-groom-behavior."
+      },
+      "freshScene": "Illustration of a dog in relaxed posture next to a grooming van, showing gentle body language changes like a tail wag or stretch, with a calm neighborhood background.",
+      "postFormat": "question",
+      "supportLines": [
+        "Tail wags or loose body posture?",
+        "Gentle stretches or relaxed shoulders?",
+        "What subtle signs does your dog show?"
+      ],
+      "image": "images/generated/2026-12-22-transformation.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/generated/2026-12-22-transformation.jpg",
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": [
+        "54e25ce448f9a34ab5bd1160f4bc10f987a4bb759f00a495d5bb859e8d1a13c0",
+        "df415845c4d6e30ed44f518e12e91c2d14c0c2b4261e99705dd004988bc02e68"
+      ],
+      "mediaSource": "images/photos/transformation/tucker-2026-08-27.jpg",
+      "groomer": "Sidney",
+      "imageSource": "photo",
+      "contentHold": null
     },
     {
       "copyRevision": 1,
@@ -4255,7 +4308,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4286,7 +4340,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4317,7 +4372,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4337,7 +4393,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4360,7 +4417,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4383,7 +4441,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4403,7 +4462,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4426,7 +4486,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4457,7 +4518,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4488,7 +4550,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4508,7 +4571,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4531,7 +4595,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4554,7 +4619,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4574,7 +4640,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4597,7 +4664,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4617,7 +4685,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4640,7 +4709,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4660,7 +4730,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4683,7 +4754,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4706,7 +4778,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4726,7 +4799,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4749,7 +4823,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4769,7 +4844,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4792,7 +4868,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4812,7 +4889,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4835,7 +4913,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4858,7 +4937,29 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
+    },
+    {
+      "copyRevision": 1,
+      "id": "2027-01-19",
+      "date": "2027-01-19",
+      "time": "12:00",
+      "datetimeLocal": "2027-01-19T12:00:00",
+      "pillar": "transformation",
+      "pillarLabel": "Transformation",
+      "caption": "",
+      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #TransformationTuesday #BeforeAndAfter #GroomingTransformation #TriCities #TriCitiesDogs",
+      "imageIdea": "A before/after side-by-side. TIP: photograph every dog before and after — this is your best-performing content.",
+      "prefersPhoto": true,
+      "graphicText": "",
+      "freshCopy": false,
+      "awaitingCopy": true,
+      "image": null,
+      "imageUrl": null,
+      "issueNumber": null,
+      "status": "planned",
+      "mediaHashes": []
     }
   ]
 }
