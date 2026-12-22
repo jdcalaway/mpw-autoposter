@@ -4274,7 +4274,7 @@
       "image": "images/generated/2026-12-22-transformation.jpg",
       "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/generated/2026-12-22-transformation.jpg",
       "issueNumber": 133,
-      "status": "pending_approval",
+      "status": "posted",
       "mediaHashes": [
         "54e25ce448f9a34ab5bd1160f4bc10f987a4bb759f00a495d5bb859e8d1a13c0",
         "df415845c4d6e30ed44f518e12e91c2d14c0c2b4261e99705dd004988bc02e68"
@@ -4282,7 +4282,12 @@
       "mediaSource": "images/photos/transformation/tucker-2026-08-27.jpg",
       "groomer": "Sidney",
       "imageSource": "photo",
-      "contentHold": null
+      "contentHold": null,
+      "postedAt": "2026-12-22T12:14:06",
+      "results": {
+        "facebook": "1585957798283717_1856697953125521",
+        "instagram": "18205956286380637"
+      }
     },
     {
       "copyRevision": 1,
