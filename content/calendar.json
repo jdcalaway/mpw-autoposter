@@ -4317,8 +4317,8 @@
       "creativeAsset": null,
       "image": "images/generated/2026-12-23-holiday.jpg",
       "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/generated/2026-12-23-holiday.jpg",
-      "issueNumber": null,
-      "status": "planned",
+      "issueNumber": 134,
+      "status": "pending_approval",
       "mediaHashes": [
         "63ddc41d3ac348319ad88e7c07dbe82625d4dc091e46f3b8d05b09e96cc20bd7"
       ],
