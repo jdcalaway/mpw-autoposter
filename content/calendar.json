@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T22:24:05.681Z",
+  "generatedAt": "2026-12-22T20:41:44.168Z",
   "timezone": "America/Los_Angeles",
   "posts": [
     {
@@ -4315,11 +4315,15 @@
       "forceGraphic": true,
       "illustration": false,
       "creativeAsset": null,
-      "image": null,
-      "imageUrl": null,
+      "image": "images/generated/2026-12-23-holiday.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/generated/2026-12-23-holiday.jpg",
       "issueNumber": null,
       "status": "planned",
-      "mediaHashes": []
+      "mediaHashes": [
+        "63ddc41d3ac348319ad88e7c07dbe82625d4dc091e46f3b8d05b09e96cc20bd7"
+      ],
+      "imageSource": "graphic",
+      "contentHold": null
     },
     {
       "copyRevision": 1,
@@ -4965,6 +4969,30 @@
       "graphicText": "",
       "freshCopy": false,
       "awaitingCopy": true,
+      "image": null,
+      "imageUrl": null,
+      "issueNumber": null,
+      "status": "planned",
+      "mediaHashes": []
+    },
+    {
+      "copyRevision": 1,
+      "id": "2027-01-20",
+      "date": "2027-01-20",
+      "time": "10:00",
+      "datetimeLocal": "2027-01-20T10:00:00",
+      "pillar": "booking",
+      "pillarLabel": "Booking CTA",
+      "caption": "",
+      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #BookNow #MobileDogGrooming #DogGroomer #TriCities #TriCitiesDogs",
+      "imageIdea": "The van in a driveway, or a clean graphic with \"Book Now\" + your website.",
+      "prefersPhoto": false,
+      "graphicText": "",
+      "freshCopy": false,
+      "awaitingCopy": true,
+      "awaitingCreative": true,
+      "creativeAsset": null,
+      "illustration": true,
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
