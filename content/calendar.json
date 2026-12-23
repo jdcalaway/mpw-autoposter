@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T20:41:44.168Z",
+  "generatedAt": "2026-12-23T20:28:33.384Z",
   "timezone": "America/Los_Angeles",
   "posts": [
     {
@@ -4356,11 +4356,15 @@
       "forceGraphic": true,
       "illustration": false,
       "creativeAsset": null,
-      "image": null,
-      "imageUrl": null,
+      "image": "images/generated/2026-12-24-holiday.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/generated/2026-12-24-holiday.jpg",
       "issueNumber": null,
       "status": "planned",
-      "mediaHashes": []
+      "mediaHashes": [
+        "bc1e067aba1249d37cdba0d1e67298f7392fe723dac3ba7017c335e857535c74"
+      ],
+      "imageSource": "graphic",
+      "contentHold": null
     },
     {
       "copyRevision": 1,
@@ -4998,6 +5002,27 @@
       "awaitingCreative": true,
       "creativeAsset": null,
       "illustration": true,
+      "image": null,
+      "imageUrl": null,
+      "issueNumber": null,
+      "status": "planned",
+      "mediaHashes": []
+    },
+    {
+      "copyRevision": 1,
+      "id": "2027-01-21",
+      "date": "2027-01-21",
+      "time": "12:00",
+      "datetimeLocal": "2027-01-21T12:00:00",
+      "pillar": "transformation",
+      "pillarLabel": "Transformation",
+      "caption": "",
+      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #BeforeAndAfter #GroomingTransformation #TriCities #TriCitiesDogs",
+      "imageIdea": "A before/after side-by-side. TIP: photograph every dog before and after — this is your best-performing content.",
+      "prefersPhoto": true,
+      "graphicText": "",
+      "freshCopy": false,
+      "awaitingCopy": true,
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
