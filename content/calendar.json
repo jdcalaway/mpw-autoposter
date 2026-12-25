@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T20:28:50.162Z",
+  "generatedAt": "2026-12-25T20:25:36.611Z",
   "timezone": "America/Los_Angeles",
   "posts": [
     {
@@ -4420,18 +4420,45 @@
       "datetimeLocal": "2026-12-26T12:00:00",
       "pillar": "transformation",
       "pillarLabel": "Transformation",
-      "caption": "",
+      "caption": "Every fresh groom carries a little secret: a sniff of newness, a little shimmer in the eyes, and the kind of stretch that says, \"Ah, that hit the spot.\" For your dog, it’s more than just looking neat — it’s about feeling cared for in a way only a groomer’s hands can deliver. Wondering how your pup might celebrate their next visit? Let’s find out at mobilepetworks.com or by calling (509) 591-5913.\n\nGroomed by Kayla ✂️",
       "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #BeforeAndAfter #GroomingTransformation #TriCities #TriCitiesDogs",
       "imageIdea": "A before/after side-by-side. TIP: photograph every dog before and after — this is your best-performing content.",
       "prefersPhoto": true,
-      "graphicText": "",
-      "freshCopy": false,
-      "awaitingCopy": true,
-      "image": null,
-      "imageUrl": null,
+      "graphicText": "That Subtle Freshness Your Dog Shows After Grooming",
+      "freshCopy": true,
+      "awaitingCopy": false,
+      "topic": "The small, personal signs dogs show when they feel fresh after grooming",
+      "noveltyReview": {
+        "version": 2,
+        "verdict": "flagged",
+        "slotId": "2026-12-26",
+        "revision": 1,
+        "date": "2026-12-26",
+        "creativeHash": "9c458b8d9610b94923e85813500193e373472cd922b6e38d80e1a395e0a21d6e",
+        "historyHash": "410b9835e22d9398992ec0ea5b5ea5655d87e35cbced1a7df52c19b11fd03f44",
+        "reviewedAt": "2026-12-25T20:25:33.309Z",
+        "warning": "May repeat the 2026-12-08 post. The candidate caption centers on the subtle, personal signs dogs show after grooming—a sniff of newness, a shimmer in the eyes, and a signature stretch—highlighting how grooming conveys a feeling of care and freshness. It invites dog owners to observe and share their dog's post-groom reactions. This theme and premise are substantially the same as the historical post",
+        "method": "ai-review"
+      },
+      "freshScene": "An illustrated dog stretching in a sunlit corner of a living room, tail wagging gently, with soft grooming tools and a cozy home background suggesting care and calm.",
+      "postFormat": "punchline",
+      "supportLines": [
+        "A content stretch after grooming",
+        "Eyes that sparkle with fresh shine",
+        "Subtle signs of feeling cared for"
+      ],
+      "image": "images/generated/2026-12-26-transformation.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/generated/2026-12-26-transformation.jpg",
       "issueNumber": null,
       "status": "planned",
-      "mediaHashes": []
+      "mediaHashes": [
+        "bc18634f0303133953d1b732a0e21c93d8476b0fee6eef3058a42f5c5e6b4f74",
+        "8fd5690f62fab12735f82711bdf39c69525121d66d2cc818396beced8d7b230a"
+      ],
+      "mediaSource": "images/photos/transformation/stitch-2026-08-27.jpg",
+      "groomer": "Kayla",
+      "imageSource": "photo",
+      "contentHold": null
     },
     {
       "copyRevision": 1,
@@ -5061,6 +5088,27 @@
       "awaitingCreative": true,
       "creativeAsset": null,
       "illustration": true,
+      "image": null,
+      "imageUrl": null,
+      "issueNumber": null,
+      "status": "planned",
+      "mediaHashes": []
+    },
+    {
+      "copyRevision": 1,
+      "id": "2027-01-23",
+      "date": "2027-01-23",
+      "time": "12:00",
+      "datetimeLocal": "2027-01-23T12:00:00",
+      "pillar": "transformation",
+      "pillarLabel": "Transformation",
+      "caption": "",
+      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #BeforeAndAfter #GroomingTransformation #TriCities #TriCitiesDogs",
+      "imageIdea": "A before/after side-by-side. TIP: photograph every dog before and after — this is your best-performing content.",
+      "prefersPhoto": true,
+      "graphicText": "",
+      "freshCopy": false,
+      "awaitingCopy": true,
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
