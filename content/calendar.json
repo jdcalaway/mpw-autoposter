@@ -4400,12 +4400,17 @@
       "image": "images/generated/2026-12-25-holiday.jpg",
       "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/generated/2026-12-25-holiday.jpg",
       "issueNumber": 136,
-      "status": "pending_approval",
+      "status": "posted",
       "mediaHashes": [
         "62afd3e51acddd0994ef959ab1f1a8c0d3bfea1d20d68704fc001482a10f67ea"
       ],
       "imageSource": "graphic",
-      "contentHold": null
+      "contentHold": null,
+      "postedAt": "2026-12-25T09:05:39",
+      "results": {
+        "facebook": "1585957798283717_1860325279429455",
+        "instagram": "18111781160356084"
+      }
     },
     {
       "copyRevision": 1,
