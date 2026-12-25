@@ -1397,9 +1397,22 @@
       "slotId": "2026-12-26",
       "pillar": "transformation",
       "day": "2026-12-25",
-      "status": "requesting",
+      "status": "rejected",
       "model": "gpt-4.1-mini",
-      "revision": 1
+      "revision": 1,
+      "httpStatus": null,
+      "reason": "Topic already used.",
+      "rejectedDraft": {
+        "caption": "That final snip isn’t just about style — it’s the pause where your dog seems to settle, the fur relaxes, and a quiet comfort takes over. It’s a moment only a groomer can craft, right in your own driveway. Curious about your pup’s calm afterglow? Let’s talk about a personalized mobile groom at mobilepetworks.com or call (509) 591-5913.",
+        "headline": "The Final Stroke: Where Grooming Becomes Calm",
+        "topic": "The subtle calming moment at the end of a professional dog groom",
+        "postFormat": "punchline",
+        "supportLines": [
+          "A final brush calms the coat",
+          "Dog visibly relaxes and breathes easy",
+          "Grooming’s quiet charm at home"
+        ]
+      }
     }
   ],
   "resolvedAuthAttempts": [
