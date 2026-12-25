@@ -2013,6 +2013,17 @@
           "What’s your dog’s comfort signal?"
         ]
       }
+    },
+    {
+      "date": "2026-12-26",
+      "slotId": "2026-12-26",
+      "pillar": "transformation",
+      "revision": 1,
+      "day": "2026-12-25",
+      "model": "gpt-4.1-mini",
+      "status": "requesting",
+      "creativeHash": "9c458b8d9610b94923e85813500193e373472cd922b6e38d80e1a395e0a21d6e",
+      "historyHash": "410b9835e22d9398992ec0ea5b5ea5655d87e35cbced1a7df52c19b11fd03f44"
     }
   ],
   "adjudications": [
