@@ -1419,9 +1419,22 @@
       "slotId": "2026-12-26",
       "pillar": "transformation",
       "day": "2026-12-25",
-      "status": "requesting",
+      "status": "rejected",
       "model": "gpt-4.1-mini",
-      "revision": 1
+      "revision": 1,
+      "httpStatus": null,
+      "reason": "Topic already used.",
+      "rejectedDraft": {
+        "caption": "There’s a quiet change you might not notice right away after grooming—a dog’s coat doesn’t just look refreshed, it feels balanced. Skilled groomers adjust every bath and trim to match the unique texture and needs of your dog’s fur. It’s the difference between a wash-and-go and a tailored care routine that keeps your pup’s coat happy long after the visit. Curious how this kind of attention transforms your dog? Let’s chat at mobilepetworks.com or (509) 591-5913.",
+        "headline": "More Than Clean: Groomers Tailor Care to Your Dog’s Coat",
+        "topic": "How professional grooming adjusts to different dog coat types",
+        "postFormat": "punchline",
+        "supportLines": [
+          "Baths tailored to coat texture",
+          "Trims fit fur type and length",
+          "Finishing touches boost coat health"
+        ]
+      }
     }
   ],
   "resolvedAuthAttempts": [
