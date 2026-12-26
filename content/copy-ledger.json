@@ -1466,6 +1466,15 @@
           "Which spot does your dog prefer for grooming?"
         ]
       }
+    },
+    {
+      "date": "2026-12-27",
+      "slotId": "2026-12-27",
+      "pillar": "booking",
+      "day": "2026-12-26",
+      "status": "requesting",
+      "model": "gpt-4.1-mini",
+      "revision": 1
     }
   ],
   "resolvedAuthAttempts": [
