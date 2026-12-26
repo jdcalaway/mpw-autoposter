@@ -1450,9 +1450,22 @@
       "slotId": "2026-12-27",
       "pillar": "booking",
       "day": "2026-12-26",
-      "status": "requesting",
+      "status": "rejected",
       "model": "gpt-4.1-mini",
-      "revision": 1
+      "revision": 1,
+      "httpStatus": null,
+      "reason": "Topic already used.",
+      "rejectedDraft": {
+        "caption": "Is your dog more of a \"porch breeze\" groomer or a \"living room lounge\" fan when it's pampering time? Some pups soak in the fresh neighborhood sounds, while others prefer the cozy warmth of a favorite indoor spot. Both choices bring comfort—they just fit different personalities. Which ambiance makes your dog relax best during grooming? Curious about a visit tailored to their favorite place? Reach out at mobilepetworks.com or call (509) 591-5913 to discuss appointments in your neighborhood.",
+        "headline": "Porch Breeze or Living Room Lounge? Your Dog’s Grooming Preference",
+        "topic": "Choosing your dog’s preferred home grooming spot",
+        "postFormat": "two_sides",
+        "supportLines": [
+          "Porch with fresh air and neighborhood sounds",
+          "Cozy living room with warmth and calm",
+          "Which spot does your dog prefer for grooming?"
+        ]
+      }
     }
   ],
   "resolvedAuthAttempts": [
