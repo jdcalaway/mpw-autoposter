@@ -1477,6 +1477,15 @@
       "revision": 1,
       "httpStatus": 429,
       "reason": "Writing API HTTP 429"
+    },
+    {
+      "date": "2026-12-27",
+      "slotId": "2026-12-27",
+      "pillar": "booking",
+      "day": "2026-12-27",
+      "status": "requesting",
+      "model": "gpt-4.1-mini",
+      "revision": 1
     }
   ],
   "resolvedAuthAttempts": [
