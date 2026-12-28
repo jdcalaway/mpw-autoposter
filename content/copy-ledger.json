@@ -1505,9 +1505,11 @@
       "slotId": "2026-12-28",
       "pillar": "hiring",
       "day": "2026-12-28",
-      "status": "requesting",
+      "status": "held",
       "model": "gpt-4.1-mini",
-      "revision": 1
+      "revision": 1,
+      "httpStatus": 429,
+      "reason": "Writing API HTTP 429"
     }
   ],
   "resolvedAuthAttempts": [
