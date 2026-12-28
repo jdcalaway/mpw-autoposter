@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:27:23.133Z",
+  "generatedAt": "2026-12-28T21:36:41.539Z",
   "timezone": "America/Los_Angeles",
   "posts": [
     {
@@ -5133,6 +5133,26 @@
       "awaitingCreative": true,
       "creativeAsset": null,
       "illustration": true,
+      "image": null,
+      "imageUrl": null,
+      "issueNumber": null,
+      "status": "planned"
+    },
+    {
+      "copyRevision": 1,
+      "id": "2027-01-26",
+      "date": "2027-01-26",
+      "time": "12:00",
+      "datetimeLocal": "2027-01-26T12:00:00",
+      "pillar": "transformation",
+      "pillarLabel": "Transformation",
+      "caption": "",
+      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #TransformationTuesday #BeforeAndAfter #GroomingTransformation #TriCities #TriCitiesDogs",
+      "imageIdea": "A before/after side-by-side. TIP: photograph every dog before and after — this is your best-performing content.",
+      "prefersPhoto": true,
+      "graphicText": "",
+      "freshCopy": false,
+      "awaitingCopy": true,
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
