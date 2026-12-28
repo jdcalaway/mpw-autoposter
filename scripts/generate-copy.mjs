@@ -103,8 +103,8 @@ export async function generateCopy({root=ROOT,apiKey,today,checkpoint,writer=wri
     drafts.push({...draft,noveltyReview,date:post.date,slotId:slotId(post),isTest:!!post.isTest,pillar:post.pillar,revision:revision(post),model:MODEL,createdAt:new Date().toISOString()});
     attempt.status='complete';complete=true;
    }catch(e){
-    attempt.status=e.status===401?'auth_error':e.code==='CONTENT_REJECTED'?'rejected':'held';attempt.httpStatus=e.status||null;
-    reason=e.status?'Writing API HTTP '+e.status:e.message;attempt.reason=reason;
+    attempt.status=e.status===401?'auth_error':e.code==='CONTENT_REJECTED'?'rejected':'held';attempt.httpStatus=e.status||null;if(e.apiCode)attempt.apiCode=e.apiCode;
+    reason=e.status?'Writing API HTTP '+e.status+(e.apiCode?' ('+e.apiCode+')':''):e.message;attempt.reason=reason;
     if(e.rejectedDraft)attempt.rejectedDraft=e.rejectedDraft;
     console.log(post.date+': fresh writing held ('+reason+').');
    }

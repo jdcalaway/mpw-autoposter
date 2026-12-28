@@ -158,3 +158,12 @@ test('every draft held for Nov 28 and Nov 30 passes now',async()=>{
   assert.doesNotThrow(()=>validateCopy(draft,post,history,cfg.business),`${a.date}: ${a.reason}`);
  }
 });
+test('a refused writing request records OpenAI\'s error code and nothing else from the reply',async()=>{
+ const biz={name:'Mobile Pet Works'};
+ const quota=async()=>new Response(JSON.stringify({error:{code:'insufficient_quota',message:'You exceeded your current quota, please check your plan and billing details.'}}),{status:429});
+ await assert.rejects(writeFreshCopy({post,history:[],business:biz,apiKey:'fixture',fetchImpl:quota}),e=>e.status===429&&e.apiCode==='insufficient_quota'&&/HTTP 429 \(insufficient_quota\)/.test(e.message)&&!/billing details/.test(e.message));
+ const odd=async()=>new Response('not json',{status:429});
+ await assert.rejects(writeFreshCopy({post,history:[],business:biz,apiKey:'fixture',fetchImpl:odd}),e=>e.apiCode===null&&/HTTP 429;/.test(e.message));
+ const junk=async()=>new Response(JSON.stringify({error:{code:'see https://evil.example now'}}),{status:429});
+ await assert.rejects(writeFreshCopy({post,history:[],business:biz,apiKey:'fixture',fetchImpl:junk}),e=>e.apiCode===null);
+});
