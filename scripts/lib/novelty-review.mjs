@@ -1,5 +1,6 @@
 import { creativeFields, historyFor, historyId, slotId, knownHook } from './concept-policy.mjs';
 import { sameCopy } from './content-policy.mjs';
+import { apiErrorCode } from './api-error.mjs';
 
 export const REVIEW_MODEL = 'gpt-4.1-mini';
 export const REVIEW_LIMITS = { perDay: 4, perMonth: 100, perDate: 3, maxOutputTokens: 350 };
@@ -60,7 +61,7 @@ export async function reviewNovelty({candidate, history, apiKey, fetchImpl=fetch
       response_format:{type:'json_schema',json_schema:{name:'originality_review',strict:true,schema}},
       messages:[{role:'system',content:instruction},{role:'user',content:data}]})
   });
-  if (!response.ok) throw new Error('Originality review API HTTP '+response.status+'; no raw response logged.');
+  if (!response.ok) { const code = await apiErrorCode(response); throw new Error('Originality review API HTTP '+response.status+(code ? ' ('+code+')' : '')+'; no raw response logged.'); }
   const result = await response.json();
   const choice = result.choices?.[0];
   if (choice?.finish_reason !== 'stop' || choice.message?.refusal) throw new Error('Originality reviewer did not return a complete decision.');
