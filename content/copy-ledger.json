@@ -1558,9 +1558,22 @@
       "slotId": "2026-12-30",
       "pillar": "booking",
       "day": "2026-12-29",
-      "status": "requesting",
+      "status": "rejected",
       "model": "gpt-4.1-mini",
-      "revision": 1
+      "revision": 1,
+      "httpStatus": null,
+      "reason": "Topic already used.",
+      "rejectedDraft": {
+        "caption": "Would your dog pick the open porch or the cozy living room for their grooming session? Some pups thrive with the fresh neighborhood sounds and a breeze, while others prefer the soft, familiar corners inside. Each spot brings its own comfort and calm—what does your dog seem to prefer? Curious about customizing your dog’s next grooming visit around their favorite spot? Reach out at mobilepetworks.com or call (509) 591-5913 to explore options in the Tri-Cities.",
+        "headline": "Porch Breeze or Cozy Living Room? Where Does Your Dog Groom Best?",
+        "topic": "Choosing your dog’s preferred home grooming spot",
+        "postFormat": "two_sides",
+        "supportLines": [
+          "Porch breeze with fresh sights and sounds",
+          "Cozy indoor spots for warmth and calm",
+          "Which spot does your dog prefer? Tell us!"
+        ]
+      }
     }
   ],
   "resolvedAuthAttempts": [
