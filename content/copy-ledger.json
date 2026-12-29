@@ -1527,9 +1527,22 @@
       "slotId": "2026-12-29",
       "pillar": "transformation",
       "day": "2026-12-29",
-      "status": "requesting",
+      "status": "rejected",
       "model": "gpt-4.1-mini",
-      "revision": 1
+      "revision": 1,
+      "httpStatus": null,
+      "reason": "Concept already used: The candidate and historical text both focus on the specific idea that professional grooming involves adjusting bathing, trimming, and finishing techniques to suit the dog's unique coat texture and that this tailored care supports coat health and comfort beyond just making the dog look clean. The candidate caption's detailed checklist ('Adjusts bathing and trimming to your dog’s unique coat texture', 'Rebalances natural oils and removes irritants gently', 'Pays attention to the small details that keep fur smooth and skin happy') closely matches the historical post's claim ('Baths adjusted to coat texture', 'Trims tailored to fur type and length', 'Finishing touches enhance coat health'), and the headlines also align on this same specific premise of professional grooming tailored to coat health. This is a specific, unique claim repeated with different wording but substantially the same central hook and takeaway.",
+      "rejectedDraft": {
+        "caption": "Think grooming is all about the big splash and tidy trim? There's a skillful rhythm to professional grooming that reshapes a dog's day beyond the usual \"before and after.\" It starts with understanding their coat and how each clip, wash, and finish supports health and ease—not just making them look new. \n\nHere’s what professional grooming really does:\n• Adjusts bathing and trimming to your dog’s unique coat texture\n• Rebalances natural oils and removes irritants gently\n• Pays attention to the small details that keep fur smooth and skin happy\n\nCurious about this craft tailored to your pup? Chat with us at mobilepetworks.com or call (509) 591-5913 to book your dog’s next fresh moment.",
+        "headline": "How Groomers Tailor Care for Your Dog’s Coat Health",
+        "topic": "How professional grooming adapts to unique dog coats",
+        "postFormat": "checklist",
+        "supportLines": [
+          "Baths customized for coat type",
+          "Tailored trims enhance fur health",
+          "Attention to coat’s unique needs"
+        ]
+      }
     }
   ],
   "resolvedAuthAttempts": [
