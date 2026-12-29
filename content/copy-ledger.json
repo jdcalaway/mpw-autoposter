@@ -2168,9 +2168,12 @@
       "revision": 1,
       "day": "2026-12-29",
       "model": "gpt-4.1-mini",
-      "status": "requesting",
+      "status": "flagged",
       "creativeHash": "8aef0107a8e1dcd52de6d737d64e52e5555fcc58f5bafd7e31c913a2174ddccd",
-      "historyHash": "094192e385fc107bef9c69f8c17376a5248bf6578e9e9350979d78125ccfe028"
+      "historyHash": "094192e385fc107bef9c69f8c17376a5248bf6578e9e9350979d78125ccfe028",
+      "verdict": "duplicate",
+      "matchedId": "2026-12-10|transformation|1||7b63b1d9484ee6a056b0843ba855a08695eee525afdeca04b3071e5de45bb23f",
+      "reason": "May repeat the 2026-12-10 post. The candidate caption claims that grooming 'resets the story' of a dog's coat by shedding irritants and refreshing the coat texture, highlighting a subtle lived-in softness after professional grooming. This closely matches the historical post dated 2026-12-10 with the headline 'Beyond the Brush: What Grooming Really Does for Your Dog', which explains that grooming removes mats and irritants, boosts comfort, and provides one-on-one care, emphasizing tailored care for the dog's coat. Both articulate that grooming's transformation is more than the cut—it refreshes the coat's condition and dog’s comfort. This is the same specific premise and intended takeaway."
     }
   ],
   "adjudications": [
