@@ -2113,6 +2113,17 @@
       "verdict": "duplicate",
       "matchedId": "2026-12-08|transformation|2||dd01e273e9791ea974d14db14ba68dd7f247b318ebcf87ed157861ba91522a3c",
       "reason": "May repeat the 2026-12-08 post. The candidate caption centers on the subtle, personal signs dogs show after grooming—a sniff of newness, a shimmer in the eyes, and a signature stretch—highlighting how grooming conveys a feeling of care and freshness. It invites dog owners to observe and share their dog's post-groom reactions. This theme and premise are substantially the same as the historical post dated 2026-12-08 with ID dd01e273e9791ea974d14db14ba68dd7f247b318ebcf87ed157861ba91522a3c, which discusses dogs' personal post-groom moments, such as curling up or bouncing, emphasizing the unique, small story of comfort or excitement each groom produces. Both focus on the intimate, subtle transformation and signature behavior dogs show after grooming, making the candidate text a duplicate."
+    },
+    {
+      "date": "2026-12-29",
+      "slotId": "2026-12-29",
+      "pillar": "transformation",
+      "revision": 1,
+      "day": "2026-12-29",
+      "model": "gpt-4.1-mini",
+      "status": "requesting",
+      "creativeHash": "8985201f9cffb521d109a779f73e2ba3c57eb2800584647b311e344ae1aa95c3",
+      "historyHash": "1bf7acad12ed9715f20bf004bfa6e143c541f6f198bb0c98889a8509e0b3937d"
     }
   ],
   "adjudications": [
