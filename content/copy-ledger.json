@@ -2160,6 +2160,17 @@
           "Attention to coat’s unique needs"
         ]
       }
+    },
+    {
+      "date": "2026-12-29",
+      "slotId": "2026-12-29",
+      "pillar": "transformation",
+      "revision": 1,
+      "day": "2026-12-29",
+      "model": "gpt-4.1-mini",
+      "status": "requesting",
+      "creativeHash": "8aef0107a8e1dcd52de6d737d64e52e5555fcc58f5bafd7e31c913a2174ddccd",
+      "historyHash": "094192e385fc107bef9c69f8c17376a5248bf6578e9e9350979d78125ccfe028"
     }
   ],
   "adjudications": [
