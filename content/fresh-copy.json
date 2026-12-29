@@ -1400,5 +1400,36 @@
     "revision": 1,
     "model": "gpt-4.1-mini",
     "createdAt": "2026-12-29T16:10:25.512Z"
+  },
+  {
+    "caption": "Does your pup light up when grooming starts in the backyard, or do they prefer the quiet focus indoors? Some dogs thrive on the gentle bustle and smells of the yard, making grooming feel like part of their day’s adventure. Others tune into the calm and quiet of a cozy corner, where one-on-one attention helps them settle in and feel safe.\n\nWhich atmosphere seems to fit your dog’s vibe? Whether it’s the open-air buzz or peaceful indoor calm, we tailor each visit to your dog’s favorite space. Curious how your dog’s personality shapes their best grooming spot? Call (509) 591-5913 or visit mobilepetworks.com to explore making grooming a naturally comfortable rhythm at home.",
+    "headline": "Backyard Buzz or Quiet Corner? Where Does Your Dog Groom Best?",
+    "topic": "Tailoring mobile grooming to your dog’s favorite home spot",
+    "scene": "An illustration split in two: one side shows a happy dog being groomed in a sunlit backyard with gentle breeze and garden scents; the other side depicts a dog relaxed on a soft blanket in a cozy living room corner, calm and content. Both settings highlight comfort and familiarity at home.",
+    "postFormat": "two_sides",
+    "supportLines": [
+      "Backyard grooming: fresh air and natural scents",
+      "Indoor grooming: calm, quiet, and cozy",
+      "Which fits your dog’s style? Call or visit us!"
+    ],
+    "noveltyReview": {
+      "version": 2,
+      "verdict": "flagged",
+      "slotId": "2026-12-30",
+      "revision": 1,
+      "date": "2026-12-30",
+      "creativeHash": "da9735ac1fa0e0dc906c7cc5fd72009cab60778ca22fac88b9187a729575e83b",
+      "historyHash": "42420740bef116c15c8ef9836191ee14d57ac6aff04ad576267364948dcf7e94",
+      "reviewedAt": "2026-12-29T16:10:49.934Z",
+      "warning": "May repeat the 2026-11-29 post. The candidate caption and headline explore the specific question of where a dog prefers to be groomed at home, comparing a backyard (or porch) environment versus a quiet indoor spot, focusing on tailoring the grooming space to the dog's comfort and personality. This premise of choosing between outdoor (porch/backyard) ambience and indoor calm for grooming at home is",
+      "method": "ai-review"
+    },
+    "date": "2026-12-30",
+    "slotId": "2026-12-30",
+    "isTest": false,
+    "pillar": "booking",
+    "revision": 1,
+    "model": "gpt-4.1-mini",
+    "createdAt": "2026-12-29T16:10:51.110Z"
   }
 ]
