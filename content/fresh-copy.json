@@ -1369,5 +1369,36 @@
     "revision": 1,
     "model": "gpt-4.1-mini",
     "createdAt": "2026-12-25T20:25:34.832Z"
+  },
+  {
+    "caption": "Dogs don’t just wear fur—they carry their history in it. Every grooming session gently resets the story, untangling more than just knots. It’s a quiet transformation: shedding the little irritants and refreshing a coat that's lived through walks, playtime, and sunlit naps. That subtle, lived-in softness after a professional groom is like a signature of care and attention to your pup’s full day, not just the moment under the clippers.\n\nDiscover that feeling for your dog in the Tri-Cities. Book a fresh session at mobilepetworks.com or call (509) 591-5913.",
+    "headline": "More Than a Trim: Grooming Resets Your Dog’s Coat Story",
+    "topic": "Grooming refreshes a dog’s lived-in coat beyond the cut",
+    "scene": "Illustrate a cozy dog with a soft glowing coat surrounded by faint, whimsical traces of past walks, play, and rest, symbolizing the story their fur carries. The setting is a gentle, homey backyard, emphasizing calm and care.",
+    "postFormat": "checklist",
+    "supportLines": [
+      "Removes everyday dirt and irritants",
+      "Refreshes coat texture and softness",
+      "Highlights your dog’s unique coat story"
+    ],
+    "noveltyReview": {
+      "version": 2,
+      "verdict": "flagged",
+      "slotId": "2026-12-29",
+      "revision": 1,
+      "date": "2026-12-29",
+      "creativeHash": "8aef0107a8e1dcd52de6d737d64e52e5555fcc58f5bafd7e31c913a2174ddccd",
+      "historyHash": "094192e385fc107bef9c69f8c17376a5248bf6578e9e9350979d78125ccfe028",
+      "reviewedAt": "2026-12-29T16:10:23.997Z",
+      "warning": "May repeat the 2026-12-10 post. The candidate caption claims that grooming 'resets the story' of a dog's coat by shedding irritants and refreshing the coat texture, highlighting a subtle lived-in softness after professional grooming. This closely matches the historical post dated 2026-12-10 with the headline 'Beyond the Brush: What Grooming Really Does for Your Dog', which explains that grooming r",
+      "method": "ai-review"
+    },
+    "date": "2026-12-29",
+    "slotId": "2026-12-29",
+    "isTest": false,
+    "pillar": "transformation",
+    "revision": 1,
+    "model": "gpt-4.1-mini",
+    "createdAt": "2026-12-29T16:10:25.512Z"
   }
 ]
