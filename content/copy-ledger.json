@@ -2213,9 +2213,12 @@
       "revision": 1,
       "day": "2026-12-29",
       "model": "gpt-4.1-mini",
-      "status": "requesting",
+      "status": "flagged",
       "creativeHash": "da9735ac1fa0e0dc906c7cc5fd72009cab60778ca22fac88b9187a729575e83b",
-      "historyHash": "42420740bef116c15c8ef9836191ee14d57ac6aff04ad576267364948dcf7e94"
+      "historyHash": "42420740bef116c15c8ef9836191ee14d57ac6aff04ad576267364948dcf7e94",
+      "verdict": "duplicate",
+      "matchedId": "2026-11-29|booking|1||af324162f4df378cca1d83cc23258c5f7557dd2e207b765e8aeadba2b87c145c",
+      "reason": "May repeat the 2026-11-29 post. The candidate caption and headline explore the specific question of where a dog prefers to be groomed at home, comparing a backyard (or porch) environment versus a quiet indoor spot, focusing on tailoring the grooming space to the dog's comfort and personality. This premise of choosing between outdoor (porch/backyard) ambience and indoor calm for grooming at home is essentially the same as in historical content 2026-11-29|booking|1, which also asks about dog preference between 'porch breeze during grooming or quick style in the living room' and emphasizes grooming in the dog's preferred home spot. Both communicate the specific central hook of comparing two possible grooming atmospheres (outdoor vs. indoor) at home and tailoring service accordingly."
     }
   ],
   "adjudications": [
