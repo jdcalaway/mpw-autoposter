@@ -2,7 +2,8 @@ import { nextFormat } from './post-formats.mjs';
 import { deduplicateHistory, slotId, creativeFields } from './concept-policy.mjs';
 import { contentHoldReason, sameCopy, isJobAd } from './content-policy.mjs';
 import { apiErrorCode } from './api-error.mjs';
-export const MODEL = 'gpt-4.1-mini';
+// gpt-4.1-mini shuts down Jan 14, 2027; gpt-6-luna is OpenAI's listed replacement.
+export const MODEL = 'gpt-6-luna';
 export const LIMITS = { perDay: 4, perMonth: 100, perDate: 3, maxOutputTokens: 700 };
 // What each post type is for. The writer gets the brief for its pillar, and
 // validateCopy enforces the hard parts (booking ask, no off-pillar hiring copy).
@@ -110,7 +111,7 @@ export async function writeFreshCopy({post, history, business, apiKey, rejection
   const response=await fetchImpl('https://api.openai.com/v1/chat/completions',{
     method:'POST',redirect:'error',signal:AbortSignal.timeout(90000),
     headers:{Authorization:`Bearer ${apiKey}`,'Content-Type':'application/json'},
-    body:JSON.stringify({model:MODEL,store:false,max_completion_tokens:LIMITS.maxOutputTokens,
+    body:JSON.stringify({model:MODEL,store:false,reasoning_effort:'none',max_completion_tokens:LIMITS.maxOutputTokens,
       response_format:{type:'json_schema',json_schema:{name:'fresh_social_post',strict:true,schema}},
       messages:[{role:'system',content:[
         'Write ONE original Facebook/Instagram post for Mobile Pet Works. Never select or paraphrase a stock caption. Read the history and find a meaningfully different specific angle, opening, and message; do not merely swap words in an old post.',
