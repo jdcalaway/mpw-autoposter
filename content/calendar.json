@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T00:04:57.216Z",
+  "generatedAt": "2026-12-29T16:10:52.675Z",
   "timezone": "America/Los_Angeles",
   "posts": [
     {
@@ -4486,7 +4486,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4509,7 +4510,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4519,17 +4521,45 @@
       "datetimeLocal": "2026-12-29T12:00:00",
       "pillar": "transformation",
       "pillarLabel": "Transformation",
-      "caption": "",
+      "caption": "Dogs don’t just wear fur—they carry their history in it. Every grooming session gently resets the story, untangling more than just knots. It’s a quiet transformation: shedding the little irritants and refreshing a coat that's lived through walks, playtime, and sunlit naps. That subtle, lived-in softness after a professional groom is like a signature of care and attention to your pup’s full day, not just the moment under the clippers.\n\nDiscover that feeling for your dog in the Tri-Cities. Book a fresh session at mobilepetworks.com or call (509) 591-5913.\n\nGroomed by Kayla ✂️",
       "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #TransformationTuesday #BeforeAndAfter #GroomingTransformation #TriCities #TriCitiesDogs",
       "imageIdea": "A before/after side-by-side. TIP: photograph every dog before and after — this is your best-performing content.",
       "prefersPhoto": true,
-      "graphicText": "",
-      "freshCopy": false,
-      "awaitingCopy": true,
-      "image": null,
-      "imageUrl": null,
+      "graphicText": "More Than a Trim: Grooming Resets Your Dog’s Coat Story",
+      "freshCopy": true,
+      "awaitingCopy": false,
+      "topic": "Grooming refreshes a dog’s lived-in coat beyond the cut",
+      "noveltyReview": {
+        "version": 2,
+        "verdict": "flagged",
+        "slotId": "2026-12-29",
+        "revision": 1,
+        "date": "2026-12-29",
+        "creativeHash": "8aef0107a8e1dcd52de6d737d64e52e5555fcc58f5bafd7e31c913a2174ddccd",
+        "historyHash": "094192e385fc107bef9c69f8c17376a5248bf6578e9e9350979d78125ccfe028",
+        "reviewedAt": "2026-12-29T16:10:23.997Z",
+        "warning": "May repeat the 2026-12-10 post. The candidate caption claims that grooming 'resets the story' of a dog's coat by shedding irritants and refreshing the coat texture, highlighting a subtle lived-in softness after professional grooming. This closely matches the historical post dated 2026-12-10 with the headline 'Beyond the Brush: What Grooming Really Does for Your Dog', which explains that grooming r",
+        "method": "ai-review"
+      },
+      "freshScene": "Illustrate a cozy dog with a soft glowing coat surrounded by faint, whimsical traces of past walks, play, and rest, symbolizing the story their fur carries. The setting is a gentle, homey backyard, emphasizing calm and care.",
+      "postFormat": "checklist",
+      "supportLines": [
+        "Removes everyday dirt and irritants",
+        "Refreshes coat texture and softness",
+        "Highlights your dog’s unique coat story"
+      ],
+      "image": "images/generated/2026-12-29-transformation.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/generated/2026-12-29-transformation.jpg",
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": [
+        "6d8da22bbcf276c2127ae2dc886e9c62c1cb5d85f8e8ee7a46c441d72c9849c5",
+        "19678b50faa3870a37ada5f88686581858d3a873808a319a0f428363e89e6023"
+      ],
+      "mediaSource": "images/photos/transformation/griffey-2026-08-27.jpg",
+      "groomer": "Kayla",
+      "imageSource": "photo",
+      "contentHold": null
     },
     {
       "copyRevision": 1,
@@ -4539,20 +4569,47 @@
       "datetimeLocal": "2026-12-30T10:00:00",
       "pillar": "booking",
       "pillarLabel": "Booking CTA",
-      "caption": "",
+      "caption": "Does your pup light up when grooming starts in the backyard, or do they prefer the quiet focus indoors? Some dogs thrive on the gentle bustle and smells of the yard, making grooming feel like part of their day’s adventure. Others tune into the calm and quiet of a cozy corner, where one-on-one attention helps them settle in and feel safe.\n\nWhich atmosphere seems to fit your dog’s vibe? Whether it’s the open-air buzz or peaceful indoor calm, we tailor each visit to your dog’s favorite space. Curious how your dog’s personality shapes their best grooming spot? Call (509) 591-5913 or visit mobilepetworks.com to explore making grooming a naturally comfortable rhythm at home.",
       "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #BookNow #MobileDogGrooming #DogGroomer #TriCities #TriCitiesDogs",
       "imageIdea": "The van in a driveway, or a clean graphic with \"Book Now\" + your website.",
       "prefersPhoto": false,
-      "graphicText": "",
-      "freshCopy": false,
-      "awaitingCopy": true,
-      "awaitingCreative": true,
+      "graphicText": "Backyard Buzz or Quiet Corner? Where Does Your Dog Groom Best?",
+      "freshCopy": true,
+      "awaitingCopy": false,
+      "topic": "Tailoring mobile grooming to your dog’s favorite home spot",
+      "noveltyReview": {
+        "version": 2,
+        "verdict": "flagged",
+        "slotId": "2026-12-30",
+        "revision": 1,
+        "date": "2026-12-30",
+        "creativeHash": "da9735ac1fa0e0dc906c7cc5fd72009cab60778ca22fac88b9187a729575e83b",
+        "historyHash": "42420740bef116c15c8ef9836191ee14d57ac6aff04ad576267364948dcf7e94",
+        "reviewedAt": "2026-12-29T16:10:49.934Z",
+        "warning": "May repeat the 2026-11-29 post. The candidate caption and headline explore the specific question of where a dog prefers to be groomed at home, comparing a backyard (or porch) environment versus a quiet indoor spot, focusing on tailoring the grooming space to the dog's comfort and personality. This premise of choosing between outdoor (porch/backyard) ambience and indoor calm for grooming at home is",
+        "method": "ai-review"
+      },
+      "freshScene": "An illustration split in two: one side shows a happy dog being groomed in a sunlit backyard with gentle breeze and garden scents; the other side depicts a dog relaxed on a soft blanket in a cozy living room corner, calm and content. Both settings highlight comfort and familiarity at home.",
+      "awaitingCreative": false,
       "creativeAsset": null,
-      "illustration": true,
-      "image": null,
-      "imageUrl": null,
+      "illustration": false,
+      "postFormat": "two_sides",
+      "supportLines": [
+        "Backyard grooming: fresh air and natural scents",
+        "Indoor grooming: calm, quiet, and cozy",
+        "Which fits your dog’s style? Call or visit us!"
+      ],
+      "conceptId": null,
+      "forceGraphic": true,
+      "image": "images/generated/2026-12-30-booking.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/generated/2026-12-30-booking.jpg",
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": [
+        "f3f7537a65273616eda3e8e18034e08cf7e0d9b67c7ba650a9de2dfc61ada858"
+      ],
+      "imageSource": "graphic",
+      "contentHold": null
     },
     {
       "copyRevision": 1,
@@ -4583,7 +4640,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4614,7 +4672,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4634,7 +4693,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4657,7 +4717,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4680,7 +4741,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4700,7 +4762,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4723,7 +4786,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4743,7 +4807,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4766,7 +4831,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4786,7 +4852,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4809,7 +4876,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4832,7 +4900,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4852,7 +4921,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4875,7 +4945,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4895,7 +4966,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4918,7 +4990,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4938,7 +5011,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4961,7 +5035,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -4984,7 +5059,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -5004,7 +5080,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -5027,7 +5104,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -5047,7 +5125,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -5070,7 +5149,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -5090,7 +5170,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -5113,7 +5194,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -5136,7 +5218,8 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
     },
     {
       "copyRevision": 1,
@@ -5156,7 +5239,32 @@
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
-      "status": "planned"
+      "status": "planned",
+      "mediaHashes": []
+    },
+    {
+      "copyRevision": 1,
+      "id": "2027-01-27",
+      "date": "2027-01-27",
+      "time": "10:00",
+      "datetimeLocal": "2027-01-27T10:00:00",
+      "pillar": "booking",
+      "pillarLabel": "Booking CTA",
+      "caption": "",
+      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #BookNow #MobileDogGrooming #DogGroomer #TriCities #TriCitiesDogs",
+      "imageIdea": "The van in a driveway, or a clean graphic with \"Book Now\" + your website.",
+      "prefersPhoto": false,
+      "graphicText": "",
+      "freshCopy": false,
+      "awaitingCopy": true,
+      "awaitingCreative": true,
+      "creativeAsset": null,
+      "illustration": true,
+      "image": null,
+      "imageUrl": null,
+      "issueNumber": null,
+      "status": "planned",
+      "mediaHashes": []
     }
   ]
 }
