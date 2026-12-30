@@ -4609,7 +4609,7 @@
       "image": "images/generated/2026-12-30-booking.jpg",
       "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/generated/2026-12-30-booking.jpg",
       "issueNumber": 141,
-      "status": "pending_approval",
+      "status": "skipped",
       "mediaHashes": [
         "f3f7537a65273616eda3e8e18034e08cf7e0d9b67c7ba650a9de2dfc61ada858"
       ],
