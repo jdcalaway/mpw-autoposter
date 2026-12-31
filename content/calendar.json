@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T21:04:45.357Z",
+  "generatedAt": "2026-12-31T21:13:14.278Z",
   "timezone": "America/Los_Angeles",
   "posts": [
     {
@@ -4678,11 +4678,15 @@
       "forceGraphic": true,
       "illustration": false,
       "creativeAsset": null,
-      "image": null,
-      "imageUrl": null,
+      "image": "images/generated/2027-01-01-holiday.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/generated/2027-01-01-holiday.jpg",
       "issueNumber": null,
       "status": "planned",
-      "mediaHashes": []
+      "mediaHashes": [
+        "8b39380602242e767b831c4a62d1dd3a495d489aa9cf5250b5f9665a8df06d4f"
+      ],
+      "imageSource": "graphic",
+      "contentHold": null
     },
     {
       "copyRevision": 1,
@@ -5290,6 +5294,30 @@
       "graphicText": "",
       "freshCopy": false,
       "awaitingCopy": true,
+      "image": null,
+      "imageUrl": null,
+      "issueNumber": null,
+      "status": "planned",
+      "mediaHashes": []
+    },
+    {
+      "copyRevision": 1,
+      "id": "2027-01-29",
+      "date": "2027-01-29",
+      "time": "18:00",
+      "datetimeLocal": "2027-01-29T18:00:00",
+      "pillar": "hiring",
+      "pillarLabel": "Groomer careers",
+      "caption": "",
+      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #TriCitiesJobs #GroomerJobs #TriCities #TriCitiesDogs",
+      "imageIdea": "Illustrated recruiting campaign or branded hiring card",
+      "prefersPhoto": false,
+      "graphicText": "",
+      "freshCopy": false,
+      "awaitingCopy": true,
+      "awaitingCreative": true,
+      "creativeAsset": null,
+      "illustration": true,
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
