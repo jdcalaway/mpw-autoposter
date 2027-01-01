@@ -1431,5 +1431,36 @@
     "revision": 1,
     "model": "gpt-4.1-mini",
     "createdAt": "2026-12-29T16:10:51.110Z"
+  },
+  {
+    "caption": "Your dog’s grooming isn’t just a haircut—it’s a fresh start that rewrites their day. Think about the moment your pup first steps off the grooming table in their own backyard: that slight change in body language, the little shake or confident prance. It’s a silent story told in quiet details about comfort and care. No rush, no distractions—just a personalized reset, right where they’re most at ease. Curious how this fresh start feels for your dog? Let’s chat at mobilepetworks.com or call (509) 591-5913 and bring tailored grooming home.",
+    "headline": "The Subtle Story Your Dog Tells After a Fresh Groom",
+    "topic": "The nuanced ways grooming resets a dog’s comfort and mood at home",
+    "scene": "Illustrate a peaceful backyard scene with a dog pausing after grooming—a subtle shake or stretch, with soft natural lighting and the mobile grooming van parked nearby, highlighting calm and personal care in a familiar environment.",
+    "postFormat": "mini_story",
+    "supportLines": [
+      "A subtle shake or confident prance",
+      "Quiet moments that say comfort and care",
+      "Fresh grooming feels like a reset at home"
+    ],
+    "noveltyReview": {
+      "version": 2,
+      "verdict": "flagged",
+      "slotId": "2027-01-02",
+      "revision": 1,
+      "date": "2027-01-02",
+      "creativeHash": "76fd763c8dbc5051d507346b8fb11e371f564b715e8d0af7a980e6e6117b30ae",
+      "historyHash": "914cf5076274037bc388f1e6857528b8b20e2a344eddc798cd1a2c68b4a55a8d",
+      "reviewedAt": "2027-01-01T20:51:47.680Z",
+      "warning": "May repeat the 2026-12-08 post. Both posts describe the subtle, quiet transformation and changed demeanor in a dog after grooming, emphasizing tiny shifts in body language or mood that express comfort and a fresh feeling at home. The candidate caption talks about \"a silent story told in quiet details about comfort and care\" and \"a personalized reset, right where they’re most at ease,\" paralleling ",
+      "method": "ai-review"
+    },
+    "date": "2027-01-02",
+    "slotId": "2027-01-02",
+    "isTest": false,
+    "pillar": "transformation",
+    "revision": 1,
+    "model": "gpt-4.1-mini",
+    "createdAt": "2027-01-01T20:51:48.884Z"
   }
 ]
