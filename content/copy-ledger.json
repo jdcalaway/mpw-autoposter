@@ -2283,9 +2283,12 @@
       "revision": 1,
       "day": "2027-01-01",
       "model": "gpt-4.1-mini",
-      "status": "requesting",
+      "status": "flagged",
       "creativeHash": "76fd763c8dbc5051d507346b8fb11e371f564b715e8d0af7a980e6e6117b30ae",
-      "historyHash": "914cf5076274037bc388f1e6857528b8b20e2a344eddc798cd1a2c68b4a55a8d"
+      "historyHash": "914cf5076274037bc388f1e6857528b8b20e2a344eddc798cd1a2c68b4a55a8d",
+      "verdict": "duplicate",
+      "matchedId": "2026-12-08|transformation|2||358d0a7cb7df46d64580ecfb5b6ebdb4d02cc3afa9a61c0119be97b52b14b186",
+      "reason": "May repeat the 2026-12-08 post. Both posts describe the subtle, quiet transformation and changed demeanor in a dog after grooming, emphasizing tiny shifts in body language or mood that express comfort and a fresh feeling at home. The candidate caption talks about \"a silent story told in quiet details about comfort and care\" and \"a personalized reset, right where they’re most at ease,\" paralleling the supplied post's premise of grooming as \"a quiet reset for your dog’s everyday world\" and noticing \"subtle shifts—a dog’s coat doesn’t just look refreshed, it feels balanced\" and small physical/emotional changes after grooming at home. This shared central hook and takeaway on intimate, calm, nuanced post-groom transformations in a dog at home is the same specific premise."
     }
   ],
   "adjudications": [
