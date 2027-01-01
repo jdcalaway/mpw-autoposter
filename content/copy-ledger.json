@@ -1589,9 +1589,22 @@
       "slotId": "2027-01-02",
       "pillar": "transformation",
       "day": "2027-01-01",
-      "status": "requesting",
+      "status": "rejected",
       "model": "gpt-4.1-mini",
-      "revision": 1
+      "revision": 1,
+      "httpStatus": null,
+      "reason": "Concept already used: The candidate caption discusses subtle, quiet post-groom moments unique to each dog, such as a slow blink, gentle sigh, and a pose, captured in the calm of home after a professional groom. This is substantially the same premise as the historical post from 2026-12-08 about \"The Quiet Reset: Small Moments After a Groom,\" which also describes subtle transformations like tilting the head, gentle stretches, and a quiet reset that grooming brings. Both focus on recognizing and celebrating the intimate, personal post-groom moments dogs show at home, making this a duplicate.",
+      "rejectedDraft": {
+        "caption": "As the last brush strokes smooth fur and the soft hum of the mobile salon quiets, your dog unfolds a moment unique to them—a slow blink, a gentle sigh, or a pose just right. That subtle pause, caught only in the calm of home, is the quiet magic of professional grooming. Have you noticed a similar little ritual your dog does after being groomed? We'd love to hear about those intimate moments. Ready to discover your pup’s quiet glow-up? Reach out at mobilepetworks.com or call (509) 591-5913 for your next appointment in Tri-Cities.",
+        "headline": "The Quiet Moment After Grooming That Speaks Volumes",
+        "topic": "The subtle personal moments dogs show after a professional groom at home",
+        "postFormat": "mini_story",
+        "supportLines": [
+          "Soft spark in the eyes, a slow blink",
+          "A gentle calm sigh or stretch",
+          "A silent pose of contentment and peace"
+        ]
+      }
     }
   ],
   "resolvedAuthAttempts": [
