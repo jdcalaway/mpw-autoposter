@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T21:13:14.278Z",
+  "generatedAt": "2027-01-01T21:36:03.346Z",
   "timezone": "America/Los_Angeles",
   "posts": [
     {
@@ -4701,18 +4701,46 @@
       "datetimeLocal": "2027-01-02T12:00:00",
       "pillar": "transformation",
       "pillarLabel": "Transformation",
-      "caption": "",
+      "caption": "Your dog’s grooming isn’t just a haircut—it’s a fresh start that rewrites their day. Think about the moment your pup first steps off the grooming table in their own backyard: that slight change in body language, the little shake or confident prance. It’s a silent story told in quiet details about comfort and care. No rush, no distractions—just a personalized reset, right where they’re most at ease. Curious how this fresh start feels for your dog? Let’s chat at mobilepetworks.com or call (509) 591-5913 and bring tailored grooming home.\n\nGroomed by Sidney ✂️",
       "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #BeforeAndAfter #GroomingTransformation #TriCities #TriCitiesDogs",
       "imageIdea": "A before/after side-by-side. TIP: photograph every dog before and after — this is your best-performing content.",
       "prefersPhoto": true,
-      "graphicText": "",
-      "freshCopy": false,
-      "awaitingCopy": true,
-      "image": null,
-      "imageUrl": null,
+      "graphicText": "The Subtle Story Your Dog Tells After a Fresh Groom",
+      "freshCopy": true,
+      "awaitingCopy": false,
+      "topic": "The nuanced ways grooming resets a dog’s comfort and mood at home",
+      "noveltyReview": {
+        "version": 2,
+        "verdict": "flagged",
+        "slotId": "2027-01-02",
+        "revision": 1,
+        "date": "2027-01-02",
+        "creativeHash": "76fd763c8dbc5051d507346b8fb11e371f564b715e8d0af7a980e6e6117b30ae",
+        "historyHash": "914cf5076274037bc388f1e6857528b8b20e2a344eddc798cd1a2c68b4a55a8d",
+        "reviewedAt": "2027-01-01T20:51:47.680Z",
+        "warning": "May repeat the 2026-12-08 post. Both posts describe the subtle, quiet transformation and changed demeanor in a dog after grooming, emphasizing tiny shifts in body language or mood that express comfort and a fresh feeling at home. The candidate caption talks about \"a silent story told in quiet details about comfort and care\" and \"a personalized reset, right where they’re most at ease,\" paralleling ",
+        "method": "ai-review"
+      },
+      "freshScene": "Illustrate a peaceful backyard scene with a dog pausing after grooming—a subtle shake or stretch, with soft natural lighting and the mobile grooming van parked nearby, highlighting calm and personal care in a familiar environment.",
+      "postFormat": "mini_story",
+      "supportLines": [
+        "A subtle shake or confident prance",
+        "Quiet moments that say comfort and care",
+        "Fresh grooming feels like a reset at home"
+      ],
+      "image": "images/generated/2027-01-02-transformation.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/jdcalaway/mpw-autoposter/main/images/generated/2027-01-02-transformation.jpg",
       "issueNumber": null,
       "status": "planned",
-      "mediaHashes": []
+      "mediaHashes": [
+        "5cedd21751cb4b865634ff3e7a75872591113deab1756f73aac61e8668c6a13d",
+        "0ccab86f27dd90a07da1819ad447b54df67ac6626862c765a0d58508a3f00ce0"
+      ],
+      "mediaSource": "images/photos/transformation/joey-2026-08-29.jpg",
+      "groomer": "Sidney",
+      "repeatPet": "Joey",
+      "imageSource": "photo",
+      "contentHold": null
     },
     {
       "copyRevision": 1,
@@ -5323,6 +5351,27 @@
       "awaitingCreative": true,
       "creativeAsset": null,
       "illustration": true,
+      "image": null,
+      "imageUrl": null,
+      "issueNumber": null,
+      "status": "planned",
+      "mediaHashes": []
+    },
+    {
+      "copyRevision": 1,
+      "id": "2027-01-30",
+      "date": "2027-01-30",
+      "time": "12:00",
+      "datetimeLocal": "2027-01-30T12:00:00",
+      "pillar": "transformation",
+      "pillarLabel": "Transformation",
+      "caption": "",
+      "hashtags": "#MobilePetWorks #MobileDogGrooming #DogGrooming #BeforeAndAfter #GroomingTransformation #TriCities #TriCitiesDogs",
+      "imageIdea": "A before/after side-by-side. TIP: photograph every dog before and after — this is your best-performing content.",
+      "prefersPhoto": true,
+      "graphicText": "",
+      "freshCopy": false,
+      "awaitingCopy": true,
       "image": null,
       "imageUrl": null,
       "issueNumber": null,
