@@ -1605,6 +1605,15 @@
           "A silent pose of contentment and peace"
         ]
       }
+    },
+    {
+      "date": "2027-01-02",
+      "slotId": "2027-01-02",
+      "pillar": "transformation",
+      "day": "2027-01-01",
+      "status": "requesting",
+      "model": "gpt-4.1-mini",
+      "revision": 1
     }
   ],
   "resolvedAuthAttempts": [
