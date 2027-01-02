@@ -2350,9 +2350,12 @@
       "revision": 1,
       "day": "2027-01-02",
       "model": "gpt-4.1-mini",
-      "status": "requesting",
+      "status": "complete",
       "creativeHash": "9fb8cb985681427a9ec31f54440f740d1865c1f60d296466316466cb46c5f015",
-      "historyHash": "03bb0d9a8b01b102362dc2e66bf59e568a3a3d8bc3b9ce6c1f599aeb68f68d43"
+      "historyHash": "03bb0d9a8b01b102362dc2e66bf59e568a3a3d8bc3b9ce6c1f599aeb68f68d43",
+      "verdict": "original",
+      "matchedId": "",
+      "reason": "The candidate caption explores a specific and unique premise: that during groom time, dogs often offer a nose nudge as a friendly greeting and a sign of trust, framing mobile grooming as delivering this familiar, personal handshake. No historical archive post discusses this specific intimate greeting of a nose nudge and its meaning during grooming. While several posts talk about dogs' unique post-groom behaviors or preferences about grooming locations and moods, none match this concrete idea of the nose nudge as a signature greeting during grooming. Therefore, the candidate is original."
     }
   ],
   "adjudications": [
