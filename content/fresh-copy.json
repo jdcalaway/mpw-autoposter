@@ -1462,5 +1462,35 @@
     "revision": 1,
     "model": "gpt-4.1-mini",
     "createdAt": "2027-01-01T20:51:48.884Z"
+  },
+  {
+    "caption": "Ever notice how a dog’s favorite greeting during groom time is a nose nudge rather than a wag? That little tap says more than excitement—it’s like a furry “hello, I trust you.” Mobile Pet Works brings that friendly tap right to your doorstep, turning a grooming session into a personal handshake your dog already knows. Ready for your pup’s next groom where comfort meets connection? Call (509) 591-5913 or head to mobilepetworks.com to book!",
+    "headline": "A Nose Nudge Says It All: Grooming That Feels Like Home",
+    "topic": "The intimate, familiar signals dogs give during mobile grooming visits",
+    "scene": "Illustrate a calm dog gently nudging the groomer's hand or nose in a sunny driveway, with a friendly, inviting vibe that highlights the personal connection in a mobile grooming setting.",
+    "postFormat": "punchline",
+    "supportLines": [
+      "A gentle nose nudge says trust and comfort",
+      "Mobile grooming feels like a familiar visit",
+      "Book your dog’s next calm session today"
+    ],
+    "noveltyReview": {
+      "version": 2,
+      "verdict": "original",
+      "slotId": "2027-01-03",
+      "revision": 1,
+      "date": "2027-01-03",
+      "creativeHash": "9fb8cb985681427a9ec31f54440f740d1865c1f60d296466316466cb46c5f015",
+      "historyHash": "03bb0d9a8b01b102362dc2e66bf59e568a3a3d8bc3b9ce6c1f599aeb68f68d43",
+      "reviewedAt": "2027-01-02T19:53:22.269Z",
+      "method": "ai-review"
+    },
+    "date": "2027-01-03",
+    "slotId": "2027-01-03",
+    "isTest": false,
+    "pillar": "booking",
+    "revision": 1,
+    "model": "gpt-4.1-mini",
+    "createdAt": "2027-01-02T19:53:23.512Z"
   }
 ]
