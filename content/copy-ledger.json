@@ -1658,6 +1658,15 @@
           "Grooming begins with comfort at home"
         ]
       }
+    },
+    {
+      "date": "2027-01-03",
+      "slotId": "2027-01-03",
+      "pillar": "booking",
+      "day": "2027-01-02",
+      "status": "requesting",
+      "model": "gpt-4.1-mini",
+      "revision": 1
     }
   ],
   "resolvedAuthAttempts": [
