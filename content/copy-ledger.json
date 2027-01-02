@@ -1642,9 +1642,22 @@
       "slotId": "2027-01-03",
       "pillar": "booking",
       "day": "2027-01-02",
-      "status": "requesting",
+      "status": "rejected",
       "model": "gpt-4.1-mini",
-      "revision": 1
+      "revision": 1,
+      "httpStatus": null,
+      "reason": "Booking post asks for comments instead of a booking.",
+      "rejectedDraft": {
+        "caption": "The quiet moments before grooming start can tell us a lot. That curious pause when your dog notices the gentle buzz outside, the soft click of tools, the familiar footsteps on the porch. It’s not just a haircut appointment—it’s a gentle invitation to a calm break in their day, right at home. Want your dog to experience this kind of peaceful visit? Give us a call at (509) 591-5913 or visit mobilepetworks.com to ask about your next mobile grooming.",
+        "headline": "The Quiet Invitation: Grooming Calm Starts Before the Clippers",
+        "topic": "Noticing the gentle signals dogs give before a home grooming session",
+        "postFormat": "punchline",
+        "supportLines": [
+          "Soft sounds hint at grooming to come",
+          "Calm curiosity before the first clip",
+          "Grooming begins with comfort at home"
+        ]
+      }
     }
   ],
   "resolvedAuthAttempts": [
