@@ -2,7 +2,8 @@ import { creativeFields, historyFor, historyId, slotId, knownHook } from './conc
 import { sameCopy } from './content-policy.mjs';
 import { apiErrorCode } from './api-error.mjs';
 
-export const REVIEW_MODEL = 'gpt-4.1-mini';
+// gpt-4.1-mini shuts down Jan 14, 2027; gpt-6-luna is OpenAI's listed replacement.
+export const REVIEW_MODEL = 'gpt-6-luna';
 export const REVIEW_LIMITS = { perDay: 4, perMonth: 100, perDate: 3, maxOutputTokens: 350 };
 // A specifically owner-requested one-off test may reserve ONE extra review.
 // Normal runs, monthly and per-slot caps are never raised.
@@ -57,7 +58,7 @@ export async function reviewNovelty({candidate, history, apiKey, fetchImpl=fetch
   const response = await fetchImpl('https://api.openai.com/v1/chat/completions',{
     method:'POST',redirect:'error',signal:AbortSignal.timeout(90000),
     headers:{Authorization:'Bearer '+apiKey,'Content-Type':'application/json'},
-    body:JSON.stringify({model:REVIEW_MODEL,store:false,max_completion_tokens:REVIEW_LIMITS.maxOutputTokens,
+    body:JSON.stringify({model:REVIEW_MODEL,store:false,reasoning_effort:'none',max_completion_tokens:REVIEW_LIMITS.maxOutputTokens,
       response_format:{type:'json_schema',json_schema:{name:'originality_review',strict:true,schema}},
       messages:[{role:'system',content:instruction},{role:'user',content:data}]})
   });

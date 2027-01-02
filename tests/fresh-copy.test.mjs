@@ -167,3 +167,8 @@ test('a refused writing request records OpenAI\'s error code and nothing else fr
  const junk=async()=>new Response(JSON.stringify({error:{code:'see https://evil.example now'}}),{status:429});
  await assert.rejects(writeFreshCopy({post,history:[],business:biz,apiKey:'fixture',fetchImpl:junk}),e=>e.apiCode===null);
 });
+test('writing requests use the supported model with reasoning off',async()=>{
+ const seen=[];const fetchImpl=async(url,options)=>{seen.push(JSON.parse(options.body));return Response.json({choices:[{finish_reason:'stop',message:{content:JSON.stringify(draft)}}]});};
+ await writeFreshCopy({post,history:[],business:{name:'Mobile Pet Works'},apiKey:'fixture',fetchImpl}).catch(()=>{});
+ assert.equal(seen[0].model,'gpt-6-luna');assert.equal(seen[0].reasoning_effort,'none');
+});
